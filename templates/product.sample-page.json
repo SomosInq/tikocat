@@ -12,6 +12,10 @@
     "main": {
       "type": "product-information",
       "blocks": {
+        "frequently_bought_app_block_UqxFfY": {
+          "type": "shopify://apps/frequently-bought/blocks/app-block/b1a8cbea-c844-4842-9529-7c62dbab1b1f",
+          "settings": {}
+        },
         "media-gallery": {
           "type": "_product-media-gallery",
           "static": true,
@@ -518,6 +522,9 @@
           ]
         }
       },
+      "block_order": [
+        "frequently_bought_app_block_UqxFfY"
+      ],
       "custom_css": [],
       "settings": {
         "content_width": "content-center-aligned",

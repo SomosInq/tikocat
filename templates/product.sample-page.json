@@ -12,10 +12,6 @@
     "main": {
       "type": "product-information",
       "blocks": {
-        "frequently_bought_app_block_UqxFfY": {
-          "type": "shopify://apps/frequently-bought/blocks/app-block/b1a8cbea-c844-4842-9529-7c62dbab1b1f",
-          "settings": {}
-        },
         "media-gallery": {
           "type": "_product-media-gallery",
           "static": true,
@@ -261,6 +257,10 @@
                 }
               },
               "block_order": []
+            },
+            "frequently_bought_app_block_BiJB8c": {
+              "type": "shopify://apps/frequently-bought/blocks/app-block/b1a8cbea-c844-4842-9529-7c62dbab1b1f",
+              "settings": {}
             },
             "accordion_3teqBh": {
               "type": "accordion",
@@ -516,15 +516,13 @@
             "variant_picker_R3rGDr",
             "custom_liquid_4ePFJj",
             "buy_buttons_eYQEYi",
+            "frequently_bought_app_block_BiJB8c",
             "accordion_3teqBh",
             "image_bE3WeK",
             "image_DYfJJz"
           ]
         }
       },
-      "block_order": [
-        "frequently_bought_app_block_UqxFfY"
-      ],
       "custom_css": [],
       "settings": {
         "content_width": "content-center-aligned",

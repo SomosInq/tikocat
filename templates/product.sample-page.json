@@ -379,7 +379,7 @@
                     "text_WzKa8d": {
                       "type": "text",
                       "settings": {
-                        "text": "{{ closest.product.metafields.custom.specifications | metafield_tag }}",
+                        "text": "",
                         "line_through": false,
                         "opacity": 100,
                         "width": "100%",

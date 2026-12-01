@@ -2799,7 +2799,7 @@
       ],
       "custom_css": [
         "slideshow-controls {display: none;}",
-        "slideshow-arrows {top: 0; bottom: 0; height: 100%; --slideshow-controls-icon: 60px;}",
+        "slideshow-arrows {top: 0; bottom: 0; height: 100%; --slideshow-controls-icon: 48px;}",
         "slideshow-arrows::before {display: none;}",
         "slideshow-arrows .slideshow-control .svg-wrapper,slideshow-arrows .slideshow-control svg {width: var(--slideshow-controls-icon) !important; height: var(--slideshow-controls-icon) !important;}"
       ],
@@ -2811,7 +2811,7 @@
         "autoplay": false,
         "autoplay_speed": 4,
         "section_width": "full-width",
-        "slide_height": "medium",
+        "slide_height": "large",
         "padding-block-start": 0,
         "padding-block-end": 0
       }

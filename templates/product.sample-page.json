@@ -324,27 +324,11 @@
               },
               "block_order": []
             },
-            "button_AgebMa": {
-              "type": "button",
-              "name": "t:names.button",
-              "settings": {
-                "label": "More payment options",
-                "link": "/cart",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "padding_size": "default",
-                "width": "custom",
-                "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
-              },
-              "blocks": {}
-            },
             "text_qttaRn": {
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><a href=\"/cart\" title=\"/cart\"><span style=\"text-decoration:underline\">More payment options</span></a></p>",
+                "text": "<p><a href=\"/checkout\" title=\"/checkout\"><span style=\"text-decoration:underline\">More payment options</span></a></p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "100%",
@@ -602,7 +586,6 @@
             "custom_liquid_kAAUhh",
             "custom_liquid_qR4jVg",
             "buy_buttons_eYQEYi",
-            "button_AgebMa",
             "text_qttaRn",
             "accordion_3teqBh",
             "image_DYfJJz"

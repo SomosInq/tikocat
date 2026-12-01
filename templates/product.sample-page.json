@@ -1038,8 +1038,8 @@
             "gradient_direction": "to top",
             "padding-block-start": 0,
             "padding-block-end": 0,
-            "padding-inline-start": 100,
-            "padding-inline-end": 100
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
           },
           "blocks": {
             "group_pm96aF": {
@@ -1646,7 +1646,7 @@
         "color_scheme": "",
         "autoplay": false,
         "autoplay_speed": 4,
-        "section_width": "full-width",
+        "section_width": "page-width",
         "slide_height": "large",
         "padding-block-start": 0,
         "padding-block-end": 0

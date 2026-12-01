@@ -71,7 +71,7 @@
               "type": "group",
               "name": "Header",
               "settings": {
-                "content_direction": "row",
+                "content_direction": "column",
                 "vertical_on_mobile": true,
                 "horizontal_alignment": "space-between",
                 "vertical_alignment": "center",
@@ -80,7 +80,7 @@
                 "vertical_alignment_flex_direction_column": "center",
                 "horizontal_alignment_mobile": "",
                 "vertical_alignment_mobile": "",
-                "gap": 12,
+                "gap": 20,
                 "width": "fill",
                 "custom_width": 100,
                 "width_mobile": "fill",

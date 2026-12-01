@@ -223,6 +223,14 @@
               },
               "blocks": {}
             },
+            "custom_liquid_qR4jVg": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "{% assign current_variant = product.selected_or_first_available_variant %}\n\n<div class=\"tikocat-stock-wrapper\">\n  {% if current_variant.available %}\n    <span class=\"product-in-stock\">\n      <span class=\"blinking-dot\"></span>\n      <span>In Stock</span>\n    </span>\n  {% else %}\n    <span class=\"product-out-stock\">\n      <span class=\"blinking-dot\"></span>\n      <span>Out of Stock</span>\n    </span>\n  {% endif %}\n</div>\n\n<style>\n.tikocat-stock-wrapper {\n  display: flex !important;\n  justify-content: center !important;\n  align-items: center !important;\n  width: 100% !important;\n  margin: 0 px 0 !important;\n  text-align: center !important;\n}\n\n.tikocat-stock-wrapper .product-in-stock,\n.tikocat-stock-wrapper .product-out-stock {\n  display: inline-flex !important;\n  justify-content: center !important;\n  align-items: center !important;\n  gap: 9px !important;\n  font-size: 17px !important;\n  font-weight: 600 !important;\n  line-height: 1.5 !important;\n  white-space: nowrap !important;\n}\n\n.tikocat-stock-wrapper .product-in-stock {\n  color: #299D58 !important;\n}\n\n.tikocat-stock-wrapper .product-out-stock {\n  color: #D93025 !important;\n}\n\n.tikocat-stock-wrapper .blinking-dot {\n  display: inline-block !important;\n  width: 10px !important;\n  height: 10px !important;\n  min-width: 10px !important;\n  border-radius: 50% !important;\n  background-color: #299D58 !important;\n  animation: tikocatStockBlink 1.5s ease-in-out infinite !important;\n}\n\n.tikocat-stock-wrapper .product-out-stock .blinking-dot {\n  background-color: #D93025 !important;\n}\n\n@keyframes tikocatStockBlink {\n  0%, 100% {\n    opacity: 1;\n    box-shadow: 0 0 0 0 rgba(41, 157, 88, 0.3);\n  }\n  50% {\n    opacity: 0.5;\n    box-shadow: 0 0 0 5px rgba(41, 157, 88, 0);\n  }\n}\n</style>"
+              },
+              "blocks": {}
+            },
             "buy_buttons_eYQEYi": {
               "type": "buy-buttons",
               "settings": {
@@ -515,6 +523,7 @@
             "text_aEtTtq",
             "variant_picker_R3rGDr",
             "custom_liquid_kAAUhh",
+            "custom_liquid_qR4jVg",
             "buy_buttons_eYQEYi",
             "frequently_bought_app_block_wycY6P",
             "accordion_3teqBh",

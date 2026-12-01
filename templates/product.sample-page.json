@@ -227,7 +227,7 @@
                   "type": "text",
                   "name": "Product description",
                   "settings": {
-                    "text": "<p>{{ closest.product.description }}</p>",
+                    "text": "{{ closest.product.description }}",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1195,7 +1195,6 @@
       "block_order": [
         "group_qc36yN"
       ],
-      "disabled": true,
       "name": "t:names.image_with_text",
       "settings": {
         "content_direction": "row",
@@ -1845,12 +1844,12 @@
         "slide_KtRN6B",
         "slide_nn3iMP"
       ],
-      "disabled": true,
       "custom_css": [
-        "slideshow-controls,slideshow-arrows::before {display: none;}",
-        "slideshow-arrows {top: 0; bottom: 0; height: 100%; --slideshow-controls-icon: 60px;}",
-        "@media (max-width: 749px) {slideshow-arrows {--slideshow-controls-icon: 40px; padding: 0 0px; }}",
-        "slideshow-arrows .slideshow-control .svg-wrapper,slideshow-arrows .slideshow-control svg {width: var(--slideshow-controls-icon) !important; height: var(--slideshow-controls-icon) !important;}"
+        "slideshow-arrows::before{display:none}",
+        "slideshow-arrows{top:0;bottom:0;height:100%;--slideshow-controls-icon:60px}",
+        "slideshow-arrows .slideshow-control svg{width:var(--slideshow-controls-icon)!important;height:var(--slideshow-controls-icon)!important}",
+        "slideshow-controls .slideshow-control{width:14px!important;height:14px!important}",
+        "@media(max-width:749px){slideshow-arrows{--slideshow-controls-icon:40px}}"
       ],
       "name": "t:names.slideshow",
       "settings": {

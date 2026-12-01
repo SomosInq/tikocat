@@ -328,7 +328,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><a href=\"/checkout\" title=\"/checkout\"><span style=\"text-decoration:underline\">More payment options</span></a></p>",
+                "text": "<p><a href=\"/checkouts\" title=\"/checkouts\"><span style=\"text-decoration:underline\">More payment options</span></a></p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "100%",

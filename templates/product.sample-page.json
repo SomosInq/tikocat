@@ -324,9 +324,51 @@
               },
               "block_order": []
             },
-            "frequently_bought_app_block_wycY6P": {
-              "type": "shopify://apps/frequently-bought/blocks/app-block/b1a8cbea-c844-4842-9529-7c62dbab1b1f",
-              "settings": {}
+            "button_AgebMa": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "More payment options",
+                "link": "/cart",
+                "open_in_new_tab": false,
+                "style_class": "link",
+                "padding_size": "default",
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
+            "text_qttaRn": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p><a href=\"/cart\" title=\"/cart\"><span style=\"text-decoration:underline\">More payment options</span></a></p>",
+                "line_through": false,
+                "opacity": 100,
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "custom",
+                "font": "var(--font-body--family)",
+                "font_size": "1.5rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "show_custom_color": false,
+                "custom_color": "#000000",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
             },
             "accordion_3teqBh": {
               "type": "accordion",
@@ -528,29 +570,6 @@
                 "accordion_row_XeLybJ"
               ]
             },
-            "image_bE3WeK": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/useepay.png",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
             "image_DYfJJz": {
               "type": "image",
               "name": "t:names.image",
@@ -583,9 +602,9 @@
             "custom_liquid_kAAUhh",
             "custom_liquid_qR4jVg",
             "buy_buttons_eYQEYi",
-            "frequently_bought_app_block_wycY6P",
+            "button_AgebMa",
+            "text_qttaRn",
             "accordion_3teqBh",
-            "image_bE3WeK",
             "image_DYfJJz"
           ]
         }

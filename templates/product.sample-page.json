@@ -459,12 +459,12 @@
         "padding-block-end": 20
       }
     },
-    "section_9chxGi": {
+    "section_UqB9Nn": {
       "type": "section",
       "blocks": {
-        "group_qc36yN": {
+        "group_y6B7xt": {
           "type": "group",
-          "disabled": true,
+          "name": "Main group",
           "settings": {
             "content_direction": "column",
             "vertical_on_mobile": true,
@@ -475,8 +475,8 @@
             "vertical_alignment_flex_direction_column": "center",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
-            "gap": 12,
-            "width": "custom",
+            "gap": 100,
+            "width": "fill",
             "custom_width": 100,
             "width_mobile": "fill",
             "custom_width_mobile": 100,
@@ -505,75 +505,544 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_bHPUQL": {
-              "type": "text",
-              "name": "t:names.text",
+            "group_DiVnTG": {
+              "type": "group",
+              "name": "Group 1",
               "settings": {
-                "text": "<p>FEATURES</p>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "custom",
-                "font": "var(--font-body--family)",
-                "font_size": "0.875rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
-                "show_custom_color": true,
-                "custom_color": "#10069f",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 40,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_Xd73e3": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<p>Gentle on Them. Easy on You.</p>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "center",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
-                "show_custom_color": true,
-                "custom_color": "#10069f",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "horizontal_alignment_mobile": "",
+                "vertical_alignment_mobile": "",
+                "gap": 12,
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "match_image_aspect_ratio": false,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
-              "blocks": {}
+              "blocks": {
+                "image_nQzqBA": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/homepage_banner_pc_2.jpg_1.png",
+                    "link": "",
+                    "image_ratio": "square",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 47,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_JXwnc9": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>CORDLESS CONVENIENCE</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_q6yy7E": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>Less Fuss, More Cleaning Freedom</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_kxbrge": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Say goodbye to tangled cords and the hassle of staying close to a power outlet.</p><p>With a cordless design and up to 6 hours of battery life, enjoy greater freedom and flexibility while cleaning.</p><p>No constant recharging, no interruptions — just pick it up and get the job done.</p><p>From routine cleaning to stubborn messes, enjoy reliable power whenever you need it most!</p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "narrow",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1.125rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_nQzqBA",
+                "text_JXwnc9",
+                "text_q6yy7E",
+                "text_kxbrge"
+              ]
+            },
+            "group_6pgxNG": {
+              "type": "group",
+              "name": "Group 2",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "horizontal_alignment_mobile": "",
+                "vertical_alignment_mobile": "",
+                "gap": 12,
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "match_image_aspect_ratio": false,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_9B6Fxg": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>GENTLE ON THEM. EASY ON YOU.</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_Ky7rRj": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>6 Sizes of Detachable Combs for a Perfect Trim</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_UgB8PT": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Find the right length for every grooming style with 6 detachable comb guides.</p><p>Easily switch between sizes for a consistent, even trim while helping prevent cutting too close to your pet's skin.</p><p>Simple to attach, remove, and clean, they make grooming different coat lengths easier. More control for you, more comfort for them!</p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "narrow",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1.125rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "image_PnWYVw": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/Rectangle_3698_1.png",
+                    "link": "",
+                    "image_ratio": "square",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 47,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_9B6Fxg",
+                "text_Ky7rRj",
+                "text_UgB8PT",
+                "image_PnWYVw"
+              ]
+            },
+            "group_eKUTb4": {
+              "type": "group",
+              "name": "Group 3",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "horizontal_alignment_mobile": "",
+                "vertical_alignment_mobile": "",
+                "gap": 12,
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "match_image_aspect_ratio": false,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "video_9ACdyY": {
+                  "type": "video",
+                  "name": "t:names.video",
+                  "settings": {
+                    "source": "uploaded",
+                    "video": "shopify://files/videos/11.17.2026-V1-P02X Tips视频.mp4",
+                    "video_autoplay": true,
+                    "video_loop": true,
+                    "alt": "",
+                    "custom_width": 100,
+                    "custom_width_mobile": 100,
+                    "aspect_ratio": "auto",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_zzJLTc": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>CLIPPING MADE EASY</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_dgjcQx": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>5 Essential Tips for a Better Grooming Experience</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_cAaNTq": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Get the most out of your pet clipper with these five simple grooming tips!</p><p>Learn how to adjust the lever, attach and remove comb guides, care for the blade, and keep your clipper clean.</p><p>Discover the right trimming techniques for an easier, smoother, and more comfortable grooming experience!</p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "narrow",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1.125rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "video_9ACdyY",
+                "text_zzJLTc",
+                "text_dgjcQx",
+                "text_cAaNTq"
+              ]
             }
           },
           "block_order": [
-            "text_bHPUQL",
-            "text_Xd73e3"
+            "group_DiVnTG",
+            "group_6pgxNG",
+            "group_eKUTb4"
           ]
-        },
-        "group_HmEKaj": {
+        }
+      },
+      "block_order": [
+        "group_y6B7xt"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+      ],
+      "name": "Mobile Section",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "section_3GDtLC": {
+      "type": "section",
+      "blocks": {
+        "group_EzW7Wi": {
           "type": "group",
-          "name": "t:names.group",
+          "name": "Group 1",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
@@ -614,7 +1083,7 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "image_zUb7Wg": {
+            "image_hkFhiy": {
               "type": "image",
               "name": "t:names.image",
               "settings": {
@@ -637,7 +1106,7 @@
               },
               "blocks": {}
             },
-            "text_pe3VJU": {
+            "text_UUHinh": {
               "type": "text",
               "name": "t:names.text",
               "settings": {
@@ -649,7 +1118,7 @@
                 "alignment": "center",
                 "type_preset": "custom",
                 "font": "var(--font-body--family)",
-                "font_size": "1.5rem",
+                "font_size": "1.375rem",
                 "line_height": "loose",
                 "letter_spacing": "loose",
                 "case": "none",
@@ -669,50 +1138,13 @@
             }
           },
           "block_order": [
-            "image_zUb7Wg",
-            "text_pe3VJU"
+            "image_hkFhiy",
+            "text_UUHinh"
           ]
-        }
-      },
-      "block_order": [
-        "group_qc36yN",
-        "group_HmEKaj"
-      ],
-      "name": "Custom section",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 60,
-        "padding-block-end": 20
-      }
-    },
-    "section_Wzgry6": {
-      "type": "section",
-      "blocks": {
-        "group_i34nKR": {
+        },
+        "group_aBpHUt": {
           "type": "group",
-          "name": "t:names.group",
+          "name": "Group 2",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
@@ -753,7 +1185,7 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_VtU4Kh": {
+            "text_h9fYLQ": {
               "type": "text",
               "name": "t:names.text",
               "settings": {
@@ -765,7 +1197,7 @@
                 "alignment": "center",
                 "type_preset": "custom",
                 "font": "var(--font-body--family)",
-                "font_size": "1.5rem",
+                "font_size": "1.375rem",
                 "line_height": "loose",
                 "letter_spacing": "loose",
                 "case": "none",
@@ -783,7 +1215,7 @@
               },
               "blocks": {}
             },
-            "image_fB96jy": {
+            "image_fpUrNq": {
               "type": "image",
               "name": "t:names.image",
               "settings": {
@@ -808,49 +1240,13 @@
             }
           },
           "block_order": [
-            "text_VtU4Kh",
-            "image_fB96jy"
+            "text_h9fYLQ",
+            "image_fpUrNq"
           ]
-        }
-      },
-      "block_order": [
-        "group_i34nKR"
-      ],
-      "name": "Custom section",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 60,
-        "padding-block-end": 60
-      }
-    },
-    "section_nEji4c": {
-      "type": "section",
-      "blocks": {
-        "group_qU4eLe": {
+        },
+        "group_zVhCt7": {
           "type": "group",
-          "name": "t:names.group",
+          "name": "Group 3",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
@@ -891,7 +1287,7 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "video_6pF9DC": {
+            "video_mNQdmf": {
               "type": "video",
               "name": "t:names.video",
               "settings": {
@@ -914,7 +1310,7 @@
               },
               "blocks": {}
             },
-            "text_qQiMjA": {
+            "text_AiUpwq": {
               "type": "text",
               "name": "t:names.text",
               "settings": {
@@ -926,7 +1322,7 @@
                 "alignment": "center",
                 "type_preset": "custom",
                 "font": "var(--font-body--family)",
-                "font_size": "1.5rem",
+                "font_size": "1.375rem",
                 "line_height": "loose",
                 "letter_spacing": "loose",
                 "case": "none",
@@ -946,15 +1342,20 @@
             }
           },
           "block_order": [
-            "video_6pF9DC",
-            "text_qQiMjA"
+            "video_mNQdmf",
+            "text_AiUpwq"
           ]
         }
       },
       "block_order": [
-        "group_qU4eLe"
+        "group_EzW7Wi",
+        "group_aBpHUt",
+        "group_zVhCt7"
       ],
-      "name": "Custom section",
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+      ],
+      "name": "Desktop Section",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -963,7 +1364,7 @@
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 32,
+        "gap": 100,
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
@@ -979,8 +1380,8 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 60,
-        "padding-block-end": 60
+        "padding-block-start": 40,
+        "padding-block-end": 40
       }
     },
     "section_xBk8yL": {
@@ -1060,7 +1461,7 @@
         "text_3TUUaH",
         "custom_liquid_RUJW7y"
       ],
-      "name": "t:names.custom_section",
+      "name": "Before & After Section",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -1104,7 +1505,7 @@
       "block_order": [
         "custom_liquid_yiARVb"
       ],
-      "name": "t:names.custom_section",
+      "name": "Compare product section",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -2527,9 +2928,8 @@
   },
   "order": [
     "main",
-    "section_9chxGi",
-    "section_Wzgry6",
-    "section_nEji4c",
+    "section_UqB9Nn",
+    "section_3GDtLC",
     "section_xBk8yL",
     "section_FnmWbM",
     "section_PEGRHC",

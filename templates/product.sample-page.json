@@ -1131,7 +1131,7 @@
                 "corner_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 0,
+                "padding-inline-start": 45,
                 "padding-inline-end": 10
               },
               "blocks": {}
@@ -1233,8 +1233,8 @@
                 "border_radius": 15,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 100
+                "padding-inline-start": 50,
+                "padding-inline-end": 50
               },
               "blocks": {}
             }

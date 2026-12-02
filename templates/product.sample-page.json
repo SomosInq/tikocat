@@ -1149,7 +1149,7 @@
             "vertical_alignment_flex_direction_column": "center",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
-            "gap": 12,
+            "gap": 30,
             "width": "custom",
             "custom_width": 100,
             "width_mobile": "fill",
@@ -1187,7 +1187,7 @@
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
-                "custom_width": 40,
+                "custom_width": 35,
                 "width_mobile": "custom",
                 "custom_width_mobile": 100,
                 "height": "fit",
@@ -1297,7 +1297,7 @@
                     "accordion_row_VQFhHP": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "&nbsp; Is this grooming kit suitable for both dogs and cats?",
+                        "heading": "  Is this grooming kit suitable for both dogs and cats?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20

@@ -372,7 +372,7 @@
                 "type_preset": "h5",
                 "inherit_color_scheme": true,
                 "color_scheme": "",
-                "border": "none",
+                "border": "solid",
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_radius": 10,
@@ -446,8 +446,7 @@
         }
       },
       "custom_css": [
-        "details[open] > summary {background-color: #dbb8ff;}",
-        ".accordion .details {border-top: 1px solid #10069f; border-bottom: 1px solid #10069f;}"
+        "details[open] > summary {background-color: #dbb8ff;}"
       ],
       "settings": {
         "content_width": "content-center-aligned",

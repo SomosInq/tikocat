@@ -1216,8 +1216,8 @@
                 "horizontal_alignment_mobile": "",
                 "vertical_alignment_mobile": "",
                 "gap": 12,
-                "width": "fill",
-                "custom_width": 100,
+                "width": "custom",
+                "custom_width": 40,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fit",
@@ -1297,7 +1297,7 @@
                     "accordion_row_VQFhHP": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "Is this grooming kit suitable for both dogs and cats?",
+                        "heading": "&nbsp; Is this grooming kit suitable for both dogs and cats?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1310,7 +1310,7 @@
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
-                            "max_width": "normal",
+                            "max_width": "none",
                             "alignment": "left",
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
@@ -1325,10 +1325,10 @@
                             "background": false,
                             "background_color": "#00000026",
                             "corner_radius": 0,
-                            "padding-block-start": 0,
-                            "padding-block-end": 20,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
                           },
                           "blocks": {}
                         }
@@ -1340,7 +1340,7 @@
                     "accordion_row_eXnicX": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "Can it handle thick or long fur?",
+                        "heading": "&nbsp; Can it handle thick or long fur?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1368,10 +1368,10 @@
                             "background": false,
                             "background_color": "#00000026",
                             "corner_radius": 0,
-                            "padding-block-start": 0,
-                            "padding-block-end": 20,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
                           },
                           "blocks": {}
                         }
@@ -1384,7 +1384,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "How long does the battery last?",
+                        "heading": "&nbsp; How long does the battery last?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1413,10 +1413,10 @@
                             "background": false,
                             "background_color": "#00000026",
                             "corner_radius": 0,
-                            "padding-block-start": 0,
-                            "padding-block-end": 20,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
                           },
                           "blocks": {}
                         }
@@ -1429,7 +1429,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "Can I use the clipper while it's charging?",
+                        "heading": "&nbsp; Can I use the clipper while it's charging?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1458,10 +1458,10 @@
                             "background": false,
                             "background_color": "#00000026",
                             "corner_radius": 0,
-                            "padding-block-start": 0,
-                            "padding-block-end": 20,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
                           },
                           "blocks": {}
                         }

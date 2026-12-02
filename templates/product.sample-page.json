@@ -370,8 +370,8 @@
                 "icon": "caret",
                 "dividers": true,
                 "type_preset": "h5",
-                "inherit_color_scheme": true,
-                "color_scheme": "scheme-bf92e4e0-9c2d-44fc-8694-e884635e8c7c",
+                "inherit_color_scheme": false,
+                "color_scheme": "scheme-2",
                 "border": "solid",
                 "border_width": 1,
                 "border_opacity": 100,
@@ -415,7 +415,7 @@
                         "corner_radius": 0,
                         "padding-block-start": 0,
                         "padding-block-end": 0,
-                        "padding-inline-start": 0,
+                        "padding-inline-start": 10,
                         "padding-inline-end": 0
                       },
                       "blocks": {}
@@ -446,8 +446,7 @@
         }
       },
       "custom_css": [
-        "details[open] > summary {background-color: #dbb8ff;}",
-        ".accordion .details {border: 1px solid #10069f; margin-bottom: 0px; padding: 0 16px;}"
+        "details[open] > summary {background-color: #dbb8ff;}"
       ],
       "settings": {
         "content_width": "content-center-aligned",

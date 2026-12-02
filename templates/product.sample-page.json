@@ -385,7 +385,7 @@
                 "accordion_row_NVPGxy": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Product Details",
+                    "heading": "&nbsp; &nbsp; Product Details",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 12

@@ -610,7 +610,7 @@
             "placeholder": "",
             "padding-block-start": 0,
             "padding-block-end": 0,
-            "padding-inline-start": 0,
+            "padding-inline-start": 80,
             "padding-inline-end": 0
           },
           "blocks": {
@@ -622,7 +622,7 @@
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
-                "custom_width": 45,
+                "custom_width": 40,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fit",
@@ -632,7 +632,7 @@
                 "border_radius": 10,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 60,
+                "padding-inline-start": 100,
                 "padding-inline-end": 0
               },
               "blocks": {}
@@ -749,7 +749,7 @@
             "placeholder": "",
             "padding-block-start": 0,
             "padding-block-end": 0,
-            "padding-inline-start": 0,
+            "padding-inline-start": 80,
             "padding-inline-end": 0
           },
           "blocks": {
@@ -778,8 +778,8 @@
                 "corner_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 60,
-                "padding-inline-end": 60
+                "padding-inline-start": 100,
+                "padding-inline-end": 10
               },
               "blocks": {}
             },
@@ -791,7 +791,7 @@
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
-                "custom_width": 45,
+                "custom_width": 40,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fit",
@@ -802,7 +802,7 @@
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
-                "padding-inline-end": 0
+                "padding-inline-end": 100
               },
               "blocks": {}
             }
@@ -887,7 +887,7 @@
             "placeholder": "",
             "padding-block-start": 0,
             "padding-block-end": 0,
-            "padding-inline-start": 0,
+            "padding-inline-start": 80,
             "padding-inline-end": 0
           },
           "blocks": {
@@ -939,8 +939,8 @@
                 "corner_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 10,
-                "padding-inline-end": 0
+                "padding-inline-start": 0,
+                "padding-inline-end": 10
               },
               "blocks": {}
             }

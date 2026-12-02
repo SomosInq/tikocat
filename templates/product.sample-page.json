@@ -1047,7 +1047,7 @@
               "settings": {
                 "image": "shopify://shop_images/1d35d6a89ddffab1386b15bab92d42496b7ccc92.png",
                 "link": "",
-                "image_ratio": "portrait",
+                "image_ratio": "square",
                 "width": "custom",
                 "custom_width": 40,
                 "width_mobile": "custom",

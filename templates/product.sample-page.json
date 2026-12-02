@@ -622,7 +622,7 @@
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
-                "custom_width": 50,
+                "custom_width": 45,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fit",
@@ -910,7 +910,7 @@
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 32,
-                "padding-inline-end": 0
+                "padding-inline-end": 32
               },
               "blocks": {}
             },

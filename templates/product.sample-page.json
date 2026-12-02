@@ -355,6 +355,14 @@
               },
               "blocks": {}
             },
+            "custom_liquid_BXaBKV": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"custom-product-usp\">\n  <ul class=\"custom-product-usp__list\">\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-shipping_9cc5bef4-150e-45f4-9126-66e9f45ab7fa.png?v=1677850758\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>Fast Shipping &amp; Easy Returns</span>\n    </li>\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-money.png?v=1677848055\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>30 Day Money Back Guarantee</span>\n    </li>\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-flag_8ddeed8f-8981-45b3-9672-3933ce627167.png?v=1718953949\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>Ships From Florida</span>\n    </li>\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-support.png?v=1677848449\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>Fast Customer Support</span>\n    </li>\n\n  </ul>\n</div>\n\n<style>\n.custom-product-usp {\n  width: 100%;\n  background-color: #DBB8FF;\n  border-radius: 8px;\n  padding: 16px 20px;\n  box-sizing: border-box;\n}\n\n.custom-product-usp__list {\n  display: grid !important;\n  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n  gap: 16px 14px;\n  list-style: none !important;\n  padding: 0 !important;\n  margin: 0 !important;\n}\n\n.custom-product-usp__item {\n  display: flex !important;\n  align-items: center;\n  gap: 9px;\n  min-width: 0;\n  color: #10069F;\n  font-size: 16px;\n  font-weight: 500;\n  line-height: 1.4;\n  margin: 0 !important;\n}\n\n.custom-product-usp__item img {\n  width: 24px !important;\n  height: 24px !important;\n  object-fit: contain;\n  flex-shrink: 0;\n  display: block;\n  margin: 0 !important;\n}\n\n.custom-product-usp__item span {\n  color: #10069F;\n}\n\n/* Mobile */\n@media screen and (max-width: 480px) {\n  .custom-product-usp {\n    padding: 14px 12px;\n  }\n\n  .custom-product-usp__list {\n    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n    gap: 14px 8px;\n  }\n\n  .custom-product-usp__item {\n    font-size: 12px;\n    gap: 7px;\n  }\n\n  .custom-product-usp__item img {\n    width: 22px !important;\n    height: 22px !important;\n  }\n}\n</style>"
+              },
+              "blocks": {}
+            },
             "accordion_3teqBh": {
               "type": "accordion",
               "name": "t:names.accordion",
@@ -377,7 +385,7 @@
                 "accordion_row_NVPGxy": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Details",
+                    "heading": "Product Details",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -416,152 +424,11 @@
                   "block_order": [
                     "text_LFTW4y"
                   ]
-                },
-                "accordion_row_fmxyCA": {
-                  "type": "_accordion-row",
-                  "settings": {
-                    "heading": "What's in the Box",
-                    "open_by_default": false,
-                    "icon": "none",
-                    "width": 20
-                  },
-                  "blocks": {
-                    "text_hBpypP": {
-                      "type": "text",
-                      "settings": {
-                        "text": "{{ closest.product.metafields.custom.what_s_in_the_box | metafield_tag }}",
-                        "line_through": false,
-                        "opacity": 100,
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "rte",
-                        "font": "var(--font-body--family)",
-                        "font_size": "1rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "show_custom_color": false,
-                        "custom_color": "#000000",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "text_hBpypP"
-                  ]
-                },
-                "accordion_row_aAJKnP": {
-                  "type": "_accordion-row",
-                  "settings": {
-                    "heading": "Warranty Policy",
-                    "open_by_default": false,
-                    "icon": "none",
-                    "width": 20
-                  },
-                  "blocks": {
-                    "text_WzKa8d": {
-                      "type": "text",
-                      "settings": {
-                        "text": "",
-                        "line_through": false,
-                        "opacity": 100,
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "rte",
-                        "font": "var(--font-body--family)",
-                        "font_size": "1rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "show_custom_color": false,
-                        "custom_color": "#000000",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "text_WzKa8d"
-                  ]
-                },
-                "accordion_row_XeLybJ": {
-                  "type": "_accordion-row",
-                  "name": "t:names.accordion_row",
-                  "settings": {
-                    "heading": "Shipping & Returns",
-                    "open_by_default": false,
-                    "icon": "none",
-                    "width": 20
-                  },
-                  "blocks": {
-                    "text_VxUkrA": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>We will work quickly to ship your order as soon as possible. Once your order has shipped, you will receive an email with further information. Delivery times vary depending on your location.</p>",
-                        "line_through": false,
-                        "opacity": 100,
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "rte",
-                        "font": "var(--font-body--family)",
-                        "font_size": "1rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "color": "var(--color-foreground)",
-                        "show_custom_color": false,
-                        "custom_color": "#000000",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "text_VxUkrA"
-                  ]
                 }
               },
               "block_order": [
-                "accordion_row_NVPGxy",
-                "accordion_row_fmxyCA",
-                "accordion_row_aAJKnP",
-                "accordion_row_XeLybJ"
+                "accordion_row_NVPGxy"
               ]
-            },
-            "custom_liquid_BXaBKV": {
-              "type": "custom-liquid",
-              "name": "t:names.custom_liquid",
-              "settings": {
-                "custom_liquid": "<div class=\"custom-product-usp\">\n  <ul class=\"custom-product-usp__list\">\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-shipping_9cc5bef4-150e-45f4-9126-66e9f45ab7fa.png?v=1677850758\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>Fast Shipping &amp; Easy Returns</span>\n    </li>\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-money.png?v=1677848055\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>30 Day Money Back Guarantee</span>\n    </li>\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-flag_8ddeed8f-8981-45b3-9672-3933ce627167.png?v=1718953949\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>Ships From Florida</span>\n    </li>\n\n    <li class=\"custom-product-usp__item\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0551/2957/1484/files/usp-support.png?v=1677848449\"\n        alt=\"\"\n        loading=\"lazy\"\n      >\n      <span>Fast Customer Support</span>\n    </li>\n\n  </ul>\n</div>\n\n<style>\n.custom-product-usp {\n  width: 100%;\n  background-color: #DBB8FF;\n  border-radius: 8px;\n  padding: 16px 20px;\n  box-sizing: border-box;\n}\n\n.custom-product-usp__list {\n  display: grid !important;\n  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n  gap: 16px 14px;\n  list-style: none !important;\n  padding: 0 !important;\n  margin: 0 !important;\n}\n\n.custom-product-usp__item {\n  display: flex !important;\n  align-items: center;\n  gap: 9px;\n  min-width: 0;\n  color: #10069F;\n  font-size: 16px;\n  font-weight: 500;\n  line-height: 1.4;\n  margin: 0 !important;\n}\n\n.custom-product-usp__item img {\n  width: 24px !important;\n  height: 24px !important;\n  object-fit: contain;\n  flex-shrink: 0;\n  display: block;\n  margin: 0 !important;\n}\n\n.custom-product-usp__item span {\n  color: #10069F;\n}\n\n/* Mobile */\n@media screen and (max-width: 480px) {\n  .custom-product-usp {\n    padding: 14px 12px;\n  }\n\n  .custom-product-usp__list {\n    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n    gap: 14px 8px;\n  }\n\n  .custom-product-usp__item {\n    font-size: 12px;\n    gap: 7px;\n  }\n\n  .custom-product-usp__item img {\n    width: 22px !important;\n    height: 22px !important;\n  }\n}\n</style>"
-              },
-              "blocks": {}
             }
           },
           "block_order": [
@@ -573,8 +440,8 @@
             "custom_liquid_qR4jVg",
             "buy_buttons_eYQEYi",
             "text_qttaRn",
-            "accordion_3teqBh",
-            "custom_liquid_BXaBKV"
+            "custom_liquid_BXaBKV",
+            "accordion_3teqBh"
           ]
         }
       },

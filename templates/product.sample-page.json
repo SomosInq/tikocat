@@ -1419,7 +1419,7 @@
         },
         "text_3TUUaH": {
           "type": "text",
-          "name": "Text-destop",
+          "name": "Text-desktop",
           "settings": {
             "text": "<p>Trim, shape, and maintain your pet's coat with ease.<br/>Enjoy convenient at-home grooming, a neat and tidy finish, and more comfortable grooming sessions for you and your furry friend.</p>",
             "line_through": false,
@@ -1574,7 +1574,7 @@
       "blocks": {
         "group_RgXR4A": {
           "type": "group",
-          "name": "t:names.group",
+          "name": "Group-desktop",
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
@@ -1617,7 +1617,7 @@
           "blocks": {
             "image_xrbEC3": {
               "type": "image",
-              "name": "t:names.image",
+              "name": "Image-desktop",
               "settings": {
                 "image": "shopify://shop_images/1d35d6a89ddffab1386b15bab92d42496b7ccc92.png",
                 "link": "",
@@ -1931,7 +1931,8 @@
         "group_RgXR4A"
       ],
       "custom_css": [
-        "details[open] > summary {background-color: #dbb8ff;}"
+        "details[open] > summary {background-color: #dbb8ff;}",
+        "@media screen and (max-width: 749px) {.section-content-wrapper {display: none !important; }}"
       ],
       "name": "t:names.faq_section",
       "settings": {

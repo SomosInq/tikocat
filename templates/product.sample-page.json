@@ -897,7 +897,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#333333",
+            "custom_color": "#777D76",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,

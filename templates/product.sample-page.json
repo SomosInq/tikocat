@@ -861,7 +861,7 @@
             "vertical_alignment_flex_direction_column": "center",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
-            "gap": 12,
+            "gap": 20,
             "width": "fill",
             "custom_width": 100,
             "width_mobile": "fill",
@@ -918,7 +918,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>CLIPPING MADE EASY</strong></p><p><strong>5 Essential Tips for a Better Grooming Experience</strong></p><p>Get the most out of your pet clipper with these five simple grooming tips! Learn how to adjust the lever for the perfect cutting length, attach and remove comb guides with ease, care for the blade, and keep your clipper clean. Plus, discover the right trimming techniques for a smoother, more comfortable grooming experience. A little know-how goes a long way toward making every grooming session easier and stress-free!</p>",
+                "text": "<p><strong>CLIPPING MADE EASY</strong></p><p><strong>5 Essential Tips for a Better Grooming Experience</strong></p><p>Get the most out of your pet clipper with these five simple grooming tips! Learn how to adjust the lever, attach and remove comb guides, care for the blade, and keep your clipper clean. Discover the right trimming techniques for an easier, smoother, and more comfortable grooming experience!</p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "fit-content",

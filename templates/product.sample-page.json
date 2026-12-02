@@ -397,7 +397,7 @@
                         "text": "{{ closest.product.metafields.custom.details | metafield_tag }}",
                         "line_through": false,
                         "opacity": 100,
-                        "width": "100%",
+                        "width": "fit-content",
                         "max_width": "normal",
                         "alignment": "left",
                         "type_preset": "rte",

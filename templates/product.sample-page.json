@@ -1315,7 +1315,7 @@
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
                             "font_size": "1.25rem",
-                            "line_height": "normal",
+                            "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
                             "wrap": "pretty",
@@ -1340,7 +1340,7 @@
                     "accordion_row_eXnicX": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "&nbsp; Can it handle thick or long fur?",
+                        "heading": "  Can it handle thick or long fur?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1358,7 +1358,7 @@
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
                             "font_size": "1.25rem",
-                            "line_height": "normal",
+                            "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
                             "wrap": "pretty",
@@ -1384,7 +1384,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "&nbsp; How long does the battery last?",
+                        "heading": "  How long does the battery last?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1403,7 +1403,7 @@
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
                             "font_size": "1.25rem",
-                            "line_height": "normal",
+                            "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
                             "wrap": "pretty",
@@ -1429,7 +1429,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "&nbsp; Can I use the clipper while it's charging?",
+                        "heading": "  Can I use the clipper while it's charging?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -1448,7 +1448,7 @@
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
                             "font_size": "1.25rem",
-                            "line_height": "normal",
+                            "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
                             "wrap": "pretty",

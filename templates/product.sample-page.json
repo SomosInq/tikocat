@@ -370,7 +370,7 @@
                 "icon": "caret",
                 "dividers": true,
                 "type_preset": "h5",
-                "inherit_color_scheme": false,
+                "inherit_color_scheme": true,
                 "color_scheme": "scheme-bf92e4e0-9c2d-44fc-8694-e884635e8c7c",
                 "border": "solid",
                 "border_width": 1,

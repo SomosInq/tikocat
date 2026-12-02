@@ -1142,7 +1142,7 @@
                   "name": "t:names.accordion",
                   "settings": {
                     "icon": "caret",
-                    "dividers": false,
+                    "dividers": true,
                     "type_preset": "h5",
                     "inherit_color_scheme": true,
                     "color_scheme": "",

@@ -3164,8 +3164,20 @@
         "padding-block-end": 0
       }
     },
+    "custom_liquid_EiKMCh": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "{% comment %}\n  Sticky Choose Options\n{% endcomment %}\n\n<aside\n  id=\"sticky-choose-options\"\n  class=\"sticky-choose-options\"\n  aria-label=\"Persistent add to cart\"\n  aria-hidden=\"true\"\n>\n  <div class=\"tablet-lg-up\">\n    <a href=\"#scroll-holder\" class=\"btn btn--primary smooth-scroll-btn-desktop\">\n      Choose Options\n    </a>\n  </div>\n\n  <div class=\"tablet-sm-down\">\n    <a href=\"#scroll-holder\" class=\"btn btn--primary smooth-scroll-btn-mobile\">\n      Choose Options\n    </a>\n  </div>\n</aside>\n\n<style>\n  /* Sticky container */\n  #sticky-choose-options {\n    position: fixed;\n    left: 0;\n    right: 0;\n    bottom: 20px;\n    z-index: 999;\n    padding: 0 24px;\n    opacity: 0;\n    visibility: hidden;\n    pointer-events: none;\n    transform: translateY(20px);\n    transition:\n      opacity 0.3s ease,\n      visibility 0.3s ease,\n      transform 0.3s ease;\n  }\n\n  /* Visible state */\n  #sticky-choose-options.is-visible {\n    opacity: 1;\n    visibility: visible;\n    pointer-events: auto;\n    transform: translateY(0);\n  }\n\n  /* Desktop */\n  #sticky-choose-options .tablet-lg-up {\n    display: block;\n  }\n\n  #sticky-choose-options .tablet-sm-down {\n    display: none;\n  }\n\n  #sticky-choose-options .btn {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    width: 100%;\n    min-height: 52px;\n    text-decoration: none;\n    cursor: pointer;\n  }\n\n  /* Mobile */\n  @media screen and (max-width: 767px) {\n    #sticky-choose-options {\n      bottom: 12px;\n      padding: 0 16px;\n    }\n\n    #sticky-choose-options .tablet-lg-up {\n      display: none;\n    }\n\n    #sticky-choose-options .tablet-sm-down {\n      display: block;\n    }\n\n    #sticky-choose-options .btn {\n      min-height: 48px;\n    }\n  }\n</style>\n\n<script>\n(function () {\n  function initStickyChooseOptions() {\n    const sticky = document.getElementById('sticky-choose-options');\n    const target = document.getElementById('scroll-holder');\n\n    if (!sticky || !target) return;\n\n    // Prevent duplicate initialization\n    if (sticky.dataset.initialized === 'true') return;\n    sticky.dataset.initialized = 'true';\n\n    const buttons = sticky.querySelectorAll('a[href=\"#scroll-holder\"]');\n\n    // Observe the product options section\n    const observer = new IntersectionObserver(\n      function (entries) {\n        entries.forEach(function (entry) {\n          if (entry.isIntersecting) {\n            sticky.classList.remove('is-visible');\n            sticky.setAttribute('aria-hidden', 'true');\n          } else {\n            sticky.classList.add('is-visible');\n            sticky.setAttribute('aria-hidden', 'false');\n          }\n        });\n      },\n      {\n        threshold: 0\n      }\n    );\n\n    observer.observe(target);\n\n    // Smooth scroll on click\n    buttons.forEach(function (button) {\n      button.addEventListener('click', function (event) {\n        event.preventDefault();\n\n        target.scrollIntoView({\n          behavior: 'smooth',\n          block: 'start'\n        });\n      });\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initStickyChooseOptions);\n  } else {\n    initStickyChooseOptions();\n  }\n\n  // Support Shopify theme editor section reloads\n  document.addEventListener('shopify:section:load', initStickyChooseOptions);\n})();\n</script>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
     "product_sticky_atc_wiQqBV": {
       "type": "product-sticky-atc",
+      "disabled": true,
       "name": "Sticky Add-to-Cart",
       "settings": {}
     },
@@ -3823,6 +3835,7 @@
     "section_7484FF",
     "product_recommendations_qggXJq",
     "17853051371451bcb6",
+    "custom_liquid_EiKMCh",
     "product_sticky_atc_wiQqBV",
     "slideshow_YdKr7L"
   ]

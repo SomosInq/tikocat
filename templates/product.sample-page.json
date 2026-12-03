@@ -1776,7 +1776,9 @@
         "group_L7Cr9q"
       ],
       "custom_css": [
-        "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}"
+        "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}",
+        ".coat-compatibility {width: 100%; margin: 0 auto; padding: 24px 16px; background: #F2F2FF; box-sizing: border-box;}",
+        ".coat-compatibility__inner {width: 100%; max-width: 480px; margin: 0 auto; display: flex; justify-content: center; box-sizing: border-box;}"
       ],
       "name": "Before & After Image-mobile",
       "settings": {

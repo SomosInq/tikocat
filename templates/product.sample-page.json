@@ -2594,6 +2594,36 @@
     "17853051371451bcb6": {
       "type": "_blocks",
       "blocks": {
+        "text_rUWqmn": {
+          "type": "text",
+          "name": "Heading-Mobile",
+          "settings": {
+            "text": "<p><strong>Rave Reviews</strong></p>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "2.375rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": true,
+            "custom_color": "#10069F",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
         "text_QG34cV": {
           "type": "text",
           "name": "Heading-Desktop",
@@ -2632,11 +2662,25 @@
             "show_shop_reviews": true,
             "empty_state": "other_products_reviews"
           }
+        },
+        "custom_liquid_rqR4Ar": {
+          "type": "custom-liquid",
+          "name": "Review Star Style",
+          "settings": {
+            "custom_liquid": "<style>\n/* Judge.me average rating stars */\n.jm-average-rating-display .custom-average-stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 2px;\n  margin-left: 8px;\n  vertical-align: middle;\n  white-space: nowrap;\n}\n\n.jm-average-rating-display .custom-average-stars .custom-star {\n  position: relative;\n  display: inline-block;\n  width: 25px;\n  height: 30px;\n  font-family: \"JudgeMeStar\", monospace !important;\n  font-size: 25px;\n  font-weight: 900 !important;\n  line-height: 30px;\n  color: #E5E5E5;\n}\n\n.jm-average-rating-display .custom-average-stars .star-filled {\n  position: absolute;\n  left: 0;\n  top: 0;\n  overflow: hidden;\n  color: #F5B544;\n  white-space: nowrap;\n  font-family: \"JudgeMeStar\", monospace !important;\n}\n  -webkit-text-stroke: 1px #F5B544;\n</style>\n\n<script>\n(function () {\n  function updateAverageStars() {\n\n    document.querySelectorAll(\n      '.jm-average-rating-display'\n    ).forEach(function (container) {\n\n      // Find the actual rating number\n      const ratingElement = Array.from(\n        container.querySelectorAll('p.jm-text')\n      ).find(function (el) {\n        return /^\\d+(\\.\\d+)?$/.test(\n          el.textContent.trim()\n        );\n      });\n\n      if (!ratingElement) return;\n\n      const rating = parseFloat(\n        ratingElement.textContent.trim()\n      );\n\n      if (isNaN(rating)) return;\n\n      const validRating = Math.max(\n        0,\n        Math.min(5, rating)\n      );\n\n      // Find existing stars\n      let stars = container.querySelector(\n        '.custom-average-stars'\n      );\n\n      // Avoid unnecessary DOM updates\n      if (\n        stars &&\n        stars.dataset.rating === String(validRating)\n      ) {\n        return;\n      }\n\n      if (!stars) {\n        stars = document.createElement('span');\n        stars.className = 'custom-average-stars';\n\n        ratingElement.insertAdjacentElement(\n          'afterend',\n          stars\n        );\n      }\n\n      stars.dataset.rating = String(validRating);\n\n      stars.setAttribute(\n        'aria-label',\n        validRating + ' out of 5 stars'\n      );\n\n      stars.innerHTML = '';\n\n      // Generate 5 dynamic stars\n      for (let i = 0; i < 5; i++) {\n\n        const percentage = Math.max(\n          0,\n          Math.min(100, (validRating - i) * 100)\n        );\n\n        const star = document.createElement('span');\n        star.className = 'custom-star';\n\n        const background = document.createElement('span');\n        background.textContent = '★';\n\n        const foreground = document.createElement('span');\n        foreground.className = 'star-filled';\n        foreground.textContent = '★';\n        foreground.style.width = percentage + '%';\n\n        star.appendChild(background);\n        star.appendChild(foreground);\n\n        stars.appendChild(star);\n      }\n\n    });\n  }\n\n  // Initial rendering\n  updateAverageStars();\n\n  // Watch Judge.me asynchronous rendering\n  const observer = new MutationObserver(function () {\n    updateAverageStars();\n  });\n\n  observer.observe(document.documentElement, {\n    childList: true,\n    subtree: true,\n    characterData: true\n  });\n\n})();\n</script>"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
+        "text_rUWqmn",
         "text_QG34cV",
-        "judge_me_reviews_review_widget_JnbHNM"
+        "judge_me_reviews_review_widget_JnbHNM",
+        "custom_liquid_rqR4Ar"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.text-block--text_rUWqmn, [class*=\"text_rUWqmn\"], [data-shopify-editor-block*=\"text_rUWqmn\"] {display: none !important; }}",
+        "@media screen and (max-width: 749px) {.text-block--text_QG34cV, [class*=\"text_QG34cV\"], [data-shopify-editor-block*=\"text_QG34cV\"] {display: none !important; }}"
       ],
       "name": "Review Section",
       "settings": {
@@ -2647,7 +2691,7 @@
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 12,
+        "gap": 0,
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
@@ -3312,17 +3356,6 @@
         "padding-block-start": 0,
         "padding-block-end": 0
       }
-    },
-    "custom_liquid_mht6Jw": {
-      "type": "custom-liquid",
-      "name": "Review Star Style",
-      "settings": {
-        "custom_liquid": "<style>\n/* Judge.me average rating stars */\n.jm-average-rating-display .custom-average-stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 2px;\n  margin-left: 8px;\n  vertical-align: middle;\n  white-space: nowrap;\n}\n\n.jm-average-rating-display .custom-average-stars .custom-star {\n  position: relative;\n  display: inline-block;\n  width: 25px;\n  height: 30px;\n  font-family: \"JudgeMeStar\", monospace !important;\n  font-size: 25px;\n  line-height: 18px;\n  color: #E5E5E5;\n}\n\n.jm-average-rating-display .custom-average-stars .star-filled {\n  position: absolute;\n  left: 0;\n  top: 0;\n  overflow: hidden;\n  color: #F5B544;\n  white-space: nowrap;\n  font-family: \"JudgeMeStar\", monospace !important;\n}\n</style>\n\n<script>\n(function () {\n  function updateAverageStars() {\n\n    document.querySelectorAll(\n      '.jm-average-rating-display'\n    ).forEach(function (container) {\n\n      // Find the actual rating number\n      const ratingElement = Array.from(\n        container.querySelectorAll('p.jm-text')\n      ).find(function (el) {\n        return /^\\d+(\\.\\d+)?$/.test(\n          el.textContent.trim()\n        );\n      });\n\n      if (!ratingElement) return;\n\n      const rating = parseFloat(\n        ratingElement.textContent.trim()\n      );\n\n      if (isNaN(rating)) return;\n\n      const validRating = Math.max(\n        0,\n        Math.min(5, rating)\n      );\n\n      // Find existing stars\n      let stars = container.querySelector(\n        '.custom-average-stars'\n      );\n\n      // Avoid unnecessary DOM updates\n      if (\n        stars &&\n        stars.dataset.rating === String(validRating)\n      ) {\n        return;\n      }\n\n      if (!stars) {\n        stars = document.createElement('span');\n        stars.className = 'custom-average-stars';\n\n        ratingElement.insertAdjacentElement(\n          'afterend',\n          stars\n        );\n      }\n\n      stars.dataset.rating = String(validRating);\n\n      stars.setAttribute(\n        'aria-label',\n        validRating + ' out of 5 stars'\n      );\n\n      stars.innerHTML = '';\n\n      // Generate 5 dynamic stars\n      for (let i = 0; i < 5; i++) {\n\n        const percentage = Math.max(\n          0,\n          Math.min(100, (validRating - i) * 100)\n        );\n\n        const star = document.createElement('span');\n        star.className = 'custom-star';\n\n        const background = document.createElement('span');\n        background.textContent = '★';\n\n        const foreground = document.createElement('span');\n        foreground.className = 'star-filled';\n        foreground.textContent = '★';\n        foreground.style.width = percentage + '%';\n\n        star.appendChild(background);\n        star.appendChild(foreground);\n\n        stars.appendChild(star);\n      }\n\n    });\n  }\n\n  // Initial rendering\n  updateAverageStars();\n\n  // Watch Judge.me asynchronous rendering\n  const observer = new MutationObserver(function () {\n    updateAverageStars();\n  });\n\n  observer.observe(document.documentElement, {\n    childList: true,\n    subtree: true,\n    characterData: true\n  });\n\n})();\n</script>",
-        "color_scheme": "",
-        "section_width": "page-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
     }
   },
   "order": [
@@ -3336,7 +3369,6 @@
     "product_recommendations_qggXJq",
     "17853051371451bcb6",
     "product_sticky_atc_wiQqBV",
-    "slideshow_YdKr7L",
-    "custom_liquid_mht6Jw"
+    "slideshow_YdKr7L"
   ]
 }

@@ -1569,7 +1569,215 @@
       "block_order": [
         "group_AxP3iw"
       ],
-      "name": "Before & After Image",
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
+      ],
+      "name": "Before & After Image-desktop",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-e123afab-373b-4606-b138-abe3be675594",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "section_ghYm66": {
+      "type": "section",
+      "blocks": {
+        "group_L7Cr9q": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "horizontal_alignment_mobile": "",
+            "vertical_alignment_mobile": "",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "scheme-e123afab-373b-4606-b138-abe3be675594",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "match_image_aspect_ratio": false,
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "group_pfh8g6": {
+              "type": "group",
+              "name": "Heading",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-end",
+                "vertical_alignment_flex_direction_column": "center",
+                "horizontal_alignment_mobile": "",
+                "vertical_alignment_mobile": "",
+                "gap": 12,
+                "width": "custom",
+                "custom_width": 45,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "match_image_aspect_ratio": false,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_YRYPGA": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<p><strong>Works for All Coat Types</strong></p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "custom",
+                    "font": "var(--font-heading--family)",
+                    "font_size": "2.375rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": true,
+                    "custom_color": "#10069F",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_q6YrLg": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Designed to handle short, long, curly, and thick coats, making grooming easier for pets of all kinds.</p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1.25rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_YRYPGA",
+                "text_q6YrLg"
+              ]
+            },
+            "custom_liquid_HiwhUr": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<section class=\"coat-compatibility\">\n  <div class=\"coat-compatibility__inner\">\n\n    <div class=\"coat-types-grid\">\n\n      <!-- Short Coat -->\n      <div class=\"coat-type\">\n        <svg class=\"coat-illustration\" viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M25 52 L17 27 Q15 13 30 24 L44 37\n                   Q60 29 76 37 L90 24 Q105 13 103 27\n                   L95 52 Q103 68 95 88\n                   Q85 109 60 111 Q35 109 25 88\n                   Q17 68 25 52Z\"\n                fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"3\"\n                stroke-linejoin=\"round\"/>\n          <path d=\"M43 68 Q48 63 53 68 M67 68 Q72 63 77 68\"\n                stroke=\"#333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <ellipse cx=\"60\" cy=\"84\" rx=\"9\" ry=\"6\" fill=\"#333\"/>\n          <path d=\"M60 90 Q56 98 49 94 M60 90 Q64 98 71 94\"\n                stroke=\"#333\" stroke-width=\"2.5\" fill=\"none\"\n                stroke-linecap=\"round\"/>\n        </svg>\n\n        <svg class=\"coat-check\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\">\n          <circle cx=\"10\" cy=\"10\" r=\"9\" fill=\"#10069F\"/>\n          <path d=\"M5.5 10.2 L8.5 13.2 L14.5 7\"\n                stroke=\"#FFFFFF\" stroke-width=\"2\"\n                stroke-linecap=\"round\" stroke-linejoin=\"round\"\n                fill=\"none\"/>\n        </svg>\n\n        <span>Short Coat</span>\n      </div>\n\n      <!-- Long Coat -->\n      <div class=\"coat-type\">\n        <svg class=\"coat-illustration\" viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M25 50 L15 20 Q13 9 29 20 L45 35\n                   Q60 27 75 35 L91 20 Q107 9 105 20\n                   L95 50 L101 76 L95 104 L83 99\n                   L75 113 L60 105 L45 113 L37 99\n                   L25 104 L19 76Z\"\n                fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"3\"\n                stroke-linejoin=\"round\"/>\n          <path d=\"M43 66 Q48 61 53 66 M67 66 Q72 61 77 66\"\n                stroke=\"#333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <ellipse cx=\"60\" cy=\"83\" rx=\"9\" ry=\"6\" fill=\"#333\"/>\n          <path d=\"M60 89 Q56 97 49 93 M60 89 Q64 97 71 93\"\n                stroke=\"#333\" stroke-width=\"2.5\" fill=\"none\"\n                stroke-linecap=\"round\"/>\n          <path d=\"M26 62 L16 88 M94 62 L104 88\"\n                stroke=\"#777\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n        </svg>\n\n        <svg class=\"coat-check\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\">\n          <circle cx=\"10\" cy=\"10\" r=\"9\" fill=\"#10069F\"/>\n          <path d=\"M5.5 10.2 L8.5 13.2 L14.5 7\"\n                stroke=\"#FFFFFF\" stroke-width=\"2\"\n                stroke-linecap=\"round\" stroke-linejoin=\"round\"\n                fill=\"none\"/>\n        </svg>\n\n        <span>Long Coat</span>\n      </div>\n\n      <!-- Curly Coat -->\n      <div class=\"coat-type\">\n        <svg class=\"coat-illustration\" viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M24 51\n                   Q12 39 23 31 Q14 18 31 19\n                   Q38 5 50 20 Q61 7 69 19\n                   Q85 7 91 23 Q108 19 101 37\n                   Q111 47 96 58\n                   Q105 77 96 91\n                   Q88 111 60 111\n                   Q32 111 24 91\n                   Q15 75 24 51Z\"\n                fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"3\"\n                stroke-linejoin=\"round\"/>\n          <path d=\"M43 68 Q48 63 53 68 M67 68 Q72 63 77 68\"\n                stroke=\"#333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <ellipse cx=\"60\" cy=\"84\" rx=\"9\" ry=\"6\" fill=\"#333\"/>\n          <path d=\"M60 90 Q56 98 49 94 M60 90 Q64 98 71 94\"\n                stroke=\"#333\" stroke-width=\"2.5\" fill=\"none\"\n                stroke-linecap=\"round\"/>\n          <circle cx=\"29\" cy=\"48\" r=\"5\" fill=\"#D0D0D0\"/>\n          <circle cx=\"90\" cy=\"48\" r=\"5\" fill=\"#D0D0D0\"/>\n        </svg>\n\n        <svg class=\"coat-check\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\">\n          <circle cx=\"10\" cy=\"10\" r=\"9\" fill=\"#10069F\"/>\n          <path d=\"M5.5 10.2 L8.5 13.2 L14.5 7\"\n                stroke=\"#FFFFFF\" stroke-width=\"2\"\n                stroke-linecap=\"round\" stroke-linejoin=\"round\"\n                fill=\"none\"/>\n        </svg>\n\n        <span>Curly Coat</span>\n      </div>\n\n      <!-- Thick Coat -->\n      <div class=\"coat-type\">\n        <svg class=\"coat-illustration\" viewBox=\"0 0 120 130\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M21 50\n                   L13 28 Q9 12 29 22\n                   L42 32 Q60 23 78 32\n                   L91 22 Q111 12 107 28\n                   L99 50 Q110 66 102 90\n                   Q94 117 60 116\n                   Q26 117 18 90\n                   Q10 66 21 50Z\"\n                fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"3\"\n                stroke-linejoin=\"round\"/>\n          <path d=\"M27 48 Q36 39 43 45\n                   M77 45 Q84 39 93 48\n                   M23 67 Q31 60 37 66\n                   M83 66 Q89 60 97 67\"\n                stroke=\"#777\" stroke-width=\"2.5\" fill=\"none\"\n                stroke-linecap=\"round\"/>\n          <path d=\"M43 71 Q48 66 53 71 M67 71 Q72 66 77 71\"\n                stroke=\"#333\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <ellipse cx=\"60\" cy=\"87\" rx=\"9\" ry=\"6\" fill=\"#333\"/>\n          <path d=\"M60 93 Q56 101 49 97 M60 93 Q64 101 71 97\"\n                stroke=\"#333\" stroke-width=\"2.5\" fill=\"none\"\n                stroke-linecap=\"round\"/>\n        </svg>\n\n        <svg class=\"coat-check\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\">\n          <circle cx=\"10\" cy=\"10\" r=\"9\" fill=\"#10069F\"/>\n          <path d=\"M5.5 10.2 L8.5 13.2 L14.5 7\"\n                stroke=\"#FFFFFF\" stroke-width=\"2\"\n                stroke-linecap=\"round\" stroke-linejoin=\"round\"\n                fill=\"none\"/>\n        </svg>\n\n        <span>Thick Coat</span>\n      </div>\n\n    </div>\n  </div>\n</section>\n\n<style>\n.coat-compatibility {\n  width: 100%;\n  padding: 30px 20px;\n  background: #F2F2FF;\n  box-sizing: border-box;\n}\n\n.coat-compatibility__inner {\n  max-width: 1100px;\n  margin: 0 auto;\n}\n\n.coat-types-grid {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 20px;\n  max-width: 850px;\n  margin: 0 auto;\n}\n\n.coat-type {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  min-width: 0;\n}\n\n.coat-type .coat-illustration {\n  display: block;\n  width: 100%;\n  max-width: 145px;\n  height: 145px;\n}\n\n.coat-type .coat-check {\n  display: block;\n  width: 20px;\n  height: 20px;\n  flex-shrink: 0;\n  margin: 0;\n}\n\n.coat-type span {\n  color: #333333;\n  font-size: 15px;\n  font-weight: 600;\n  text-align: center;\n}\n\n/* Mobile */\n@media screen and (max-width: 749px) {\n  .coat-compatibility {\n    padding: 24px 16px;\n  }\n\n  .coat-types-grid {\n    grid-template-columns: repeat(2, 1fr);\n    gap: 26px 16px;\n    transform: translateX(25px);\n  }\n\n  .coat-type .coat-illustration {\n    max-width: 120px;\n    height: 120px;\n  }\n\n  .coat-type .coat-check {\n    width: 20px;\n    height: 20px;\n  }\n\n  .coat-type span {\n    font-size: 14px;\n  }\n}\n</style>"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "group_pfh8g6",
+            "custom_liquid_HiwhUr"
+          ]
+        }
+      },
+      "block_order": [
+        "group_L7Cr9q"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}"
+      ],
+      "name": "Before & After Image-mobile",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -3608,6 +3816,7 @@
     "section_UqB9Nn",
     "section_3GDtLC",
     "section_3xA3Lm",
+    "section_ghYm66",
     "section_xBk8yL",
     "section_FnmWbM",
     "section_PEGRHC",

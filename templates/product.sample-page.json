@@ -50,7 +50,7 @@
             "custom_width_mobile": 100,
             "height": "fit",
             "details_position": "flex-start",
-            "gap": 25,
+            "gap": 20,
             "sticky_details_desktop": true,
             "inherit_color_scheme": false,
             "color_scheme": "scheme-095da603-4d66-4df4-adde-10ebf1fe076d",
@@ -67,6 +67,10 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "judge_me_reviews_preview_badge_pYFcah": {
+              "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+              "settings": {}
+            },
             "group_icgrde": {
               "type": "group",
               "name": "Header",
@@ -80,7 +84,7 @@
                 "vertical_alignment_flex_direction_column": "center",
                 "horizontal_alignment_mobile": "",
                 "vertical_alignment_mobile": "",
-                "gap": 0,
+                "gap": 15,
                 "width": "fill",
                 "custom_width": 100,
                 "width_mobile": "fill",
@@ -167,10 +171,6 @@
                 "text_xrnftG",
                 "price_tVjtKg"
               ]
-            },
-            "judge_me_reviews_preview_badge_pYFcah": {
-              "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-              "settings": {}
             },
             "custom_liquid_J8zVtf": {
               "type": "custom-liquid",
@@ -440,8 +440,8 @@
             }
           },
           "block_order": [
-            "group_icgrde",
             "judge_me_reviews_preview_badge_pYFcah",
+            "group_icgrde",
             "custom_liquid_J8zVtf",
             "text_bxmqtk",
             "group_CcdHmw",

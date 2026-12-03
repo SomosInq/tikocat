@@ -3167,11 +3167,11 @@
     },
     "custom_liquid_EiKMCh": {
       "type": "custom-liquid",
-      "name": "t:names.custom_liquid",
+      "name": "Sticky Choose Option",
       "settings": {
         "custom_liquid": "<aside id=\"sticky-choose-options\" aria-label=\"Persistent add to cart\">\n\n  <a href=\"#quantity-bundle-picker\" class=\"sticky-choose-options__btn\">\n    Choose Options\n  </a>\n\n</aside>\n\n<style>\n  #sticky-choose-options {\n    position: fixed !important;\n    left: 0 !important;\n    right: 0 !important;\n    bottom: 0px !important;\n    z-index: 99999 !important;\n    display: block !important;\n    width: 100% !important;\n    padding: 0 20px !important;\n    visibility: visible !important;\n    opacity: 1 !important;\n  }\n\n  #sticky-choose-options .sticky-choose-options__btn {\n    display: flex !important;\n    width: 100% !important;\n    min-height: 50px;\n    align-items: center;\n    justify-content: center;\n    background: #10069F;\n    color: #fff;\n    text-decoration: none;\n    border-radius: 4px;\n    font-size: 16px;\n    font-weight: 600;\n  }\n\n  @media screen and (max-width: 767px) {\n    #sticky-choose-options {\n      bottom: 12px !important;\n      padding: 0 16px !important;\n    }\n  }\n\n  html {\n    scroll-behavior: smooth;\n  }\n\n  #quantity-bundle-picker {\n    scroll-margin-top: 100px;\n  }\n</style>",
-        "color_scheme": "",
-        "section_width": "page-width",
+        "color_scheme": "scheme-1",
+        "section_width": "full-width",
         "padding-block-start": 0,
         "padding-block-end": 0
       }

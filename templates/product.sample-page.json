@@ -2594,6 +2594,14 @@
     "17853051371451bcb6": {
       "type": "_blocks",
       "blocks": {
+        "custom_liquid_bjMKpJ": {
+          "type": "custom-liquid",
+          "name": "t:names.custom_liquid",
+          "settings": {
+            "custom_liquid": "<!-- Start of Judge.me code -->\n{% assign has_legacy = false %}\n{% if product.metafields.judgeme.widget.size > 20 %}\n{% assign has_legacy = true %}\n{% endif %}\n\n<div style='clear:both'></div>\n\n<div id='judgeme_product_reviews' class='jdgm-widget jdgm-review-widget'\ndata-product-title='{{ product.title | escape }}'\ndata-id='10314013081882'\ndata-product-id='10314013081882'\ndata-widget='review'\ndata-auto-install='false'\ndata-shop-reviews-count='{{ shop.metafields.judgeme.shop_reviews_count | default: 0 | escape }}'\ndata-entry-point='review_widget.js'\ndata-entry-key='review-widget/main.js'>\n\n{% if has_legacy %}\n<div class='jdgm-legacy-widget-content' style='display: none;'>\n{{ product.metafields.judgeme.widget }}\n</div>\n{% endif %}\n\n</div>\n\n{% if product.metafields.judgeme.review_widget_data %}\n<script>\njdgm.data ||= {};\njdgm.data.reviewWidget ||= {};\njdgm.data.reviewWidget[10314013081882] = {{ product.metafields.judgeme.review_widget_data }};\n</script>\n{% endif %}\n<!-- End of Judge.me code -->"
+          },
+          "blocks": {}
+        },
         "text_QG34cV": {
           "type": "text",
           "name": "Heading-Desktop",
@@ -2627,14 +2635,15 @@
         "judge_me_reviews_review_widget_JnbHNM": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
-            "review_data": "sample_data",
+            "review_data": "real_data",
             "max_width": 1200,
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget"
+            "show_shop_reviews": true,
+            "empty_state": "other_products_reviews"
           }
         }
       },
       "block_order": [
+        "custom_liquid_bjMKpJ",
         "text_QG34cV",
         "judge_me_reviews_review_widget_JnbHNM"
       ],

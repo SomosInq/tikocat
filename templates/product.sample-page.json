@@ -2624,17 +2624,8 @@
           },
           "blocks": {}
         },
-        "custom_liquid_yEMdiA": {
-          "type": "custom-liquid",
-          "name": "t:names.custom_liquid",
-          "settings": {
-            "custom_liquid": "<div id=\"judgeme_product_reviews\" class=\"jdgm-widget jdgm-review-widget\" data-id=\"{{ product.id }}\">\n  {{ product.metafields.judgeme.widget }}\n</div>"
-          },
-          "blocks": {}
-        },
         "judge_me_reviews_review_widget_JnbHNM": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "disabled": true,
           "settings": {
             "review_data": "sample_data",
             "max_width": 1200,
@@ -2645,7 +2636,6 @@
       },
       "block_order": [
         "text_QG34cV",
-        "custom_liquid_yEMdiA",
         "judge_me_reviews_review_widget_JnbHNM"
       ],
       "name": "Review Section",

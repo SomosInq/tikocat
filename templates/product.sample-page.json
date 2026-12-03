@@ -2624,10 +2624,6 @@
           },
           "blocks": {}
         },
-        "judge_me_reviews_preview_badge_kxLE73": {
-          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {}
-        },
         "judge_me_reviews_review_widget_JnbHNM": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
@@ -2640,7 +2636,6 @@
       },
       "block_order": [
         "text_QG34cV",
-        "judge_me_reviews_preview_badge_kxLE73",
         "judge_me_reviews_review_widget_JnbHNM"
       ],
       "name": "Review Section",
@@ -3317,17 +3312,6 @@
         "padding-block-start": 0,
         "padding-block-end": 0
       }
-    },
-    "custom_liquid_3VHUEf": {
-      "type": "custom-liquid",
-      "name": "t:names.custom_liquid",
-      "settings": {
-        "custom_liquid": "",
-        "color_scheme": "",
-        "section_width": "page-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
     }
   },
   "order": [
@@ -3341,7 +3325,6 @@
     "product_recommendations_qggXJq",
     "17853051371451bcb6",
     "product_sticky_atc_wiQqBV",
-    "slideshow_YdKr7L",
-    "custom_liquid_3VHUEf"
+    "slideshow_YdKr7L"
   ]
 }

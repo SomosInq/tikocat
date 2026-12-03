@@ -827,7 +827,6 @@
   },
   "platform_customizations": {
     "custom_css": [
-      "@media (max-width: 749px) {.media-gallery__mobile-controls {display: none !important; } slideshow-controls[thumbnails] {display: flex !important; width: 100% !important; position: static !important; margin-top: 12px !important; order: 2 !important; } .slideshow-controls__thumbnails-container {overflow-x: auto !important; scrollbar-width: none; } .slideshow-controls__thumbnails {display: flex !important; flex-flow: row nowrap !important; gap: 8px !important; padding: 4px 16px !important; } .slideshow-controls__thumbnail {flex: 0 0 60px !important; height: 60px !important; }}",
       "slideshow-arrows {mix-blend-mode: normal !important;}",
       ".media-gallery--carousel slideshow-arrows .slideshow-control {background: #10069f; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; padding: 0; margin: 0 16px;}",
       ".media-gallery--carousel slideshow-arrows svg {stroke: #dbb88f; width: 24px; height: 24px;}"

@@ -1588,7 +1588,7 @@
                       "name": "t:names.group",
                       "settings": {
                         "content_direction": "row",
-                        "vertical_on_mobile": true,
+                        "vertical_on_mobile": false,
                         "horizontal_alignment": "flex-start",
                         "vertical_alignment": "center",
                         "align_baseline": false,
@@ -1673,190 +1673,190 @@
                         "menu_7wHeaP",
                         "menu_PnqF93"
                       ]
-                    },
-                    "menu_g6pGpV": {
-                      "type": "menu",
-                      "name": "t:names.menu",
-                      "settings": {
-                        "menu": "footer-support",
-                        "heading": "Support",
-                        "menu_spacing": 12,
-                        "show_as_accordion": false,
-                        "accordion_icon": "caret",
-                        "accordion_dividers": false,
-                        "inherit_color_scheme": true,
-                        "color_scheme": "",
-                        "heading_preset": "h3",
-                        "link_preset": "paragraph",
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    },
-                    "group_XmFbNF": {
-                      "type": "group",
-                      "name": "Social link",
-                      "settings": {
-                        "content_direction": "column",
-                        "vertical_on_mobile": true,
-                        "horizontal_alignment": "flex-start",
-                        "vertical_alignment": "center",
-                        "align_baseline": false,
-                        "horizontal_alignment_flex_direction_column": "flex-start",
-                        "vertical_alignment_flex_direction_column": "center",
-                        "horizontal_alignment_mobile": "",
-                        "vertical_alignment_mobile": "",
-                        "gap": 12,
-                        "width": "fill",
-                        "custom_width": 100,
-                        "width_mobile": "fill",
-                        "custom_width_mobile": 100,
-                        "height": "fit",
-                        "custom_height": 100,
-                        "inherit_color_scheme": true,
-                        "color_scheme": "",
-                        "background_media": "none",
-                        "video_position": "cover",
-                        "background_image_position": "cover",
-                        "match_image_aspect_ratio": false,
-                        "border": "none",
-                        "border_width": 1,
-                        "border_opacity": 100,
-                        "border_radius": 0,
-                        "toggle_overlay": false,
-                        "overlay_color": "#00000026",
-                        "overlay_style": "solid",
-                        "gradient_direction": "to top",
-                        "link": "",
-                        "open_in_new_tab": false,
-                        "placeholder": "",
-                        "padding-block-start": 20,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {
-                        "social_links_HwAxqT": {
-                          "type": "social-links",
-                          "name": "t:names.social_media_links",
-                          "settings": {
-                            "facebook_url": "https://www.facebook.com/tikocat",
-                            "instagram_url": "",
-                            "youtube_url": "",
-                            "tiktok_url": "",
-                            "twitter_url": "",
-                            "threads_url": "",
-                            "linkedin_url": "",
-                            "bluesky_url": "",
-                            "snapchat_url": "",
-                            "pinterest_url": "",
-                            "tumblr_url": "",
-                            "vimeo_url": "",
-                            "custom_url": ""
-                          },
-                          "blocks": {}
-                        },
-                        "social_links_HfJb6d": {
-                          "type": "social-links",
-                          "name": "t:names.social_media_links",
-                          "settings": {
-                            "facebook_url": "",
-                            "instagram_url": "https://instagram.com/tikocat",
-                            "youtube_url": "",
-                            "tiktok_url": "",
-                            "twitter_url": "",
-                            "threads_url": "",
-                            "linkedin_url": "",
-                            "bluesky_url": "",
-                            "snapchat_url": "",
-                            "pinterest_url": "",
-                            "tumblr_url": "",
-                            "vimeo_url": "",
-                            "custom_url": ""
-                          },
-                          "blocks": {}
-                        },
-                        "social_links_yFq3UW": {
-                          "type": "social-links",
-                          "name": "t:names.social_media_links",
-                          "settings": {
-                            "facebook_url": "",
-                            "instagram_url": "",
-                            "youtube_url": "https://www.youtube.com/tikocat",
-                            "tiktok_url": "",
-                            "twitter_url": "",
-                            "threads_url": "",
-                            "linkedin_url": "",
-                            "bluesky_url": "",
-                            "snapchat_url": "",
-                            "pinterest_url": "",
-                            "tumblr_url": "",
-                            "vimeo_url": "",
-                            "custom_url": ""
-                          },
-                          "blocks": {}
-                        },
-                        "social_links_xHfzQC": {
-                          "type": "social-links",
-                          "name": "t:names.social_media_links",
-                          "settings": {
-                            "facebook_url": "",
-                            "instagram_url": "",
-                            "youtube_url": "",
-                            "tiktok_url": "https://tiktok.com/tikocat",
-                            "twitter_url": "",
-                            "threads_url": "",
-                            "linkedin_url": "",
-                            "bluesky_url": "",
-                            "snapchat_url": "",
-                            "pinterest_url": "",
-                            "tumblr_url": "",
-                            "vimeo_url": "",
-                            "custom_url": ""
-                          },
-                          "blocks": {}
-                        },
-                        "social_links_U47x8T": {
-                          "type": "social-links",
-                          "name": "t:names.social_media_links",
-                          "settings": {
-                            "facebook_url": "",
-                            "instagram_url": "",
-                            "youtube_url": "",
-                            "tiktok_url": "",
-                            "twitter_url": "",
-                            "threads_url": "",
-                            "linkedin_url": "",
-                            "bluesky_url": "",
-                            "snapchat_url": "",
-                            "pinterest_url": "https://pinterest.com/tikocat",
-                            "tumblr_url": "",
-                            "vimeo_url": "",
-                            "custom_url": ""
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "social_links_HwAxqT",
-                        "social_links_HfJb6d",
-                        "social_links_yFq3UW",
-                        "social_links_xHfzQC",
-                        "social_links_U47x8T"
-                      ]
                     }
                   },
                   "block_order": [
-                    "group_k8n4pn",
-                    "menu_g6pGpV",
-                    "group_XmFbNF"
+                    "group_k8n4pn"
+                  ]
+                },
+                "menu_Y4geBP": {
+                  "type": "menu",
+                  "name": "t:names.menu",
+                  "settings": {
+                    "menu": "footer-support",
+                    "heading": "Support",
+                    "menu_spacing": 12,
+                    "show_as_accordion": false,
+                    "accordion_icon": "caret",
+                    "accordion_dividers": false,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "heading_preset": "h3",
+                    "link_preset": "paragraph",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "group_ifiezF": {
+                  "type": "group",
+                  "name": "Social link",
+                  "settings": {
+                    "content_direction": "column",
+                    "vertical_on_mobile": true,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "horizontal_alignment_mobile": "",
+                    "vertical_alignment_mobile": "",
+                    "gap": 12,
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "custom_height": 100,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "background_media": "none",
+                    "video_position": "cover",
+                    "background_image_position": "cover",
+                    "match_image_aspect_ratio": false,
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
+                    "link": "",
+                    "open_in_new_tab": false,
+                    "placeholder": "",
+                    "padding-block-start": 20,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "social_links_BfmMiC": {
+                      "type": "social-links",
+                      "name": "t:names.social_media_links",
+                      "settings": {
+                        "facebook_url": "https://www.facebook.com/tikocat",
+                        "instagram_url": "",
+                        "youtube_url": "",
+                        "tiktok_url": "",
+                        "twitter_url": "",
+                        "threads_url": "",
+                        "linkedin_url": "",
+                        "bluesky_url": "",
+                        "snapchat_url": "",
+                        "pinterest_url": "",
+                        "tumblr_url": "",
+                        "vimeo_url": "",
+                        "custom_url": ""
+                      },
+                      "blocks": {}
+                    },
+                    "social_links_kkTf3d": {
+                      "type": "social-links",
+                      "name": "t:names.social_media_links",
+                      "settings": {
+                        "facebook_url": "",
+                        "instagram_url": "https://instagram.com/tikocat",
+                        "youtube_url": "",
+                        "tiktok_url": "",
+                        "twitter_url": "",
+                        "threads_url": "",
+                        "linkedin_url": "",
+                        "bluesky_url": "",
+                        "snapchat_url": "",
+                        "pinterest_url": "",
+                        "tumblr_url": "",
+                        "vimeo_url": "",
+                        "custom_url": ""
+                      },
+                      "blocks": {}
+                    },
+                    "social_links_6pDQex": {
+                      "type": "social-links",
+                      "name": "t:names.social_media_links",
+                      "settings": {
+                        "facebook_url": "",
+                        "instagram_url": "",
+                        "youtube_url": "https://www.youtube.com/tikocat",
+                        "tiktok_url": "",
+                        "twitter_url": "",
+                        "threads_url": "",
+                        "linkedin_url": "",
+                        "bluesky_url": "",
+                        "snapchat_url": "",
+                        "pinterest_url": "",
+                        "tumblr_url": "",
+                        "vimeo_url": "",
+                        "custom_url": ""
+                      },
+                      "blocks": {}
+                    },
+                    "social_links_jNgK3X": {
+                      "type": "social-links",
+                      "name": "t:names.social_media_links",
+                      "settings": {
+                        "facebook_url": "",
+                        "instagram_url": "",
+                        "youtube_url": "",
+                        "tiktok_url": "https://tiktok.com/tikocat",
+                        "twitter_url": "",
+                        "threads_url": "",
+                        "linkedin_url": "",
+                        "bluesky_url": "",
+                        "snapchat_url": "",
+                        "pinterest_url": "",
+                        "tumblr_url": "",
+                        "vimeo_url": "",
+                        "custom_url": ""
+                      },
+                      "blocks": {}
+                    },
+                    "social_links_etpUei": {
+                      "type": "social-links",
+                      "name": "t:names.social_media_links",
+                      "settings": {
+                        "facebook_url": "",
+                        "instagram_url": "",
+                        "youtube_url": "",
+                        "tiktok_url": "",
+                        "twitter_url": "",
+                        "threads_url": "",
+                        "linkedin_url": "",
+                        "bluesky_url": "",
+                        "snapchat_url": "",
+                        "pinterest_url": "https://pinterest.com/tikocat",
+                        "tumblr_url": "",
+                        "vimeo_url": "",
+                        "custom_url": ""
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "social_links_BfmMiC",
+                    "social_links_kkTf3d",
+                    "social_links_6pDQex",
+                    "social_links_jNgK3X",
+                    "social_links_etpUei"
                   ]
                 }
               },
               "block_order": [
-                "group_ed79p6"
+                "group_ed79p6",
+                "menu_Y4geBP",
+                "group_ifiezF"
               ]
             }
           },

@@ -2825,7 +2825,6 @@
             "carousel_buttons_QWm4cH": {
               "type": "carousel-buttons",
               "name": "t:names.carousel_buttons",
-              "disabled": true,
               "settings": {
                 "icon_style": "chevron",
                 "icon_shape": "circle"
@@ -3046,7 +3045,7 @@
         "mobile_columns": "2",
         "columns_gap": 21,
         "rows_gap": 24,
-        "icons_style": "arrow",
+        "icons_style": "none",
         "icons_shape": "circle",
         "section_width": "page-width",
         "gap": 28,

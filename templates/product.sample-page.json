@@ -2825,6 +2825,7 @@
             "carousel_buttons_QWm4cH": {
               "type": "carousel-buttons",
               "name": "t:names.carousel_buttons",
+              "disabled": true,
               "settings": {
                 "icon_style": "chevron",
                 "icon_shape": "circle"

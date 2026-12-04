@@ -213,7 +213,7 @@
                   "settings": {
                     "image": "shopify://shop_images/homepage_banner_pc_2.jpg_1.png",
                     "link": "",
-                    "image_ratio": "adapt",
+                    "image_ratio": "landscape",
                     "width": "fill",
                     "custom_width": 30,
                     "width_mobile": "fill",

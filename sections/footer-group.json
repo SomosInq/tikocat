@@ -76,7 +76,7 @@
                 "wrap": "pretty",
                 "color": "var(--color-foreground)",
                 "show_custom_color": true,
-                "custom_color": "#FFFFFF",
+                "custom_color": "#10069F",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -106,7 +106,7 @@
                 "wrap": "pretty",
                 "color": "var(--color-foreground)",
                 "show_custom_color": true,
-                "custom_color": "#FFFFFF",
+                "custom_color": "#10069F",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -163,7 +163,7 @@
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-inline-end": 100
           },
           "blocks": {
             "email_signup_zA9ebD": {
@@ -191,7 +191,7 @@
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
-                "padding-inline-end": 0
+                "padding-inline-end": 100
               },
               "blocks": {}
             }
@@ -204,6 +204,10 @@
       "block_order": [
         "group_f3FEqQ",
         "group_DpyEBY"
+      ],
+      "custom_css": [
+        ".email-signup__button {background-color: #10069f !important; --button-background-color: #000000 !important; color: #ffffff !important; --button-color: #ffffff !important; box-shadow: none !important; border: 0px solid transparent !important; border-radius: 60px !important;}",
+        ".email-signup__button:hover,.email-signup__button:focus {background-color: #f2f2ff !important; --button-background-color: #f2f2ff !important; color: #000000 !important; --button-color: #000000 !important;}"
       ],
       "name": "Email newsletter",
       "settings": {
@@ -227,11 +231,11 @@
         "border_opacity": 100,
         "border_radius": 0,
         "toggle_overlay": true,
-        "overlay_color": "#DBB8FF",
+        "overlay_color": "#F2F2FF",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 0,
-        "padding-block-end": 0
+        "padding-block-start": 10,
+        "padding-block-end": 10
       }
     },
     "footer_m9NzUG": {

@@ -529,7 +529,7 @@
         "columns": 3,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
-        "columns_gap": 8,
+        "columns_gap": 15,
         "rows_gap": 16,
         "icons_style": "chevron",
         "icons_shape": "circle",
@@ -539,11 +539,23 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "custom_liquid_Cg6JEA": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
     }
   },
   "order": [
     "section_QVtaRL",
     "main",
-    "featured_blog_posts_F9Nq4y"
+    "featured_blog_posts_F9Nq4y",
+    "custom_liquid_Cg6JEA"
   ]
 }

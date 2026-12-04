@@ -432,7 +432,7 @@
                         "padding-block-start": 10,
                         "padding-block-end": 0,
                         "padding-inline-start": 20,
-                        "padding-inline-end": 0
+                        "padding-inline-end": 20
                       },
                       "blocks": {}
                     }

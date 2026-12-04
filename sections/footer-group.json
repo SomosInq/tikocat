@@ -326,15 +326,23 @@
                 "padding-inline-end": 0
               },
               "blocks": {
-                "icon_XcDENr": {
-                  "type": "icon",
-                  "name": "t:names.icon",
+                "logo_eRCdAj": {
+                  "type": "logo",
+                  "name": "t:names.logo",
                   "settings": {
-                    "icon": "price_tag",
-                    "image_upload": "shopify://shop_images/Layer_1_2.svg",
-                    "width": 142,
-                    "link": "",
-                    "open_in_new_tab": false
+                    "inverse": false,
+                    "font": "heading",
+                    "unit": "pixel",
+                    "percent_width": 100,
+                    "pixel_height": 104,
+                    "custom_mobile_size": false,
+                    "unit_mobile": "percent",
+                    "percent_width_mobile": 100,
+                    "pixel_height_mobile": 120,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 },
@@ -496,7 +504,7 @@
                 }
               },
               "block_order": [
-                "icon_XcDENr",
+                "logo_eRCdAj",
                 "text_yNWWzB",
                 "email_signup_cdBhdt",
                 "group_wiqCPH"
@@ -527,7 +535,7 @@
                 "vertical_alignment_flex_direction_column": "center",
                 "horizontal_alignment_mobile": "",
                 "vertical_alignment_mobile": "",
-                "gap": 33,
+                "gap": 0,
                 "width": "fill",
                 "custom_width": 100,
                 "width_mobile": "fill",
@@ -642,31 +650,7 @@
                         "padding-inline-start": 0,
                         "padding-inline-end": 0
                       },
-                      "blocks": {
-                        "logo_DgQMke": {
-                          "type": "logo",
-                          "name": "t:names.logo",
-                          "settings": {
-                            "inverse": true,
-                            "font": "heading",
-                            "unit": "pixel",
-                            "percent_width": 100,
-                            "pixel_height": 48,
-                            "custom_mobile_size": false,
-                            "unit_mobile": "percent",
-                            "percent_width_mobile": 100,
-                            "pixel_height_mobile": 120,
-                            "padding-block-start": 0,
-                            "padding-block-end": 0,
-                            "padding-inline-start": 0,
-                            "padding-inline-end": 0
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "logo_DgQMke"
-                      ]
+                      "blocks": {}
                     }
                   },
                   "block_order": [
@@ -778,12 +762,102 @@
                         "padding-inline-end": 0
                       },
                       "blocks": {}
+                    },
+                    "group_WaPArC": {
+                      "type": "group",
+                      "name": "t:names.group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": true,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "align_baseline": false,
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "horizontal_alignment_mobile": "",
+                        "vertical_alignment_mobile": "",
+                        "gap": 12,
+                        "width": "fill",
+                        "custom_width": 100,
+                        "width_mobile": "fill",
+                        "custom_width_mobile": 100,
+                        "height": "fit",
+                        "custom_height": 100,
+                        "inherit_color_scheme": true,
+                        "color_scheme": "",
+                        "background_media": "none",
+                        "video_position": "cover",
+                        "background_image_position": "cover",
+                        "match_image_aspect_ratio": false,
+                        "border": "none",
+                        "border_width": 1,
+                        "border_opacity": 100,
+                        "border_radius": 0,
+                        "toggle_overlay": false,
+                        "overlay_color": "#00000026",
+                        "overlay_style": "solid",
+                        "gradient_direction": "to top",
+                        "link": "",
+                        "open_in_new_tab": false,
+                        "placeholder": "",
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {
+                        "social_links_N3WGQN": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "settings": {
+                            "facebook_url": "https://www.facebook.com/tikocat",
+                            "instagram_url": "",
+                            "youtube_url": "",
+                            "tiktok_url": "",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        },
+                        "social_links_8q3iet": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "settings": {
+                            "facebook_url": "",
+                            "instagram_url": "https://instagram.com/tikocat",
+                            "youtube_url": "",
+                            "tiktok_url": "",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "social_links_N3WGQN",
+                        "social_links_8q3iet"
+                      ]
                     }
                   },
                   "block_order": [
                     "menu_QPPLge",
                     "menu_yU9K7Q",
-                    "menu_q88nqG"
+                    "menu_q88nqG",
+                    "group_WaPArC"
                   ]
                 }
               },

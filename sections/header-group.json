@@ -1784,7 +1784,7 @@
       "type": "custom-liquid",
       "name": "t:names.custom_liquid",
       "settings": {
-        "custom_liquid": "<style>\n@media screen and (max-width: 749px) {\n\n  /* Navigation drawer */\n  .menu-drawer {\n    position: fixed !important;\n    top: var(--header-height, 60px) !important;\n    bottom: 0 !important;\n    height: auto !important;\n    max-height: calc(100dvh - var(--header-height, 60px)) !important;\n    overflow-y: auto !important;\n    z-index: 20 !important;\n  }\n\n}\n</style>",
+        "custom_liquid": "",
         "color_scheme": "",
         "section_width": "page-width",
         "padding-block-start": 0,

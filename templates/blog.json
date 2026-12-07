@@ -248,7 +248,7 @@
       "custom_css": [
         ".section,.hero {min-height: 0 !important; margin-top: -50px !important; margin-bottom: 0px !important;}",
         ".spacing-style,.section-content-wrapper,.hero__container {padding: 0 !important;}",
-        "h1,h2,p {margin: 0 !important; line-height: 1.2 !important;}"
+        "h1,h2,p {margin: 0 !important; line-height: 1.7 !important;}"
       ],
       "name": "Blog Header Banner",
       "settings": {

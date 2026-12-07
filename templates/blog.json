@@ -218,7 +218,7 @@
                     "custom_width": 30,
                     "width_mobile": "fill",
                     "custom_width_mobile": 100,
-                    "height": "fill",
+                    "height": "fit",
                     "border": "none",
                     "border_width": 1,
                     "border_opacity": 100,
@@ -244,6 +244,11 @@
       },
       "block_order": [
         "group_GUHAcF"
+      ],
+      "custom_css": [
+        ".section,.hero {min-height: 0 !important; margin-top: -50px !important; margin-bottom: 0px !important;}",
+        ".spacing-style,.section-content-wrapper,.hero__container {padding: 0 !important;}",
+        "h1,h2,p {margin: 0 !important; line-height: 1.2 !important;}"
       ],
       "name": "Blog Header Banner",
       "settings": {

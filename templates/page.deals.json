@@ -397,6 +397,9 @@
           ]
         }
       },
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.product-card a.contents .text-block, .product-card a.contents .text-block p {font-size: 16px !important; line-height: 1.4 !important; }}"
+      ],
       "name": "t:names.products_grid",
       "settings": {
         "collection": "grooming-essentials",
@@ -711,6 +714,9 @@
           ]
         }
       },
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.product-card a.contents .text-block, .product-card a.contents .text-block p {font-size: 16px !important; line-height: 1.4 !important; }}"
+      ],
       "name": "t:names.products_grid",
       "settings": {
         "collection": "grooming-essentials",
@@ -1025,6 +1031,9 @@
           ]
         }
       },
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.product-card a.contents .text-block, .product-card a.contents .text-block p {font-size: 16px !important; line-height: 1.4 !important; }}"
+      ],
       "name": "t:names.products_grid",
       "settings": {
         "collection": "grooming-essentials",

@@ -1779,11 +1779,23 @@
         "enable_transparent_header_collection": false,
         "collection_color_scheme": "default"
       }
+    },
+    "custom_liquid_8Xznz4": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\n@media screen and (max-width: 749px) {\n  .menu-drawer {\n    top: 100px !important;\n    height: calc(100dvh - 60px) !important;\n  }\n}\n</style>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
     }
   },
   "order": [
     "header_announcements_9jGBFp",
     "header_announcements_69NHUV",
-    "header_section"
+    "header_section",
+    "custom_liquid_8Xznz4"
   ]
 }

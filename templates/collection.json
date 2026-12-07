@@ -11,6 +11,9 @@
   "sections": {
     "page_banner_YhCbtw": {
       "type": "page-banner",
+      "custom_css": [
+        "@media screen and (max-width: 749px) {selector .product-card [ref=\"productTitleLink\"] .text-block, selector .product-card [ref=\"productTitleLink\"] p {font-size: 10px !important; line-height: 1.3 !important; }}"
+      ],
       "name": "t:names.page_banner",
       "settings": {
         "image": "shopify://shop_images/page-banner_1.png",

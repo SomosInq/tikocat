@@ -1683,7 +1683,7 @@
                   "type": "group",
                   "name": "t:names.group",
                   "settings": {
-                    "content_direction": "row",
+                    "content_direction": "column",
                     "vertical_on_mobile": false,
                     "horizontal_alignment": "flex-start",
                     "vertical_alignment": "center",
@@ -1722,6 +1722,38 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {
+                    "button_UtLazL": {
+                      "type": "button",
+                      "name": "t:names.button",
+                      "settings": {
+                        "label": "Patents",
+                        "link": "shopify://collections/all",
+                        "open_in_new_tab": false,
+                        "style_class": "link",
+                        "padding_size": "default",
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100
+                      },
+                      "blocks": {}
+                    },
+                    "button_YpFjDF": {
+                      "type": "button",
+                      "name": "t:names.button",
+                      "settings": {
+                        "label": "Shipping policy",
+                        "link": "#",
+                        "open_in_new_tab": false,
+                        "style_class": "link",
+                        "padding_size": "default",
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100
+                      },
+                      "blocks": {}
+                    },
                     "button_t77WwN": {
                       "type": "button",
                       "name": "t:names.button",
@@ -1769,29 +1801,14 @@
                         "custom_width_mobile": 100
                       },
                       "blocks": {}
-                    },
-                    "button_YpFjDF": {
-                      "type": "button",
-                      "name": "t:names.button",
-                      "settings": {
-                        "label": "Shipping policy",
-                        "link": "#",
-                        "open_in_new_tab": false,
-                        "style_class": "link",
-                        "padding_size": "default",
-                        "width": "fit-content",
-                        "custom_width": 100,
-                        "width_mobile": "fit-content",
-                        "custom_width_mobile": 100
-                      },
-                      "blocks": {}
                     }
                   },
                   "block_order": [
+                    "button_UtLazL",
+                    "button_YpFjDF",
                     "button_t77WwN",
                     "button_B4GJyr",
-                    "button_PdFAzH",
-                    "button_YpFjDF"
+                    "button_PdFAzH"
                   ]
                 },
                 "group_ifiezF": {

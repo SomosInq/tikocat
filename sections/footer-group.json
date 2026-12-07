@@ -1416,9 +1416,9 @@
                   "name": "t:names.button",
                   "settings": {
                     "label": "Track Your Order",
-                    "link": "shopify://collections/all",
+                    "link": "#order",
                     "open_in_new_tab": false,
-                    "style_class": "button",
+                    "style_class": "link",
                     "padding_size": "default",
                     "width": "fit-content",
                     "custom_width": 100,

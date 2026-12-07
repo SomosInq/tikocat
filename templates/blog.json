@@ -132,7 +132,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Welcome to Pawfect Care, a happy place for pet parents who love keeping&nbsp;their furry friends fresh,&nbsp;<br/>comfortable, and looking their best! From easy&nbsp;at-home haircuts to gentle nail care, explore simple tips, helpful insights,&nbsp;<br/>and grooming inspiration that make caring for your pets easier than ever.&nbsp;<br/>Because every pet deserves a little extra love!</p>",
+                    "text": "<p>Welcome to Pawfect Care, a happy place for pet parents who love keeping&nbsp;their furry&nbsp;<br/>friends fresh,&nbsp;comfortable, and looking their best! From easy&nbsp;at-home haircuts to gentle nail care, explore simple tips, helpful insights,&nbsp;and grooming inspiration that make caring for your pets easier than ever.&nbsp;Because every pet deserves a little extra love!</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",

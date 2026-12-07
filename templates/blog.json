@@ -136,7 +136,7 @@
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
-                    "max_width": "normal",
+                    "max_width": "none",
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-body--family)",

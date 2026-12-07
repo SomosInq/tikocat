@@ -31,7 +31,7 @@
             "width_mobile": "fill",
             "custom_width_mobile": 100,
             "height": "fill",
-            "custom_height": 30,
+            "custom_height": 20,
             "inherit_color_scheme": true,
             "color_scheme": "",
             "background_media": "none",
@@ -70,7 +70,7 @@
                 "vertical_alignment_mobile": "",
                 "gap": 12,
                 "width": "custom",
-                "custom_width": 50,
+                "custom_width": 60,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fit",
@@ -245,7 +245,7 @@
       "block_order": [
         "group_GUHAcF"
       ],
-      "name": "t:names.custom_section",
+      "name": "Blog Header Banner",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,

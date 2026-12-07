@@ -62,9 +62,9 @@
             "border_opacity": 100,
             "border_radius": 0,
             "padding-block-start": 0,
-            "padding-block-end": 24,
+            "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-inline-end": 100
           },
           "blocks": {
             "custom_liquid_3Rx6eh": {
@@ -468,7 +468,7 @@
         ".variant-picker legend {font-weight: bold; font-size: 16px;}",
         "#quantity-bundle-picker {scroll-margin-top: 120px;}",
         "@media (max-width: 749px) {media-gallery {padding-inline: 20px !important; }}",
-        "@media (min-width: 750px) {media-gallery {padding-inline: 60px !important; }}"
+        "@media (min-width: 750px) {media-gallery {padding-left: 100px !important; padding-right: 40px !important; }}"
       ],
       "settings": {
         "content_width": "content-center-aligned",

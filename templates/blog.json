@@ -784,7 +784,7 @@
         "custom_liquid": "<div class=\"tk-divider tk-divider--gradient\"></div>\n\n<style>\n.tk-divider--gradient {\n  width: 100%;\n  height: 2px;\n  background: linear-gradient(\n    90deg,\n    transparent,\n    #10069F 20%,\n    #10069F 80%,\n    transparent\n  );\n  margin: 0px 0;\n}\n</style>",
         "color_scheme": "",
         "section_width": "page-width",
-        "padding-block-start": 0,
+        "padding-block-start": 30,
         "padding-block-end": 0
       }
     },

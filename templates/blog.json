@@ -246,7 +246,7 @@
         "group_GUHAcF"
       ],
       "custom_css": [
-        ".text-block {align-self: center; position: relative; top: 0px; left: 750px;}"
+        ".text-block {align-self: center; position: relative; top: 0px; left: 300px;}"
       ],
       "name": "Blog Header Banner",
       "settings": {

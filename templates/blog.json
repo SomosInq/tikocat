@@ -68,7 +68,7 @@
                 "vertical_alignment_flex_direction_column": "center",
                 "horizontal_alignment_mobile": "",
                 "vertical_alignment_mobile": "",
-                "gap": 12,
+                "gap": 16,
                 "width": "custom",
                 "custom_width": 50,
                 "width_mobile": "fit-content",
@@ -245,11 +245,7 @@
       "block_order": [
         "group_GUHAcF"
       ],
-      "custom_css": [
-        ".section,.hero {min-height: 0 !important; margin-top: 0px !important; margin-bottom: 0px !important;}",
-        ".spacing-style,.section-content-wrapper,.hero__container {padding: 0 !important;}",
-        "h1,h2,p {margin: 0 !important; line-height: 1.7 !important;}"
-      ],
+      "custom_css": [],
       "name": "Blog Header Banner",
       "settings": {
         "content_direction": "column",

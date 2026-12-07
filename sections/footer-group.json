@@ -1647,12 +1647,12 @@
                           },
                           "blocks": {}
                         },
-                        "menu_PnqF93": {
+                        "menu_khGQYr": {
                           "type": "menu",
                           "name": "t:names.menu",
                           "settings": {
-                            "menu": "footer-about",
-                            "heading": "About",
+                            "menu": "footer-support",
+                            "heading": "Support",
                             "menu_spacing": 12,
                             "show_as_accordion": false,
                             "accordion_icon": "caret",
@@ -1671,7 +1671,7 @@
                       },
                       "block_order": [
                         "menu_7wHeaP",
-                        "menu_PnqF93"
+                        "menu_khGQYr"
                       ]
                     }
                   },
@@ -1679,33 +1679,12 @@
                     "group_k8n4pn"
                   ]
                 },
-                "menu_Y4geBP": {
-                  "type": "menu",
-                  "name": "t:names.menu",
-                  "settings": {
-                    "menu": "footer-support",
-                    "heading": "Support",
-                    "menu_spacing": 12,
-                    "show_as_accordion": false,
-                    "accordion_icon": "caret",
-                    "accordion_dividers": false,
-                    "inherit_color_scheme": true,
-                    "color_scheme": "",
-                    "heading_preset": "h3",
-                    "link_preset": "paragraph",
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "group_ifiezF": {
+                "group_BpP3yB": {
                   "type": "group",
-                  "name": "Social link",
+                  "name": "t:names.group",
                   "settings": {
-                    "content_direction": "column",
-                    "vertical_on_mobile": true,
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
                     "horizontal_alignment": "flex-start",
                     "vertical_alignment": "center",
                     "align_baseline": false,
@@ -1716,6 +1695,121 @@
                     "gap": 12,
                     "width": "fill",
                     "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "custom_height": 100,
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "background_media": "none",
+                    "video_position": "cover",
+                    "background_image_position": "cover",
+                    "match_image_aspect_ratio": false,
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
+                    "link": "",
+                    "open_in_new_tab": false,
+                    "placeholder": "",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "button_t77WwN": {
+                      "type": "button",
+                      "name": "t:names.button",
+                      "settings": {
+                        "label": "Refund policy",
+                        "link": "#",
+                        "open_in_new_tab": false,
+                        "style_class": "link",
+                        "padding_size": "default",
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100
+                      },
+                      "blocks": {}
+                    },
+                    "button_B4GJyr": {
+                      "type": "button",
+                      "name": "t:names.button",
+                      "settings": {
+                        "label": "Privacy policy",
+                        "link": "shopify://policies/privacy-policy",
+                        "open_in_new_tab": false,
+                        "style_class": "link",
+                        "padding_size": "default",
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100
+                      },
+                      "blocks": {}
+                    },
+                    "button_PdFAzH": {
+                      "type": "button",
+                      "name": "t:names.button",
+                      "settings": {
+                        "label": "Terms of service",
+                        "link": "#",
+                        "open_in_new_tab": false,
+                        "style_class": "link",
+                        "padding_size": "default",
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100
+                      },
+                      "blocks": {}
+                    },
+                    "button_YpFjDF": {
+                      "type": "button",
+                      "name": "t:names.button",
+                      "settings": {
+                        "label": "Shipping policy",
+                        "link": "#",
+                        "open_in_new_tab": false,
+                        "style_class": "link",
+                        "padding_size": "default",
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "button_t77WwN",
+                    "button_B4GJyr",
+                    "button_PdFAzH",
+                    "button_YpFjDF"
+                  ]
+                },
+                "group_ifiezF": {
+                  "type": "group",
+                  "name": "Social link",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": true,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "horizontal_alignment_mobile": "",
+                    "vertical_alignment_mobile": "",
+                    "gap": 12,
+                    "width": "fill",
+                    "custom_width": 29,
                     "width_mobile": "fill",
                     "custom_width_mobile": 100,
                     "height": "fit",
@@ -1748,89 +1842,9 @@
                       "name": "t:names.social_media_links",
                       "settings": {
                         "facebook_url": "https://www.facebook.com/tikocat",
-                        "instagram_url": "",
-                        "youtube_url": "",
-                        "tiktok_url": "",
-                        "twitter_url": "",
-                        "threads_url": "",
-                        "linkedin_url": "",
-                        "bluesky_url": "",
-                        "snapchat_url": "",
-                        "pinterest_url": "",
-                        "tumblr_url": "",
-                        "vimeo_url": "",
-                        "custom_url": ""
-                      },
-                      "blocks": {}
-                    },
-                    "social_links_kkTf3d": {
-                      "type": "social-links",
-                      "name": "t:names.social_media_links",
-                      "settings": {
-                        "facebook_url": "",
                         "instagram_url": "https://instagram.com/tikocat",
-                        "youtube_url": "",
-                        "tiktok_url": "",
-                        "twitter_url": "",
-                        "threads_url": "",
-                        "linkedin_url": "",
-                        "bluesky_url": "",
-                        "snapchat_url": "",
-                        "pinterest_url": "",
-                        "tumblr_url": "",
-                        "vimeo_url": "",
-                        "custom_url": ""
-                      },
-                      "blocks": {}
-                    },
-                    "social_links_6pDQex": {
-                      "type": "social-links",
-                      "name": "t:names.social_media_links",
-                      "settings": {
-                        "facebook_url": "",
-                        "instagram_url": "",
                         "youtube_url": "https://www.youtube.com/tikocat",
-                        "tiktok_url": "",
-                        "twitter_url": "",
-                        "threads_url": "",
-                        "linkedin_url": "",
-                        "bluesky_url": "",
-                        "snapchat_url": "",
-                        "pinterest_url": "",
-                        "tumblr_url": "",
-                        "vimeo_url": "",
-                        "custom_url": ""
-                      },
-                      "blocks": {}
-                    },
-                    "social_links_jNgK3X": {
-                      "type": "social-links",
-                      "name": "t:names.social_media_links",
-                      "settings": {
-                        "facebook_url": "",
-                        "instagram_url": "",
-                        "youtube_url": "",
                         "tiktok_url": "https://tiktok.com/tikocat",
-                        "twitter_url": "",
-                        "threads_url": "",
-                        "linkedin_url": "",
-                        "bluesky_url": "",
-                        "snapchat_url": "",
-                        "pinterest_url": "",
-                        "tumblr_url": "",
-                        "vimeo_url": "",
-                        "custom_url": ""
-                      },
-                      "blocks": {}
-                    },
-                    "social_links_etpUei": {
-                      "type": "social-links",
-                      "name": "t:names.social_media_links",
-                      "settings": {
-                        "facebook_url": "",
-                        "instagram_url": "",
-                        "youtube_url": "",
-                        "tiktok_url": "",
                         "twitter_url": "",
                         "threads_url": "",
                         "linkedin_url": "",
@@ -1845,17 +1859,13 @@
                     }
                   },
                   "block_order": [
-                    "social_links_BfmMiC",
-                    "social_links_kkTf3d",
-                    "social_links_6pDQex",
-                    "social_links_jNgK3X",
-                    "social_links_etpUei"
+                    "social_links_BfmMiC"
                   ]
                 }
               },
               "block_order": [
                 "group_ed79p6",
-                "menu_Y4geBP",
+                "group_BpP3yB",
                 "group_ifiezF"
               ]
             }
@@ -1886,7 +1896,7 @@
       "type": "custom-liquid",
       "name": "Social icons style",
       "settings": {
-        "custom_liquid": "<style>\n.social-icons__icon-wrapper {\n  min-height: var(--icon-size-lg);\n  width: auto !important;\n}\n\n.social-icons__icon-wrapper a {\n  display: inline-flex !important;\n  align-items: center;\n  gap: 0.5rem;\n  text-decoration: none;\n  color: inherit;\n}\n\n.social-icons__icon {\n  order: 1 !important;\n  display: block !important;\n}\n\n.social-icons__icon-label {\n  order: 2 !important;\n  display: inline-block !important;\n  font-size: 0.875rem;\n}\n</style>",
+        "custom_liquid": "<style>\n.social-icons__icon-wrapper {\n  min-height: var(--icon-size-lg);\n  width: auto !important;\n}\n\n.social-icons__icon-wrapper a {\n  display: inline-flex !important;\n  align-items: center;\n  gap: 0.5rem;\n  text-decoration: none;\n  color: inherit;\n}\n\n.social-icons__icon {\n  order: 1 !important;\n  display: block !important;\n}\n\n.social-icons__icon-label {\n  order: 2 !important;\n  display: inline-block !important;\n  font-size: 0.875rem;\n}\n\n/* Desktop: show social icon labels */\n@media screen and (min-width: 750px) {\n  .social-icons__icon-label {\n    display: inline-block !important;\n  }\n}\n\n/* Mobile: hide social icon labels */\n@media screen and (max-width: 749px) {\n  .social-icons__icon-label {\n    display: none !important;\n  }\n}\n\n/* Mobile: adjust social icon size */\n@media screen and (max-width: 749px) {\n  .social-icons__icon {\n    width: 45px !important;\n    height: 45px !important;\n  }\n}\n\n/* Mobile: social icons layout */\n@media screen and (max-width: 749px) {\n\n  /* 图标之间的间距 */\n  .social-icons__icon-wrapper {\n    gap: 16px !important;\n  }\n\n  /* 图标左右间距 */\n  .social-icons__icon-wrapper a {\n    margin-left: 6px !important;\n    margin-right: 6px !important;\n  }\n\n  /* 整组图标左右移动 */\n  .social-icons__icon-wrapper {\n    position: relative;\n    left: 0px;\n  }\n\n}\n</style>",
         "color_scheme": "",
         "section_width": "full-width",
         "padding-block-start": 0,

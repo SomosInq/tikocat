@@ -766,6 +766,28 @@
         "padding-block-end": 48
       }
     },
+    "custom_liquid_6cWXwW": {
+      "type": "custom-liquid",
+      "name": "Botton",
+      "settings": {
+        "custom_liquid": "<div class=\"to-top-button\" id=\"to-top-button\">\n  <button type=\"button\" aria-label=\"Back to top\">\n    To Top\n  </button>\n</div>\n\n<style>\n  .to-top-button {\n    position: fixed;\n    left: 40px;\n    top: 65%;\n    transform: translateY(-50%);\n    z-index: 999;\n  }\n\n  .to-top-button button {\n    background: #FFFFFF;\n    color: #000000;\n    border: 1px solid #000000;\n    padding: 12px 18px;\n    font-size: 13px;\n    font-weight: 600;\n    cursor: pointer;\n    transition: background 0.25s ease, color 0.25s ease;\n  }\n\n  /* Desktop Hover */\n  @media (hover: hover) and (pointer: fine) {\n    .to-top-button button:hover {\n      background: #10069F;\n      color: #FFFFFF;\n      border-color: #10069F;\n    }\n  }\n\n  /* Mobile */\n  @media (max-width: 767px) {\n    .to-top-button {\n      left: 10px;\n    }\n\n    .to-top-button button {\n      padding: 10px 13px;\n      font-size: 12px;\n    }\n  }\n</style>\n\n<script>\n  (function () {\n    var button = document.querySelector(\n      '#to-top-button button'\n    );\n\n    if (!button) return;\n\n    button.addEventListener('click', function () {\n      window.scrollTo({\n        top: 0,\n        behavior: 'smooth'\n      });\n    });\n  })();\n</script>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "custom_liquid_q6fAYe": {
+      "type": "custom-liquid",
+      "name": "Divider Line",
+      "settings": {
+        "custom_liquid": "<div class=\"tk-divider tk-divider--gradient\"></div>\n\n<style>\n.tk-divider--gradient {\n  width: 100%;\n  height: 2px;\n  background: linear-gradient(\n    90deg,\n    transparent,\n    #10069F 20%,\n    #10069F 80%,\n    transparent\n  );\n  margin: 0px 0;\n}\n</style>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
     "custom_liquid_Cg6JEA": {
       "type": "custom-liquid",
       "name": "Value Propositions",
@@ -776,17 +798,6 @@
         "padding-block-start": 60,
         "padding-block-end": 60
       }
-    },
-    "custom_liquid_q6fAYe": {
-      "type": "custom-liquid",
-      "name": "t:names.custom_liquid",
-      "settings": {
-        "custom_liquid": "<div class=\"tk-divider tk-divider--gradient\"></div>\n\n<style>\n.tk-divider--gradient {\n  width: 100%;\n  height: 2px;\n  background: linear-gradient(\n    90deg,\n    transparent,\n    #10069F 20%,\n    #10069F 80%,\n    transparent\n  );\n  margin: 0px 0;\n}\n</style>",
-        "color_scheme": "",
-        "section_width": "page-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
     }
   },
   "order": [
@@ -794,6 +805,7 @@
     "section_hXaFBD",
     "main",
     "featured_blog_posts_F9Nq4y",
+    "custom_liquid_6cWXwW",
     "custom_liquid_q6fAYe",
     "custom_liquid_Cg6JEA"
   ]

@@ -9,6 +9,17 @@
  */
 {
   "sections": {
+    "custom_liquid_Vn4YcL": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\n@media(min-width:750px){\n.section-content-wrapper:has(.blog-post-featured-image){\ndisplay:grid!important;\ngrid-template-columns:1fr 1fr;\nalign-items:stretch!important;\ngap:0!important;\n}\n\n.text-block--AS2w0bURyS2tvcXNkR__blog-post-title{\ngrid-column:1;\ngrid-row:1;\nbackground:#F2F2FF;\npadding:40px!important;\nbox-sizing:border-box;\ndisplay:flex;\nalign-items:center;\nmin-height:100%;\n}\n\n#shopify-block-AWmYwOU00Z3ovVzIxd__blog-post-details{\ngrid-column:1;\ngrid-row:2;\nbackground:#F2F2FF;\npadding:0 40px 30px!important;\nbox-sizing:border-box;\n}\n\n#shopify-block-AWmYwOU00Z3ovVzIxd__blog-post-details .blog-post-details{\njustify-content:flex-start!important;\npadding:0!important;\n}\n\n#shopify-block-Ac0IvdHZ6dDV0N0JjZ__blog-post-image{\ngrid-column:2;\ngrid-row:1/3;\nbackground:#F2F2FF;\npadding:30px!important;\nbox-sizing:border-box;\ndisplay:flex;\nalign-items:center;\n}\n\n.blog-post-featured-image{width:100%}\n\nheader{text-align:left}\n\n#shopify-block-Aazh3elpycmgvZ2dpU__blog-post-content{\ngrid-column:1/-1!important;\nwidth:100%!important;\nmax-width:2000px!important;\nmargin-inline:auto!important;\njustify-self:center!important;\n}\n}\n</style>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
     "section": {
       "type": "main-blog-post",
       "blocks": {
@@ -86,10 +97,7 @@
           "blocks": {}
         }
       },
-      "custom_css": [
-        "@media (min-width: 750px) {.section-content-wrapper:has(.blog-post-featured-image) {display: grid !important; grid-template-columns: 1fr 1fr; align-items: center; gap: 32px; } header {text-align: left; } .blog-post-featured-image {grid-column: 2; grid-row: 1; } #shopify-block-Aazh3elpycmgvZ2dpU__blog-post-content {grid-column: 1/-1 !important; width: 100% !important; max-width: 900px !important; margin-inline: auto !important; justify-self: center !important; }}",
-        ".blog-post-details {justify-content: flex-start !important;}"
-      ],
+      "custom_css": [],
       "settings": {
         "content_direction": "column",
         "gap": 32,
@@ -288,6 +296,7 @@
     }
   },
   "order": [
+    "custom_liquid_Vn4YcL",
     "section",
     "related_products_n6XWEX"
   ]

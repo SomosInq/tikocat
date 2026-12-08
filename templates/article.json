@@ -9,10 +9,10 @@
  */
 {
   "sections": {
-    "section_RVLRgR": {
+    "section_Pccfdi": {
       "type": "section",
       "blocks": {
-        "group_X7eiEV": {
+        "group_irmDtJ": {
           "type": "group",
           "name": "t:names.group",
           "settings": {
@@ -55,7 +55,7 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "group_3hwneb": {
+            "group_mey86B": {
               "type": "group",
               "name": "t:names.group",
               "settings": {
@@ -98,7 +98,7 @@
                 "padding-inline-end": 43
               },
               "blocks": {
-                "text_CAFD6x": {
+                "text_JWiPjT": {
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
@@ -128,11 +128,11 @@
                   },
                   "blocks": {}
                 },
-                "text_cCEtxR": {
+                "text_3V8YRJ": {
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>July 15, 2026</p>",
+                    "text": "<p>{{ closest.article.metafields.custom.publication_date | metafield_tag }}</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -160,11 +160,11 @@
                 }
               },
               "block_order": [
-                "text_CAFD6x",
-                "text_cCEtxR"
+                "text_JWiPjT",
+                "text_3V8YRJ"
               ]
             },
-            "group_zaDmQi": {
+            "group_Qjet9h": {
               "type": "group",
               "name": "t:names.group",
               "settings": {
@@ -207,15 +207,15 @@
                 "padding-inline-end": 0
               },
               "blocks": {
-                "image_DAkWLc": {
+                "image_9EP7my": {
                   "type": "image",
                   "name": "t:names.image",
                   "settings": {
                     "image": "{{ closest.article.image }}",
                     "link": "",
-                    "image_ratio": "landscape",
+                    "image_ratio": "adapt",
                     "width": "fill",
-                    "custom_width": 80,
+                    "custom_width": 30,
                     "width_mobile": "fill",
                     "custom_width_mobile": 100,
                     "height": "fit",
@@ -232,18 +232,18 @@
                 }
               },
               "block_order": [
-                "image_DAkWLc"
+                "image_9EP7my"
               ]
             }
           },
           "block_order": [
-            "group_3hwneb",
-            "group_zaDmQi"
+            "group_mey86B",
+            "group_Qjet9h"
           ]
         }
       },
       "block_order": [
-        "group_X7eiEV"
+        "group_irmDtJ"
       ],
       "custom_css": [
         ".text-block {align-self: center; position: relative; top: 0px; left: 400px;}",
@@ -557,7 +557,7 @@
     }
   },
   "order": [
-    "section_RVLRgR",
+    "section_Pccfdi",
     "section",
     "related_products_n6XWEX"
   ]

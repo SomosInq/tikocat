@@ -102,7 +102,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h2>How to Trim Your Dog's Nails at Home: A Step-by-Step Guide</h2>",
+                    "text": "<h2>{{ closest.article.title }}</h2>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -211,9 +211,9 @@
                   "type": "image",
                   "name": "t:names.image",
                   "settings": {
-                    "image": "shopify://shop_images/1d35d6a89ddffab1386b15bab92d42496b7ccc92_d83c5e0f-0333-440a-aeaa-2145d1832140.png",
+                    "image": "{{ closest.article.image }}",
                     "link": "",
-                    "image_ratio": "adapt",
+                    "image_ratio": "landscape",
                     "width": "fill",
                     "custom_width": 30,
                     "width_mobile": "fill",

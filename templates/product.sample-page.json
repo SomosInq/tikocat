@@ -341,22 +341,6 @@
               },
               "block_order": []
             },
-            "custom_liquid_PBGGDn": {
-              "type": "custom-liquid",
-              "name": "Add to cart button style",
-              "settings": {
-                "custom_liquid": "<style>\n/* ==============================\n   Tikocat Add to Cart Style\n============================== */\n\nadd-to-cart-component .add-to-cart-button {\n  position: relative !important;\n  overflow: hidden !important;\n  isolation: isolate;\n\n  /* 字体设置 */\n  font-size: 19px !important;\n  font-weight: 700 !important;\n  text-transform: uppercase !important;\n  color: #D3FF33 !important;\n\n  /* 按钮背景 */\n  background-color: #10069F !important;\n\n  /* 按钮圆角 */\n  border-radius: 8px !important;\n\n  /* 按钮内边距：上下 / 左右 */\n  padding: 35px 24px !important;\n\n  /* 保持布局 */\n  box-sizing: border-box;\n}\n\n/* 扫光效果 */\nadd-to-cart-component .add-to-cart-button::after {\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: -100%;\n  width: 55%;\n  height: 100%;\n\n  background: linear-gradient(\n    110deg,\n    transparent 0%,\n    rgba(255, 255, 255, 0.15) 25%,\n    rgba(255, 255, 255, 0.65) 50%,\n    rgba(255, 255, 255, 0.15) 75%,\n    transparent 100%\n  );\n\n  transform: skewX(-20deg);\n  animation: tkAddToCartShine 2.5s infinite;\n  pointer-events: none;\n  z-index: 5;\n}\n\n@keyframes tkAddToCartShine {\n  0% { left: -100%; }\n  80% { left: 150%; }\n  100% { left: 150%; }\n}\n\n/* 减少动态效果 */\n@media (prefers-reduced-motion: reduce) {\n  add-to-cart-component .add-to-cart-button::after {\n    animation: none;\n  }\n}\n</style>"
-              },
-              "blocks": {}
-            },
-            "custom_liquid_Fnzjra": {
-              "type": "custom-liquid",
-              "name": "Buy it now button style",
-              "settings": {
-                "custom_liquid": "<style>\n/* ==============================\n   Tikocat Buy It Now Button\n============================== */\n\n.shopify-payment-button\n.shopify-payment-button__button {\n  /* 字体大小 */\n  font-size: 20px !important;\n\n  /* 字体粗细 */\n  font-weight: 700 !important;\n\n  /* 圆角 */\n  border-radius: 8px !important;\n}\n\n/* 手机端单独设置 */\n@media (max-width: 749px) {\n  .shopify-payment-button\n  .shopify-payment-button__button {\n    font-size: 18px !important;\n    border-radius: 8px !important;\n  }\n}\n</style>"
-              },
-              "blocks": {}
-            },
             "text_qttaRn": {
               "type": "text",
               "name": "t:names.text",
@@ -461,6 +445,22 @@
               "block_order": [
                 "accordion_row_NVPGxy"
               ]
+            },
+            "custom_liquid_PBGGDn": {
+              "type": "custom-liquid",
+              "name": "Add to cart button style",
+              "settings": {
+                "custom_liquid": "<style>\n/* ==============================\n   Tikocat Add to Cart Style\n============================== */\n\nadd-to-cart-component .add-to-cart-button {\n  position: relative !important;\n  overflow: hidden !important;\n  isolation: isolate;\n\n  /* 字体设置 */\n  font-size: 19px !important;\n  font-weight: 700 !important;\n  text-transform: uppercase !important;\n  color: #D3FF33 !important;\n\n  /* 按钮背景 */\n  background-color: #10069F !important;\n\n  /* 按钮圆角 */\n  border-radius: 8px !important;\n\n  /* 按钮内边距：上下 / 左右 */\n  padding: 35px 24px !important;\n\n  /* 保持布局 */\n  box-sizing: border-box;\n}\n\n/* 扫光效果 */\nadd-to-cart-component .add-to-cart-button::after {\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: -100%;\n  width: 55%;\n  height: 100%;\n\n  background: linear-gradient(\n    110deg,\n    transparent 0%,\n    rgba(255, 255, 255, 0.15) 25%,\n    rgba(255, 255, 255, 0.65) 50%,\n    rgba(255, 255, 255, 0.15) 75%,\n    transparent 100%\n  );\n\n  transform: skewX(-20deg);\n  animation: tkAddToCartShine 2.5s infinite;\n  pointer-events: none;\n  z-index: 5;\n}\n\n@keyframes tkAddToCartShine {\n  0% { left: -100%; }\n  80% { left: 150%; }\n  100% { left: 150%; }\n}\n\n/* 减少动态效果 */\n@media (prefers-reduced-motion: reduce) {\n  add-to-cart-component .add-to-cart-button::after {\n    animation: none;\n  }\n}\n</style>"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_Fnzjra": {
+              "type": "custom-liquid",
+              "name": "Buy it now button style",
+              "settings": {
+                "custom_liquid": "<style>\n/* ==============================\n   Tikocat Buy It Now Button\n============================== */\n\n.shopify-payment-button\n.shopify-payment-button__button {\n  /* 字体大小 */\n  font-size: 20px !important;\n\n  /* 字体粗细 */\n  font-weight: 700 !important;\n\n  /* 圆角 */\n  border-radius: 8px !important;\n}\n\n/* 手机端单独设置 */\n@media (max-width: 749px) {\n  .shopify-payment-button\n  .shopify-payment-button__button {\n    font-size: 18px !important;\n    border-radius: 8px !important;\n  }\n}\n</style>"
+              },
+              "blocks": {}
             }
           },
           "block_order": [
@@ -473,11 +473,11 @@
             "custom_liquid_kAAUhh",
             "custom_liquid_qR4jVg",
             "buy_buttons_eYQEYi",
-            "custom_liquid_PBGGDn",
-            "custom_liquid_Fnzjra",
             "text_qttaRn",
             "custom_liquid_BXaBKV",
-            "accordion_3teqBh"
+            "accordion_3teqBh",
+            "custom_liquid_PBGGDn",
+            "custom_liquid_Fnzjra"
           ]
         }
       },

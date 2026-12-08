@@ -353,7 +353,7 @@
               "type": "custom-liquid",
               "name": "Buy it now style",
               "settings": {
-                "custom_liquid": "<style>\n/* ==============================\n   Tikocat Buy It Now Button\n============================== */\n\n.shopify-payment-button\n.shopify-payment-button__button {\n  /* 字体大小 */\n  font-size: 16px !important;\n\n  /* 字体粗细 */\n  font-weight: 700 !important;\n\n  /* 圆角 */\n  border-radius: 8px !important;\n}\n\n/* 手机端单独设置 */\n@media (max-width: 749px) {\n  .shopify-payment-button\n  .shopify-payment-button__button {\n    font-size: 14px !important;\n    border-radius: 8px !important;\n  }\n}\n</style>"
+                "custom_liquid": "<style>\n/* ==============================\n   Tikocat Buy It Now Button\n============================== */\n\n.shopify-payment-button\n.shopify-payment-button__button {\n  /* 字体大小 */\n  font-size: 20px !important;\n\n  /* 字体粗细 */\n  font-weight: 700 !important;\n\n  /* 圆角 */\n  border-radius: 8px !important;\n}\n\n/* 手机端单独设置 */\n@media (max-width: 749px) {\n  .shopify-payment-button\n  .shopify-payment-button__button {\n    font-size: 14px !important;\n    border-radius: 8px !important;\n  }\n}\n</style>"
               },
               "blocks": {}
             },

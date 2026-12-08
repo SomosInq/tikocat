@@ -60,20 +60,6 @@
         "padding-block-end": 12
       }
     },
-    "custom_liquid_wpFMdF": {
-      "type": "custom-liquid",
-      "custom_css": [
-        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
-      ],
-      "name": "Announcement bar-desktop",
-      "settings": {
-        "custom_liquid": "<!-- Announcement Countdown Timer -->\n<div id=\"announcement-countdown-timer\" class=\"announcement-countdown\">\n\n  <div class=\"countdown-heading\">\n    <span class=\"countdown-promo\">\n      Cyber Monday Sale · \n      <span class=\"countdown-highlight\">Up to 50% off</span>\n    </span>\n    <span class=\"countdown-text\">Today's Deals End In</span>\n  </div>\n\n  <span class=\"countdown-boxes\">\n    <span class=\"countdown-unit\"><strong id=\"countdown-days\">00</strong>d</span>\n    <span class=\"countdown-unit\"><strong id=\"countdown-hours\">00</strong>h</span>\n    <span class=\"countdown-unit\"><strong id=\"countdown-mins\">00</strong>m</span>\n    <span class=\"countdown-unit\"><strong id=\"countdown-secs\">00</strong>s</span>\n  </span>\n\n</div>\n\n<style>\n  .announcement-countdown {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 12px;\n    width: 100%;\n    padding: 8px 10px;\n    box-sizing: border-box;\n    background-color: #10069F;\n    color: #FFFFFF;\n    font-size: 15px;\n    font-weight: 500;\n    text-align: center;\n  }\n\n  .countdown-heading {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n  }\n\n  .countdown-promo {\n    color: #FFFFFF;\n    font-weight: 700;\n  }\n\n  .countdown-highlight {\n    color: #D3FF33;\n  }\n\n  .countdown-text {\n    color: #FFFFFF;\n    font-weight: 500;\n  }\n\n  .countdown-boxes {\n    display: inline-flex;\n    gap: 6px;\n  }\n\n  .countdown-unit {\n    background: rgba(255, 255, 255, 0.18);\n    color: #FFFFFF;\n    padding: 3px 6px;\n    border-radius: 4px;\n    font-variant-numeric: tabular-nums;\n  }\n\n  .countdown-unit strong {\n    font-weight: 700;\n  }\n\n  @media (max-width: 749px) {\n    .announcement-countdown {\n      gap: 6px;\n      font-size: 11px;\n      padding: 8px 4px;\n    }\n\n    .countdown-heading {\n      gap: 4px;\n      flex-direction: column;\n      align-items: center;\n    }\n\n    .countdown-boxes {\n      gap: 3px;\n    }\n\n    .countdown-unit {\n      padding: 3px 4px;\n    }\n  }\n</style>\n\n<script>\n  (function() {\n    const targetDate = new Date(\"2026-12-31T23:59:59\").getTime();\n\n    function updateCountdown() {\n      const timerEl = document.getElementById(\"announcement-countdown-timer\");\n      if (!timerEl) return;\n\n      const now = new Date().getTime();\n      const distance = targetDate - now;\n\n      if (distance < 0) {\n        timerEl.innerHTML = \"<span>Sale has ended!</span>\";\n        return;\n      }\n\n      const days = Math.floor(distance / (1000 * 60 * 60 * 24));\n      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));\n      const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));\n      const secs = Math.floor((distance % (1000 * 60)) / 1000);\n\n      document.getElementById(\"countdown-days\").textContent = String(days).padStart(2, '0');\n      document.getElementById(\"countdown-hours\").textContent = String(hours).padStart(2, '0');\n      document.getElementById(\"countdown-mins\").textContent = String(mins).padStart(2, '0');\n      document.getElementById(\"countdown-secs\").textContent = String(secs).padStart(2, '0');\n    }\n\n    updateCountdown();\n    setInterval(updateCountdown, 1000);\n  })();\n</script>",
-        "color_scheme": "",
-        "section_width": "full-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
     "header_announcements_69NHUV": {
       "type": "header-announcements",
       "blocks": {
@@ -109,6 +95,7 @@
         "announcement_Qp4fLf",
         "announcement_r6bKJg"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}"
       ],
@@ -120,6 +107,31 @@
         "divider_width": 1,
         "padding-block-start": 5,
         "padding-block-end": 5
+      }
+    },
+    "custom_liquid_wpFMdF": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
+      ],
+      "name": "Announcement bar-desktop",
+      "settings": {
+        "custom_liquid": "<!-- Announcement Countdown Timer -->\n<div id=\"announcement-countdown-timer\" class=\"announcement-countdown\">\n\n  <div class=\"countdown-heading\">\n    <span class=\"countdown-promo\">\n      Cyber Monday Sale · \n      <span class=\"countdown-highlight\">Up to 50% off</span>\n    </span>\n    <span class=\"countdown-text\">Today's Deals End In</span>\n  </div>\n\n  <span class=\"countdown-boxes\">\n    <span class=\"countdown-unit\"><strong id=\"countdown-days\">00</strong>d</span>\n    <span class=\"countdown-unit\"><strong id=\"countdown-hours\">00</strong>h</span>\n    <span class=\"countdown-unit\"><strong id=\"countdown-mins\">00</strong>m</span>\n    <span class=\"countdown-unit\"><strong id=\"countdown-secs\">00</strong>s</span>\n  </span>\n\n</div>\n\n<style>\n  .announcement-countdown {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 12px;\n    width: 100%;\n    padding: 8px 10px;\n    box-sizing: border-box;\n    background-color: #10069F;\n    color: #FFFFFF;\n    font-size: 15px;\n    font-weight: 500;\n    text-align: center;\n  }\n\n  .countdown-heading {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n  }\n\n  .countdown-promo {\n    color: #FFFFFF;\n    font-weight: 700;\n  }\n\n  .countdown-highlight {\n    color: #D3FF33;\n  }\n\n  .countdown-text {\n    color: #FFFFFF;\n    font-weight: 500;\n  }\n\n  .countdown-boxes {\n    display: inline-flex;\n    gap: 6px;\n  }\n\n  .countdown-unit {\n    background: rgba(255, 255, 255, 0.18);\n    color: #FFFFFF;\n    padding: 3px 6px;\n    border-radius: 4px;\n    font-variant-numeric: tabular-nums;\n  }\n\n  .countdown-unit strong {\n    font-weight: 700;\n  }\n\n  @media (max-width: 749px) {\n    .announcement-countdown {\n      gap: 6px;\n      font-size: 11px;\n      padding: 8px 4px;\n    }\n\n    .countdown-heading {\n      gap: 4px;\n      flex-direction: column;\n      align-items: center;\n    }\n\n    .countdown-boxes {\n      gap: 3px;\n    }\n\n    .countdown-unit {\n      padding: 3px 4px;\n    }\n  }\n</style>\n\n<script>\n  (function() {\n    const targetDate = new Date(\"2026-12-31T23:59:59\").getTime();\n\n    function updateCountdown() {\n      const timerEl = document.getElementById(\"announcement-countdown-timer\");\n      if (!timerEl) return;\n\n      const now = new Date().getTime();\n      const distance = targetDate - now;\n\n      if (distance < 0) {\n        timerEl.innerHTML = \"<span>Sale has ended!</span>\";\n        return;\n      }\n\n      const days = Math.floor(distance / (1000 * 60 * 60 * 24));\n      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));\n      const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));\n      const secs = Math.floor((distance % (1000 * 60)) / 1000);\n\n      document.getElementById(\"countdown-days\").textContent = String(days).padStart(2, '0');\n      document.getElementById(\"countdown-hours\").textContent = String(hours).padStart(2, '0');\n      document.getElementById(\"countdown-mins\").textContent = String(mins).padStart(2, '0');\n      document.getElementById(\"countdown-secs\").textContent = String(secs).padStart(2, '0');\n    }\n\n    updateCountdown();\n    setInterval(updateCountdown, 1000);\n  })();\n</script>",
+        "color_scheme": "",
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "custom_liquid_imb6tW": {
+      "type": "custom-liquid",
+      "name": "Announcement bar-mobile",
+      "settings": {
+        "custom_liquid": "<div id=\"announcement-countdown-timer\" class=\"announcement-countdown\">\n\n  <!-- Desktop -->\n  <div class=\"countdown-desktop\">\n    <span class=\"countdown-promo\">\n      Cyber Monday Sale ·\n      <span class=\"countdown-highlight\">Up to 50% off</span>\n    </span>\n\n    <span class=\"countdown-text\">Today's Deals End In</span>\n\n    <span class=\"countdown-boxes\">\n      <span class=\"countdown-unit\"><strong class=\"countdown-days\">00</strong>d</span>\n      <span class=\"countdown-unit\"><strong class=\"countdown-hours\">00</strong>h</span>\n      <span class=\"countdown-unit\"><strong class=\"countdown-mins\">00</strong>m</span>\n      <span class=\"countdown-unit\"><strong class=\"countdown-secs\">00</strong>s</span>\n    </span>\n  </div>\n\n  <!-- Mobile Carousel -->\n  <div class=\"countdown-mobile\">\n\n    <div class=\"mobile-slide active\">\n      Cyber Monday Sale ·\n      <span class=\"countdown-highlight\">Up to 50% off</span>\n    </div>\n\n    <div class=\"mobile-slide\">\n      <span>Today's Deals End In</span>\n\n      <span class=\"countdown-boxes\">\n        <span class=\"countdown-unit\"><strong class=\"countdown-days\">00</strong>d</span>\n        <span class=\"countdown-unit\"><strong class=\"countdown-hours\">00</strong>h</span>\n        <span class=\"countdown-unit\"><strong class=\"countdown-mins\">00</strong>m</span>\n        <span class=\"countdown-unit\"><strong class=\"countdown-secs\">00</strong>s</span>\n      </span>\n    </div>\n\n  </div>\n</div>\n\n<style>\n  .announcement-countdown {\n    width: 100%;\n    background-color: #10069F;\n    color: #FFFFFF;\n    box-sizing: border-box;\n    font-size: 15px;\n    font-weight: 500;\n    text-align: center;\n  }\n\n  /* Desktop */\n  .countdown-desktop {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 12px;\n    padding: 8px 10px;\n  }\n\n  .countdown-promo {\n    color: #FFFFFF;\n    font-weight: 700;\n  }\n\n  .countdown-highlight {\n    color: #D3FF33;\n    font-weight: 700;\n  }\n\n  .countdown-text {\n    color: #FFFFFF;\n  }\n\n  .countdown-boxes {\n    display: inline-flex;\n    gap: 6px;\n  }\n\n  .countdown-unit {\n    background: rgba(255, 255, 255, 0.18);\n    color: #FFFFFF;\n    padding: 3px 6px;\n    border-radius: 4px;\n    font-variant-numeric: tabular-nums;\n  }\n\n  .countdown-unit strong {\n    font-weight: 700;\n  }\n\n  /* Mobile */\n  .countdown-mobile {\n    display: none;\n  }\n\n  @media (max-width: 749px) {\n    .countdown-desktop {\n      display: none;\n    }\n\n    .countdown-mobile {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      height: 38px;\n      overflow: hidden;\n      position: relative;\n    }\n\n    .mobile-slide {\n      position: absolute;\n      width: 100%;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      gap: 7px;\n      white-space: nowrap;\n      font-size: 12px;\n      font-weight: 700;\n      opacity: 0;\n      transform: translateY(100%);\n      transition: opacity 0.4s ease, transform 0.4s ease;\n      pointer-events: none;\n    }\n\n    .mobile-slide.active {\n      opacity: 1;\n      transform: translateY(0);\n    }\n\n    .countdown-boxes {\n      gap: 3px;\n    }\n\n    .countdown-unit {\n      padding: 3px 4px;\n      font-size: 11px;\n    }\n  }\n\n  @media (prefers-reduced-motion: reduce) {\n    .mobile-slide {\n      transition: none;\n    }\n  }\n</style>\n\n<script>\n(function() {\n  const timer = document.getElementById(\"announcement-countdown-timer\");\n  if (!timer || timer.dataset.initialized === \"true\") return;\n\n  timer.dataset.initialized = \"true\";\n\n  /* Countdown end date */\n  const targetDate = new Date(\"2026-12-31T23:59:59\").getTime();\n\n  function updateCountdown() {\n    const distance = targetDate - Date.now();\n\n    if (distance <= 0) {\n      timer.querySelectorAll(\".countdown-boxes\").forEach(el => {\n        el.innerHTML = \"Sale has ended!\";\n      });\n      clearInterval(countdownInterval);\n      return;\n    }\n\n    const days = Math.floor(distance / 86400000);\n    const hours = Math.floor((distance % 86400000) / 3600000);\n    const mins = Math.floor((distance % 3600000) / 60000);\n    const secs = Math.floor((distance % 60000) / 1000);\n\n    const values = {\n      days: days,\n      hours: hours,\n      mins: mins,\n      secs: secs\n    };\n\n    Object.keys(values).forEach(key => {\n      timer.querySelectorAll(\".countdown-\" + key).forEach(el => {\n        el.textContent = String(values[key]).padStart(2, \"0\");\n      });\n    });\n  }\n\n  updateCountdown();\n  const countdownInterval = setInterval(updateCountdown, 1000);\n\n  /* Mobile carousel */\n  const slides = timer.querySelectorAll(\".mobile-slide\");\n  let currentSlide = 0;\n\n  if (slides.length > 1) {\n    setInterval(function() {\n      slides[currentSlide].classList.remove(\"active\");\n      currentSlide = (currentSlide + 1) % slides.length;\n      slides[currentSlide].classList.add(\"active\");\n    }, 3000);\n  }\n})();\n</script>",
+        "color_scheme": "",
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     },
     "header_section": {
@@ -1809,8 +1821,9 @@
   },
   "order": [
     "header_announcements_9jGBFp",
-    "custom_liquid_wpFMdF",
     "header_announcements_69NHUV",
+    "custom_liquid_wpFMdF",
+    "custom_liquid_imb6tW",
     "header_section",
     "custom_liquid_8Xznz4"
   ]

@@ -417,7 +417,7 @@
                 "success_text": "Here's a little welcome gift for you and your furry friend. Copy your code and treat them to something special on your first order.",
                 "discount_code": "WELCOME10",
                 "padding-block-start": 0,
-                "padding-block-end": 0,
+                "padding-block-end": 10,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },

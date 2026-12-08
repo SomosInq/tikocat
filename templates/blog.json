@@ -246,7 +246,7 @@
         "group_GUHAcF"
       ],
       "custom_css": [
-        ".text-block {align-self: center; position: relative; top: 0px; left: 550px;}",
+        ".text-block {align-self: center; position: relative; top: 0px; left: 0px;}",
         "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
       ],
       "name": "Blog Header Banner-desktop",

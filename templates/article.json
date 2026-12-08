@@ -246,7 +246,7 @@
         "group_X7eiEV"
       ],
       "custom_css": [
-        ".text-block {align-self: center; position: relative; top: 0px; left: 450px;}",
+        ".text-block {align-self: center; position: relative; top: 0px; left: 400px;}",
         "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
       ],
       "name": "Blog Header Banner-desktop",

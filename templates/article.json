@@ -87,7 +87,7 @@
         }
       },
       "custom_css": [
-        "@media (min-width: 750px) {.section-content-wrapper:has(.blog-post-featured-image) {display: grid !important; grid-template-columns: 1fr 1fr; align-items: center; gap: 32px; } header {text-align: left; } .blog-post-featured-image {grid-column: 2; grid-row: 1; } .blog-post-content, .blog-post-comments-container {grid-column: 1 / -1; }}",
+        "@media (min-width: 750px) {.section-content-wrapper:has(.blog-post-featured-image) {display: grid !important; grid-template-columns: 1fr 1fr; align-items: center; gap: 32px; } header {text-align: left; } .blog-post-featured-image {grid-column: 2; grid-row: 1; } .blog-post-content, .blog-post-comments-container {grid-column: 1/-1; width: 100% !important; max-width: 900px !important; margin: 0 auto !important; justify-self: center !important; }}",
         ".blog-post-details {justify-content: flex-start !important;}"
       ],
       "settings": {

@@ -1054,9 +1054,8 @@
                         "social_links_N3WGQN": {
                           "type": "social-links",
                           "name": "t:names.social_media_links",
-                          "disabled": true,
                           "settings": {
-                            "facebook_url": "https://www.facebook.com/tikocat",
+                            "facebook_url": "https://www.facebook.com/TikocatOfficial/",
                             "instagram_url": "",
                             "youtube_url": "",
                             "tiktok_url": "",
@@ -1689,7 +1688,7 @@
               "type": "social-links",
               "name": "t:names.social_media_links",
               "settings": {
-                "facebook_url": "",
+                "facebook_url": "https://www.facebook.com/TikocatOfficial/",
                 "instagram_url": "",
                 "youtube_url": "https://www.youtube.com/@tikocat-official",
                 "tiktok_url": "",

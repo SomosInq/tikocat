@@ -834,7 +834,7 @@
   "platform_customizations": {
     "custom_css": [
       "slideshow-arrows {mix-blend-mode: normal !important;}",
-      ".media-gallery--carousel slideshow-arrows .slideshow-control {background: #10069f; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; padding: 0; margin: 0 16px;}",
+      ".media-gallery--carousel slideshow-arrows .slideshow-control {background: #10069F; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; padding: 0; margin: 0 16px;}",
       ".media-gallery--carousel slideshow-arrows svg {stroke: #dbb88f; width: 24px; height: 24px;}",
       "@media (max-width: 749px) {media-gallery .media-gallery__mobile-controls {display: none !important; } media-gallery slideshow-component {display: flex !important; flex-direction: column !important; } media-gallery slideshow-controls[thumbnails] {display: flex !important; width: 100% !important; min-height: auto !important; position: static !important; margin-top: 12px !important; order: 2 !important; } media-gallery .slideshow-controls__thumbnails-container {width: 100% !important; overflow-x: auto !important; overflow-y: hidden !important; scrollbar-width: none; } media-gallery .slideshow-controls__thumbnails {display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; gap: 8px !important; padding: 4px 16px !important; width: max-content !important; } media-gallery .slideshow-controls__thumbnail {flex: 0 0 60px !important; width: 60px !important; height: 60px !important; } media-gallery .slideshow-controls__thumbnail[aria-selected=\"true\"] img {outline: 2px solid var(--color-foreground, #000); outline-offset: 1px; }}"
     ]

@@ -614,6 +614,7 @@
       "block_order": [
         "title"
       ],
+      "disabled": true,
       "settings": {
         "color_scheme": "",
         "enable_tag_filter": true,

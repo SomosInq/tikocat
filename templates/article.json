@@ -179,7 +179,7 @@
                 "vertical_alignment_mobile": "",
                 "gap": 12,
                 "width": "custom",
-                "custom_width": 40,
+                "custom_width": 45,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fill",
@@ -213,7 +213,7 @@
                   "settings": {
                     "image": "{{ closest.article.image }}",
                     "link": "",
-                    "image_ratio": "adapt",
+                    "image_ratio": "landscape",
                     "width": "fill",
                     "custom_width": 30,
                     "width_mobile": "fill",

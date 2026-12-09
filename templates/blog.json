@@ -110,7 +110,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h2><strong>The Grooming Space</strong></h2>",
+                    "text": "<h2><strong>The Pawfect Care Journal</strong></h2>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -140,7 +140,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Welcome to Pawfect Care, where pet parents find simple tips for keeping their furry&nbsp;<br/>friends fresh, comfortable, and looking their best! From at-home haircuts to gentle&nbsp;<br/>nail care, discover helpful grooming tips and inspiration. Because every pet deserves&nbsp;<br/>a little extra love!</p>",
+                    "text": "<p>Welcome to Pawfect Care, your go-to blog for tackling pet messes, mastering everyday care,&nbsp;<br/>and making life with furry friends a whole lot easier! From fur-covered furniture and messy paws&nbsp;<br/>to grooming struggles and everyday pet challenges, explore our pawsome tips, clever tricks,&nbsp;<br/>and practical solutions to keep your home fresh and your pets happy. Because life with pets&nbsp;<br/>should be full of love, not just mess!</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",

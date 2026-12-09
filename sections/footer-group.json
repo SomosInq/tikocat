@@ -927,7 +927,7 @@
                           "name": "t:names.button",
                           "settings": {
                             "label": "Patents",
-                            "link": "shopify://collections/all",
+                            "link": "",
                             "open_in_new_tab": false,
                             "style_class": "link",
                             "padding_size": "default",

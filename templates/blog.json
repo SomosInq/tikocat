@@ -14,9 +14,9 @@
       "blocks": {
         "custom_liquid_pMDpRp": {
           "type": "custom-liquid",
-          "name": "t:names.custom_liquid",
+          "name": "Custom Image Aspect Ratio",
           "settings": {
-            "custom_liquid": "<style>\n  /* Image Block - Fixed 1800 × 725 Ratio */\n  .shopify-section .image-block__image {\n    width: 100% !important;\n    height: auto !important;\n    aspect-ratio: 1800 / 725 !important;\n    object-fit: cover !important;\n    object-position: center center !important;\n    display: block !important;\n  }\n\n  /* Mobile */\n  @media screen and (max-width: 749px) {\n    .shopify-section .image-block__image {\n      aspect-ratio: 1800 / 725 !important;\n    }\n  }\n</style>"
+            "custom_liquid": "<style>\n  /* Only This Image Section - Fixed 1800 × 725 Ratio */\n  .image-block--ANVdqTDdFbDFBUmw3W__image_rALBCj .image-block__image {\n    width: 100% !important;\n    height: auto !important;\n    aspect-ratio: 1800 / 725 !important;\n    object-fit: cover !important;\n    object-position: center center !important;\n    display: block !important;\n  }\n</style>"
           },
           "blocks": {}
         },

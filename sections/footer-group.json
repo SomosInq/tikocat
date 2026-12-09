@@ -621,7 +621,7 @@
                       "type": "custom-liquid",
                       "name": "copyright",
                       "settings": {
-                        "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n    margin-left: 100px;\n  }\n</style>"
+                        "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n    margin-left: 150px;\n  }\n</style>"
                       },
                       "blocks": {}
                     },
@@ -1578,7 +1578,8 @@
       ],
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}",
-        "a {font-size: 17px;}"
+        "a {font-size: 17px;}",
+        "@media screen and (min-width: 750px) {.social-icons__icon-label {font-size: 17px !important; }}"
       ],
       "name": "Footer-desktop",
       "settings": {

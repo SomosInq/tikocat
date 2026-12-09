@@ -207,7 +207,6 @@
       ],
       "custom_css": [
         ".email-signup__button {background: #10069f !important; color: #fff !important; box-shadow: none !important; border: 0 !important; border-radius: 60px !important;}",
-        ".email-signup__button:hover,.email-signup__button:focus {background: #f2f2ff !important; color: #000 !important;}",
         "@media (max-width: 749px) {.section, .section-background {display: none !important; }}"
       ],
       "name": "Email newsletter-desktop",

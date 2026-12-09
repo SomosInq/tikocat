@@ -16,7 +16,7 @@
           "type": "custom-liquid",
           "name": "Custom Image Aspect Ratio",
           "settings": {
-            "custom_liquid": "<style>\n  /* Only This Image Section - Fixed 1800 × 725 Ratio */\n  .image-block--ANVdqTDdFbDFBUmw3W__image_rALBCj .image-block__image {\n    width: 100% !important;\n    height: auto !important;\n    aspect-ratio: 1800 / 725 !important;\n    object-fit: cover !important;\n    object-position: center center !important;\n    display: block !important;\n  }\n</style>"
+            "custom_liquid": "<style>\n  /* =====================================\n     Tikocat - Grooming Space Section\n     Remove Unwanted Top Gap\n     ===================================== */\n\n  /* Remove the gap caused by Custom Liquid block */\n  #shopify-section-template--27266069561626__section_QVtaRL\n  .section-content-wrapper {\n    --gap: 0px !important;\n    gap: 0px !important;\n  }\n\n  /* Image Ratio: 1800 × 725 */\n  #shopify-section-template--27266069561626__section_QVtaRL\n  .image-block--ANVdqTDdFbDFBUmw3W__image_rALBCj\n  .image-block__image {\n    width: 100% !important;\n    height: auto !important;\n    aspect-ratio: 1800 / 725 !important;\n    object-fit: cover !important;\n    object-position: center center !important;\n    display: block !important;\n  }\n</style>"
           },
           "blocks": {}
         },

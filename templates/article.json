@@ -12,6 +12,14 @@
     "section_Pccfdi": {
       "type": "section",
       "blocks": {
+        "custom_liquid_Mt3mx8": {
+          "type": "custom-liquid",
+          "name": "t:names.custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  /* =====================================\n     Tikocat - Summer Blog Image Section\n     ===================================== */\n\n  /* 1. Remove unwanted spacing */\n  .group-block:has(\n    .image-block--Ad21MbzVISitkQy9pV__image_9EP7my\n  ) > .group-block-content {\n    --gap: 0px !important;\n    gap: 0px !important;\n    --vertical-alignment: flex-start !important;\n    justify-content: flex-start !important;\n  }\n\n  /* 2. Image container */\n  .image-block--Ad21MbzVISitkQy9pV__image_9EP7my {\n    margin-top: 0 !important;\n    padding-top: 0 !important;\n  }\n\n  /* 3. Image display */\n  .image-block--Ad21MbzVISitkQy9pV__image_9EP7my .image-block__image {\n    display: block !important;\n    width: 100% !important;\n    height: auto !important;\n    aspect-ratio: 1800 / 725 !important;\n    object-fit: cover !important;\n    object-position: center center !important;\n  }\n</style>"
+          },
+          "blocks": {}
+        },
         "group_irmDtJ": {
           "type": "group",
           "name": "t:names.group",
@@ -243,6 +251,7 @@
         }
       },
       "block_order": [
+        "custom_liquid_Mt3mx8",
         "group_irmDtJ"
       ],
       "custom_css": [

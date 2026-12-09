@@ -247,7 +247,9 @@
       ],
       "custom_css": [
         ".text-block {align-self: center; position: relative; top: 0px; left: 200px;}",
-        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
+        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}",
+        "/* Fix all images inside this Section's Group */.image-block__image {width: 100% !important; height: 725px !important; aspect-ratio: 1800 / 725 !important; object-fit: cover !important; object-position: center center !important; display: block;}",
+        "/* Mobile */@media screen and (max-width: 749px) {.image-block__image {height: auto !important; aspect-ratio: 1800 / 725 !important; }}"
       ],
       "name": "Blog Header Banner-desktop",
       "settings": {

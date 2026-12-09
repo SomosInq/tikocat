@@ -12,6 +12,14 @@
     "section_QVtaRL": {
       "type": "section",
       "blocks": {
+        "custom_liquid_pMDpRp": {
+          "type": "custom-liquid",
+          "name": "t:names.custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  /* Image Block - Fixed 1800 × 725 Ratio */\n  .shopify-section .image-block__image {\n    width: 100% !important;\n    height: auto !important;\n    aspect-ratio: 1800 / 725 !important;\n    object-fit: cover !important;\n    object-position: center center !important;\n    display: block !important;\n  }\n\n  /* Mobile */\n  @media screen and (max-width: 749px) {\n    .shopify-section .image-block__image {\n      aspect-ratio: 1800 / 725 !important;\n    }\n  }\n</style>"
+          },
+          "blocks": {}
+        },
         "group_GUHAcF": {
           "type": "group",
           "name": "t:names.group",
@@ -243,13 +251,12 @@
         }
       },
       "block_order": [
+        "custom_liquid_pMDpRp",
         "group_GUHAcF"
       ],
       "custom_css": [
         ".text-block {align-self: center; position: relative; top: 0px; left: 200px;}",
-        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}",
-        "/* Group Image - Fixed Aspect Ratio */.image-block__image {width: 100% !important; aspect-ratio: 1800 / 725 !important; height: auto !important; object-fit: cover !important; object-position: center center !important; display: block !important;}",
-        "/* Mobile */@media screen and (max-width: 749px) {.image-block__image {aspect-ratio: 1800 / 725 !important; }}"
+        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
       ],
       "name": "Blog Header Banner-desktop",
       "settings": {

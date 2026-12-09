@@ -617,8 +617,17 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {
+                    "custom_liquid_MQLEyT": {
+                      "type": "custom-liquid",
+                      "name": "copyright",
+                      "settings": {
+                        "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n  }\n</style>"
+                      },
+                      "blocks": {}
+                    },
                     "footer_copyright_ha7Pji": {
                       "type": "footer-copyright",
+                      "disabled": true,
                       "settings": {
                         "show_powered_by": false,
                         "font_size": "1rem",
@@ -628,12 +637,14 @@
                     }
                   },
                   "block_order": [
+                    "custom_liquid_MQLEyT",
                     "footer_copyright_ha7Pji"
                   ]
                 },
                 "group_8fbP76": {
                   "type": "group",
                   "name": "t:names.group",
+                  "disabled": true,
                   "settings": {
                     "content_direction": "row",
                     "vertical_on_mobile": false,
@@ -813,7 +824,7 @@
                   "type": "group",
                   "name": "t:names.group",
                   "settings": {
-                    "content_direction": "column",
+                    "content_direction": "row",
                     "vertical_on_mobile": true,
                     "horizontal_alignment": "flex-start",
                     "vertical_alignment": "center",
@@ -852,11 +863,143 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {
-                    "group_DXkeYW": {
+                    "group_yAK3q7": {
                       "type": "group",
-                      "name": "t:names.group",
+                      "name": "Left Group",
                       "settings": {
-                        "content_direction": "row",
+                        "content_direction": "column",
+                        "vertical_on_mobile": true,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "align_baseline": false,
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "horizontal_alignment_mobile": "",
+                        "vertical_alignment_mobile": "",
+                        "gap": 12,
+                        "width": "fill",
+                        "custom_width": 100,
+                        "width_mobile": "fill",
+                        "custom_width_mobile": 100,
+                        "height": "fill",
+                        "custom_height": 100,
+                        "inherit_color_scheme": true,
+                        "color_scheme": "",
+                        "background_media": "none",
+                        "video_position": "cover",
+                        "background_image_position": "cover",
+                        "match_image_aspect_ratio": false,
+                        "border": "none",
+                        "border_width": 1,
+                        "border_opacity": 100,
+                        "border_radius": 0,
+                        "toggle_overlay": false,
+                        "overlay_color": "#00000026",
+                        "overlay_style": "solid",
+                        "gradient_direction": "to top",
+                        "link": "",
+                        "open_in_new_tab": false,
+                        "placeholder": "",
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {
+                        "button_NWV8EP": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Track Your Order",
+                            "link": "#order",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_NwjKix": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Patents",
+                            "link": "shopify://collections/all",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_Cfbeq7": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Shipping policy",
+                            "link": "#",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_XbWrjw": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Refund policy",
+                            "link": "#",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_pJ6cVy": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Privacy policy",
+                            "link": "shopify://policies/privacy-policy",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "button_NWV8EP",
+                        "button_NwjKix",
+                        "button_Cfbeq7",
+                        "button_XbWrjw",
+                        "button_pJ6cVy"
+                      ]
+                    },
+                    "group_qpeLKH": {
+                      "type": "group",
+                      "name": "Right Group",
+                      "settings": {
+                        "content_direction": "column",
                         "vertical_on_mobile": true,
                         "horizontal_alignment": "flex-start",
                         "vertical_alignment": "center",
@@ -894,16 +1037,262 @@
                         "padding-inline-start": 0,
                         "padding-inline-end": 0
                       },
-                      "blocks": {}
+                      "blocks": {
+                        "button_pYFGHw": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Contact Us",
+                            "link": "shopify://pages/contact",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_LPfTJd": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Review",
+                            "link": "shopify://pages/faq",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_CcXNDd": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Influencer Program",
+                            "link": "shopify://pages/faq",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_V6dDbD": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Terms of service",
+                            "link": "#",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
+                        "button_ADdF7k": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "Dog Hair Remover",
+                            "link": "shopify://collections/cleaning-mess-control",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "button_pYFGHw",
+                        "button_LPfTJd",
+                        "button_CcXNDd",
+                        "button_V6dDbD",
+                        "button_ADdF7k"
+                      ]
+                    },
+                    "group_bjHRPX": {
+                      "type": "group",
+                      "name": "Social link",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": true,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "align_baseline": false,
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "horizontal_alignment_mobile": "",
+                        "vertical_alignment_mobile": "",
+                        "gap": 12,
+                        "width": "fill",
+                        "custom_width": 100,
+                        "width_mobile": "fill",
+                        "custom_width_mobile": 100,
+                        "height": "fit",
+                        "custom_height": 100,
+                        "inherit_color_scheme": true,
+                        "color_scheme": "",
+                        "background_media": "none",
+                        "video_position": "cover",
+                        "background_image_position": "cover",
+                        "match_image_aspect_ratio": false,
+                        "border": "none",
+                        "border_width": 1,
+                        "border_opacity": 100,
+                        "border_radius": 0,
+                        "toggle_overlay": false,
+                        "overlay_color": "#00000026",
+                        "overlay_style": "solid",
+                        "gradient_direction": "to top",
+                        "link": "",
+                        "open_in_new_tab": false,
+                        "placeholder": "",
+                        "padding-block-start": 20,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {
+                        "social_links_aUm3VR": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "settings": {
+                            "facebook_url": "https://www.facebook.com/TikocatOfficial/",
+                            "instagram_url": "",
+                            "youtube_url": "",
+                            "tiktok_url": "",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        },
+                        "social_links_XHaR9V": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "disabled": true,
+                          "settings": {
+                            "facebook_url": "",
+                            "instagram_url": "https://instagram.com/tikocat",
+                            "youtube_url": "",
+                            "tiktok_url": "",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        },
+                        "social_links_iKQ9wL": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "settings": {
+                            "facebook_url": "",
+                            "instagram_url": "",
+                            "youtube_url": "https://www.youtube.com/@tikocat-official",
+                            "tiktok_url": "",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        },
+                        "social_links_LTppPY": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "disabled": true,
+                          "settings": {
+                            "facebook_url": "",
+                            "instagram_url": "",
+                            "youtube_url": "",
+                            "tiktok_url": "https://tiktok.com/tikocat",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        },
+                        "social_links_gt3n7E": {
+                          "type": "social-links",
+                          "name": "t:names.social_media_links",
+                          "disabled": true,
+                          "settings": {
+                            "facebook_url": "",
+                            "instagram_url": "",
+                            "youtube_url": "",
+                            "tiktok_url": "",
+                            "twitter_url": "",
+                            "threads_url": "",
+                            "linkedin_url": "",
+                            "bluesky_url": "",
+                            "snapchat_url": "",
+                            "pinterest_url": "https://pinterest.com/tikocat",
+                            "tumblr_url": "",
+                            "vimeo_url": "",
+                            "custom_url": ""
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "social_links_aUm3VR",
+                        "social_links_XHaR9V",
+                        "social_links_iKQ9wL",
+                        "social_links_LTppPY",
+                        "social_links_gt3n7E"
+                      ]
                     }
                   },
                   "block_order": [
-                    "group_DXkeYW"
+                    "group_yAK3q7",
+                    "group_qpeLKH",
+                    "group_bjHRPX"
                   ]
                 },
                 "group_gdpFac": {
                   "type": "group",
                   "name": "t:names.group",
+                  "disabled": true,
                   "settings": {
                     "content_direction": "row",
                     "vertical_on_mobile": true,

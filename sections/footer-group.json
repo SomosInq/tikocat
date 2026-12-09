@@ -621,7 +621,7 @@
                       "type": "custom-liquid",
                       "name": "copyright",
                       "settings": {
-                        "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n  }\n</style>"
+                        "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n    margin-left: 30px;\n  }\n</style>"
                       },
                       "blocks": {}
                     },

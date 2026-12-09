@@ -959,7 +959,7 @@
                           "name": "t:names.button",
                           "settings": {
                             "label": "Refund policy",
-                            "link": "#",
+                            "link": "shopify://policies/refund-policy",
                             "open_in_new_tab": false,
                             "style_class": "link",
                             "padding_size": "default",
@@ -1091,7 +1091,7 @@
                           "name": "t:names.button",
                           "settings": {
                             "label": "Terms of service",
-                            "link": "#",
+                            "link": "shopify://policies/terms-of-service",
                             "open_in_new_tab": false,
                             "style_class": "link",
                             "padding_size": "default",

@@ -1577,7 +1577,8 @@
         "group_Tnzgpd"
       ],
       "custom_css": [
-        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
+        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}",
+        "a {font-size: 17px;}"
       ],
       "name": "Footer-desktop",
       "settings": {

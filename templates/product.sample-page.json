@@ -345,7 +345,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><span style=\"text-decoration:underline\">More payment options</span></p>",
+                "text": "<p><a href=\"/cart\" title=\"/cart\"><span style=\"text-decoration:underline\">More payment options</span></a></p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "100%",

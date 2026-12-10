@@ -3892,6 +3892,17 @@
         "padding-block-start": 0,
         "padding-block-end": 0
       }
+    },
+    "custom_liquid_AffFYh": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\n  body,\n  body * {\n    -webkit-tap-highlight-color: transparent !important;\n  }\n</style>",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
     }
   },
   "order": [
@@ -3908,6 +3919,7 @@
     "17853051371451bcb6",
     "custom_liquid_EiKMCh",
     "product_sticky_atc_wiQqBV",
-    "slideshow_YdKr7L"
+    "slideshow_YdKr7L",
+    "custom_liquid_AffFYh"
   ]
 }

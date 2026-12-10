@@ -3895,7 +3895,7 @@
     },
     "custom_liquid_AffFYh": {
       "type": "custom-liquid",
-      "name": "t:names.custom_liquid",
+      "name": "Mobile Disable Tap Highlight",
       "settings": {
         "custom_liquid": "<style>\n  body,\n  body * {\n    -webkit-tap-highlight-color: transparent !important;\n  }\n</style>",
         "color_scheme": "",

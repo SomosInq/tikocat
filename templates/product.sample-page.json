@@ -511,6 +511,7 @@
       },
       "custom_css": [
         "details[open] > summary {background-color: #dbb8ff;}",
+        "summary,button,a,label {-webkit-tap-highlight-color: transparent;}",
         ".variant-picker legend {font-weight: bold; font-size: 16px;}",
         "#quantity-bundle-picker {scroll-margin-top: 120px;}",
         "@media (max-width: 749px) {media-gallery {padding-inline: 20px !important; }}",

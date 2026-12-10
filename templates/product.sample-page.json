@@ -2775,7 +2775,8 @@
       ],
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}",
-        "details[open] > summary {background-color: #dbb8ff;}"
+        "details[open] > summary {background-color: #dbb8ff;}",
+        "summary,button,a,label {-webkit-tap-highlight-color: transparent;}"
       ],
       "name": "FAQ-mobile",
       "settings": {

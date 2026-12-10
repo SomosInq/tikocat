@@ -1686,7 +1686,7 @@
                     "inverse": true,
                     "font": "heading",
                     "unit": "percent",
-                    "percent_width": 60,
+                    "percent_width": 80,
                     "pixel_height": 80,
                     "custom_mobile_size": false,
                     "unit_mobile": "percent",
@@ -1896,7 +1896,6 @@
             "group_JjMYCC": {
               "type": "group",
               "name": "Right Group",
-              "disabled": true,
               "settings": {
                 "content_direction": "column",
                 "vertical_on_mobile": true,

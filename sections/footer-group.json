@@ -2106,7 +2106,6 @@
         "group_WxF49f",
         "group_AMPxbx"
       ],
-      "disabled": true,
       "custom_css": [
         "@media (min-width: 750px) {.section, .section-background {display: none !important; }}",
         "a {font-size: 17px;}"

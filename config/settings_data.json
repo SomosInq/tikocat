@@ -118,6 +118,11 @@
         "type": "shopify://apps/moosedesk-ai-chatbot/blocks/md-help-form-widget/93b7f24a-a2e1-418d-ba5c-fd925adb43e1",
         "disabled": true,
         "settings": {}
+      },
+      "16278478101612877664": {
+        "type": "shopify://apps/pagefly-ai-page-builder/blocks/app-embed/83e179f7-59a0-4589-8c66-c0dddf959200",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {

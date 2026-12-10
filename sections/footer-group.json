@@ -1686,7 +1686,7 @@
                     "inverse": true,
                     "font": "heading",
                     "unit": "percent",
-                    "percent_width": 100,
+                    "percent_width": 38,
                     "pixel_height": 80,
                     "custom_mobile_size": false,
                     "unit_mobile": "percent",

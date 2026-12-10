@@ -1708,7 +1708,7 @@
               "type": "custom-liquid",
               "name": "copyright",
               "settings": {
-                "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n    position: relative;\n    left: -150px;\n    white-space: nowrap;\n  }\n</style>"
+                "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n    position: relative;\n    left: -150px;\n    white-space: nowrap;\n    box-sizing: border-box;\n  }\n\n  /* Mobile */\n  @media screen and (max-width: 749px) {\n    .tk-copyright {\n      left: 0;\n      width: 100%;\n      max-width: 100%;\n      white-space: normal;\n      text-align: center;\n    }\n  }\n</style>"
               },
               "blocks": {}
             }

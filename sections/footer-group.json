@@ -1603,7 +1603,7 @@
             "vertical_alignment": "flex-start",
             "align_baseline": false,
             "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "flex-start",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
             "gap": 10,
@@ -1708,7 +1708,7 @@
               "type": "custom-liquid",
               "name": "copyright",
               "settings": {
-                "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n  }\n</style>"
+                "custom_liquid": "<div class=\"tk-copyright\">\n  © {{ 'now' | date: '%Y' }} Tikocat. All rights reserved.\n</div>\n\n<style>\n  .tk-copyright {\n    font-size: 16px;\n    color: inherit;\n    text-align: center;\n    position: relative;\n    left: -150px;\n    white-space: nowrap;\n  }\n</style>"
               },
               "blocks": {}
             }

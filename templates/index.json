@@ -659,6 +659,7 @@
       "block_order": [
         "group_Mqf9xb"
       ],
+      "disabled": true,
       "name": "t:names.collections_carousel",
       "settings": {
         "collection_list": [

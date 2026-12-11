@@ -3184,7 +3184,7 @@
             "review_data": "no_reviews",
             "max_width": 1200,
             "show_shop_reviews": false,
-            "empty_state": "empty_widget"
+            "empty_state": "other_products_reviews"
           }
         },
         "custom_liquid_rqR4Ar": {

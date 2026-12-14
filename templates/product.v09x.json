@@ -633,7 +633,7 @@
                   "type": "image",
                   "name": "t:names.image",
                   "settings": {
-                    "image": "shopify://shop_images/homepage_banner_pc_2.jpg_1.png",
+                    "image": "shopify://shop_images/quiet-dog-nail-grinder-low-noise.webp",
                     "link": "",
                     "image_ratio": "square",
                     "width": "fill",
@@ -656,7 +656,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>CORDLESS CONVENIENCE</strong></p>",
+                    "text": "<p><strong>ULTRA-QUIET PERFORMANCE</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -686,7 +686,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>Less Fuss, More Cleaning Freedom</strong></p>",
+                    "text": "<p><strong>Less Noise, More Peace of Mind</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -715,7 +715,7 @@
                 "text_kxbrge": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Say goodbye to tangled cords and the hassle of staying close to a power outlet.</p><p>With a cordless design and up to 6 hours of battery life, enjoy greater freedom and flexibility while cleaning.</p><p>No constant recharging, no interruptions — just pick it up and get the job done.</p><p>From routine cleaning to stubborn messes, enjoy reliable power whenever you need it most!</p>",
+                    "text": "<p>Say goodbye to loud, intimidating grooming sounds that make pets nervous. Designed with ultra-quiet, low-vibration technology, this nail grinder helps minimize noise and create a calmer grooming experience. No more startling sounds or unnecessary stress—just a smoother, gentler way to care for your pet's nails. Whether you're trimming a nervous dog or a sound-sensitive cat, enjoy more peaceful grooming sessions with less fear and resistance!</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -796,7 +796,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>GENTLE ON THEM. EASY ON YOU.</strong></p>",
+                    "text": "<p><strong>6-SPEED ADJUSTABLE CONTROL</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -826,7 +826,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>6 Sizes of Detachable Combs for a Perfect Trim</strong></p>",
+                    "text": "<p><strong>The Right Speed for Every Paw</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -855,7 +855,7 @@
                 "text_UgB8PT": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Find the right length for every grooming style with 6 detachable comb guides.</p><p>Easily switch between sizes for a consistent, even trim while helping prevent cutting too close to your pet's skin.</p><p>Simple to attach, remove, and clean, they make grooming different coat lengths easier. More control for you, more comfort for them!</p>",
+                    "text": "<p>Not all pets have the same nail care needs. With 6 adjustable speed settings ranging from 7,000 to 13,000 RPM, you can easily find the right speed for your pet. Choose speeds 1–3 for cats, small and medium dogs, or nervous puppies, and speeds 4–6 for large breeds with thicker nails. More control, smoother grinding, and a more comfortable grooming experience for every paw!</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -885,7 +885,7 @@
                   "type": "image",
                   "name": "t:names.image",
                   "settings": {
-                    "image": "shopify://shop_images/Rectangle_3698_1.png",
+                    "image": "shopify://shop_images/dog-nail-grinder-6-speed-adjustment.webp",
                     "link": "",
                     "image_ratio": "square",
                     "width": "fill",
@@ -915,6 +915,7 @@
             "group_eKUTb4": {
               "type": "group",
               "name": "Group 3",
+              "disabled": true,
               "settings": {
                 "content_direction": "column",
                 "vertical_on_mobile": true,
@@ -1169,7 +1170,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/homepage_banner_pc_2.jpg_1.png",
+                "image": "shopify://shop_images/quiet-dog-nail-grinder-low-noise.webp",
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
@@ -1192,7 +1193,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>CORDLESS CONVENIENCE</strong></p><p><strong>Less Fuss, More Cleaning Freedom</strong></p><p>Say goodbye to tangled cords and the hassle of staying close to a power outlet. With a cordless design and up to 6 hours of long-lasting battery life, you can enjoy greater freedom and flexibility while cleaning. No constant recharging, no interruptions—just pick it up and get the job done. From routine cleaning to tackling stubborn messes, enjoy reliable power that keeps going when you need it most!</p>",
+                "text": "<p><strong>ULTRA-QUIET PERFORMANCE</strong></p><p><strong>Less Noise, More Peace of Mind</strong></p><p>Say goodbye to loud, intimidating grooming sounds that make pets nervous. Designed with ultra-quiet, low-vibration technology, this nail grinder helps minimize noise and create a calmer grooming experience. No more startling sounds or unnecessary stress—just a smoother, gentler way to care for your pet's nails. Whether you're trimming a nervous dog or a sound-sensitive cat, enjoy more peaceful grooming sessions with less fear and resistance!</p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "fit-content",
@@ -1271,7 +1272,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>GENTLE ON THEM. EASY ON YOU.</strong></p><p><strong>6 Sizes of Detachable Combs for a Perfect Trim</strong></p><p>Find the right length for every grooming style with 6 detachable comb guides. Easily switch between sizes to achieve a consistent, even trim while helping prevent cutting too close to your pet's skin. Simple to attach, remove, and clean, they make it easier to groom different coat lengths with confidence. More control for you, more comfort for them!</p>",
+                "text": "<p><strong>6-SPEED ADJUSTABLE CONTROL</strong></p><p><strong>The Right Speed for Every Paw</strong></p><p>Not all pets have the same nail care needs. With 6 adjustable speed settings ranging from 7,000 to 13,000 RPM, you can easily find the right speed for your pet. Choose speeds 1–3 for cats, small and medium dogs, or nervous puppies, and speeds 4–6 for large breeds with thicker nails. More control, smoother grinding, and a more comfortable grooming experience for every paw!</p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "fit-content",
@@ -1301,7 +1302,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/Rectangle_3698_1.png",
+                "image": "shopify://shop_images/dog-nail-grinder-6-speed-adjustment.webp",
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
@@ -1329,6 +1330,7 @@
         "group_zVhCt7": {
           "type": "group",
           "name": "Group 3",
+          "disabled": true,
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
@@ -1640,6 +1642,7 @@
       "block_order": [
         "group_AxP3iw"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
       ],
@@ -1845,6 +1848,7 @@
       "block_order": [
         "group_L7Cr9q"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}"
       ],
@@ -2026,6 +2030,7 @@
         "custom_liquid_RUJW7y",
         "custom_liquid_Xmphfy"
       ],
+      "disabled": true,
       "custom_css": [
         "@media (max-width: 749px) {[class*=\"text_3TUUaH\"], [class*=\"text_dfaBXp\"] {display: none !important; }}",
         "@media (min-width: 750px) {[class*=\"text_NzkekH\"], [class*=\"text_6thYJQ\"] {display: none !important; }}"
@@ -2074,6 +2079,7 @@
       "block_order": [
         "custom_liquid_yiARVb"
       ],
+      "disabled": true,
       "name": "Compare product section",
       "settings": {
         "content_direction": "column",

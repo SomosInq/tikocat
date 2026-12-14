@@ -422,9 +422,18 @@
               },
               "blocks": {}
             },
+            "custom_liquid_6rkPJH": {
+              "type": "custom-liquid",
+              "name": "Buy with show button style",
+              "settings": {
+                "custom_liquid": "{% style %}\n\n/* =========================================\n   SHOPIFY ACCELERATED CHECKOUT\n   ========================================= */\n\n/* PC: Shop Pay button */\nshopify-accelerated-checkout {\n  --shopify-accelerated-checkout-button-border-radius: 16px !important;\n  --shopify-accelerated-checkout-button-block-size: 48px !important;\n}\n\n/* Shop Pay wallet button */\nshop-pay-wallet-button {\n  --shopify-accelerated-checkout-button-border-radius: 8px !important;\n}\n\n/* More payment options */\n.shopify-payment-button__more-options {\n  font-size: 20px !important;\n  line-height: 1.5 !important;\n  text-decoration: underline;\n}\n\n/* =========================================\n   MOBILE\n   ========================================= */\n\n@media screen and (max-width: 749px) {\n\n  shopify-accelerated-checkout {\n    --shopify-accelerated-checkout-button-border-radius: 16px !important;\n    --shopify-accelerated-checkout-button-block-size: 46px !important;\n  }\n\n  shop-pay-wallet-button {\n    --shopify-accelerated-checkout-button-border-radius: 16px !important;\n  }\n\n  .shopify-payment-button__more-options {\n    font-size: 12px !important;\n  }\n\n}\n\n{% endstyle %}"
+              },
+              "blocks": {}
+            },
             "custom_liquid_3Rqy7Y": {
               "type": "custom-liquid",
               "name": "Buy it now button style",
+              "disabled": true,
               "settings": {
                 "custom_liquid": "<style style=\"display:none;\">\n/* ==============================\n   Tikocat Buy It Now Button\n============================== */\n\n.shopify-payment-button\n.shopify-payment-button__button {\n  /* 字体大小 */\n  font-size: 20px !important;\n\n  /* 字体粗细 */\n  font-weight: 700 !important;\n\n  /* 圆角 */\n  border-radius: 8px !important;\n}\n\n/* 手机端单独设置 */\n@media (max-width: 749px) {\n  .shopify-payment-button\n  .shopify-payment-button__button {\n    font-size: 18px !important;\n    border-radius: 8px !important;\n  }\n}\n</style>\n<style>\n  .shopify-section:has(> style[style*=\"display:none\"]) {\n    margin: 0 !important;\n    padding: 0 !important;\n    min-height: 0 !important;\n  }\n</style>"
               },
@@ -447,6 +456,7 @@
             "custom_liquid_a7gFc7",
             "accordion_YKeQmf",
             "custom_liquid_MmFBdF",
+            "custom_liquid_6rkPJH",
             "custom_liquid_3Rqy7Y"
           ]
         }

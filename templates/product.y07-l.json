@@ -587,7 +587,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>CORDLESS CONVENIENCE</strong></p>",
+                    "text": "<p><strong>ULTRA-QUIET NAIL CARE</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -617,7 +617,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>Less Fuss, More Cleaning Freedom</strong></p>",
+                    "text": "<p><strong>Calm, Stress-Free Grooming</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -646,7 +646,7 @@
                 "text_rCGVq7": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Say goodbye to tangled cords and the hassle of staying close to a power outlet.</p><p>With a cordless design and up to 6 hours of battery life, enjoy greater freedom and flexibility while cleaning.</p><p>No constant recharging, no interruptions — just pick it up and get the job done.</p><p>From routine cleaning to stubborn messes, enjoy reliable power whenever you need it most!</p>",
+                    "text": "<p>Make nail care a more peaceful experience for you and your pet. Designed with ultra-quiet technology, the Tikocat Pet Nail Grinder operates at a low noise level, helping reduce noise-related stress and making grooming more comfortable for noise-sensitive pets. Quieter than everyday household sounds, it lets you trim and smooth your pet's nails with less fuss and fewer distractions. No loud buzzing, no unnecessary stress—just a calmer grooming experience for happier paws!</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -727,7 +727,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>GENTLE ON THEM. EASY ON YOU.</strong></p>",
+                    "text": "<p><strong>360° LED VISIBILITY</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -757,7 +757,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>6 Sizes of Detachable Combs for a Perfect Trim</strong></p>",
+                    "text": "<p><strong>See Clearly, Trim with Confidence</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -786,7 +786,7 @@
                 "text_nCBzUX": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Find the right length for every grooming style with 6 detachable comb guides.</p><p>Easily switch between sizes for a consistent, even trim while helping prevent cutting too close to your pet's skin.</p><p>Simple to attach, remove, and clean, they make grooming different coat lengths easier. More control for you, more comfort for them!</p>",
+                    "text": "<p>Take the guesswork out of pet nail care with 4 high-brightness LED beads designed to illuminate your pet's nails from multiple angles. The 360° lighting helps make the quick line (the sensitive area inside the nail) easier to see, so you can better identify where to trim and avoid cutting too close. No more struggling with poor visibility—just clearer guidance, greater control, and more confident nail trimming for a safer, stress-free grooming experience.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",

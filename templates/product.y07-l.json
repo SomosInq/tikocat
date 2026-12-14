@@ -999,6 +999,7 @@
       "block_order": [
         "group_Tzk9NQ"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],
@@ -1347,6 +1348,7 @@
         "group_JX8RtP",
         "group_J7Qydk"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],
@@ -1552,6 +1554,7 @@
       "block_order": [
         "group_8AXU7b"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
       ],
@@ -1757,6 +1760,7 @@
       "block_order": [
         "group_jFEpAY"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}"
       ],
@@ -1938,6 +1942,7 @@
         "custom_liquid_EFFpcd",
         "custom_liquid_CJy8jV"
       ],
+      "disabled": true,
       "custom_css": [
         "@media (max-width: 749px) {[class*=\"text_3TUUaH\"], [class*=\"text_dfaBXp\"] {display: none !important; }}",
         "@media (min-width: 750px) {[class*=\"text_NzkekH\"], [class*=\"text_6thYJQ\"] {display: none !important; }}"
@@ -1986,6 +1991,7 @@
       "block_order": [
         "custom_liquid_rEtNDG"
       ],
+      "disabled": true,
       "name": "Compare product section",
       "settings": {
         "content_direction": "column",
@@ -3158,7 +3164,7 @@
         "padding-block-end": 0
       }
     },
-    "custom_liquid_Nh4zp8": {
+    "custom_liquid_EFg8Rb": {
       "type": "custom-liquid",
       "name": "Sticky Choose Option",
       "settings": {
@@ -4712,7 +4718,7 @@
     "section_nD3rR4",
     "product_recommendations_UfDLPe",
     "blocks_TqmwYY",
-    "custom_liquid_Nh4zp8",
+    "custom_liquid_EFg8Rb",
     "custom_liquid_fxqh94",
     "blocks_4MetmN",
     "hero_3tEeE9",

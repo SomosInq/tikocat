@@ -1828,7 +1828,7 @@
           "type": "text",
           "name": "Heading-desktop",
           "settings": {
-            "text": "<p><strong>All-in-One Pet Grooming Made Easy</strong></p>",
+            "text": "<p><strong>Powerful & Gentle Nail Grinding For All Your Pet's Needs</strong></p>",
             "line_through": false,
             "opacity": 100,
             "width": "100%",
@@ -1858,7 +1858,7 @@
           "type": "text",
           "name": "Heading-mobile",
           "settings": {
-            "text": "<p><strong>All-in-One Pet Grooming Made Easy</strong></p>",
+            "text": "<p><strong>Powerful & Gentle Nail Grinding For All Your Pet's Needs</strong></p>",
             "line_through": false,
             "opacity": 100,
             "width": "fit-content",
@@ -1888,7 +1888,7 @@
           "type": "text",
           "name": "Text-desktop",
           "settings": {
-            "text": "<p>Trim, shape, and maintain your pet's coat with ease.<br/>Enjoy convenient at-home grooming, a neat and tidy finish, and more comfortable grooming sessions for you and your furry friend.</p>",
+            "text": "<p>Trim and smooth your pet's nails with ease - reduce sharp edges, minimize noise, and keep nails neat and healthy.</p>",
             "line_through": false,
             "opacity": 100,
             "width": "100%",
@@ -1918,7 +1918,7 @@
           "type": "text",
           "name": "Text-Mobile",
           "settings": {
-            "text": "<p>We make things that work better and last longer. Our products solve real problems with clean design and honest materials.</p>",
+            "text": "<p>Trim and smooth your pet's nails with ease - reduce sharp edges, minimize noise, and keep nails neat and healthy.</p>",
             "line_through": false,
             "opacity": 100,
             "width": "fit-content",

@@ -11,8 +11,36 @@
   "sections": {
     "page_banner_YhCbtw": {
       "type": "page-banner",
-      "custom_css": [],
-      "name": "t:names.page_banner",
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.section, .section-background {display: none !important; }}"
+      ],
+      "name": "Page banner-desktop",
+      "settings": {
+        "image": "shopify://shop_images/page-banner_1.png",
+        "image_mobile": "shopify://shop_images/1d35d6a89ddffab1386b15bab92d42496b7ccc92_d83c5e0f-0333-440a-aeaa-2145d1832140.png",
+        "show_breadcrumb": true,
+        "collections_label": "Collections",
+        "logo": "shopify://shop_images/Tikocat-logo-green.svg",
+        "logo_width": 160,
+        "title": "",
+        "title_area_width": 50,
+        "show_floating_icons": true,
+        "banner_height": 280,
+        "color_scheme": "scheme-898042a9-837d-4824-a6dc-2dfcb868d996",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to bottom",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "page_banner_GCBwzT": {
+      "type": "page-banner",
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}"
+      ],
+      "name": "Page banner-mobile",
       "settings": {
         "image": "shopify://shop_images/page-banner_1.png",
         "image_mobile": "shopify://shop_images/1d35d6a89ddffab1386b15bab92d42496b7ccc92_d83c5e0f-0333-440a-aeaa-2145d1832140.png",
@@ -277,6 +305,7 @@
   },
   "order": [
     "page_banner_YhCbtw",
+    "page_banner_GCBwzT",
     "main"
   ]
 }

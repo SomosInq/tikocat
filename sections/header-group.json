@@ -1239,8 +1239,8 @@
               "settings": {
                 "collection": "dogs",
                 "product_list": [
-                  "dog-bed",
-                  "dog-travel-seat"
+                  "dog-grooming-clippers",
+                  "nail-clipper"
                 ],
                 "card_image": "shopify://shop_images/nav-banner-03.webp_5.png",
                 "card_heading": "Finally. Pet Care That Gets It.",
@@ -1449,8 +1449,8 @@
               "settings": {
                 "collection": "cats",
                 "product_list": [
-                  "cat-litter-box",
-                  "cat-carrier"
+                  "dog-nail-grinder",
+                  "dog-grooming-clippers"
                 ],
                 "card_image": "shopify://shop_images/nav-banner-03.webp_6.png",
                 "card_heading": "Complete Care They Deserve.",

@@ -368,6 +368,7 @@
             "mega_menu_collections_aCNMmw": {
               "type": "_mega-menu-collections",
               "name": "Collection Menu",
+              "disabled": true,
               "settings": {
                 "collection": "feeding-hydration",
                 "product_list": [
@@ -578,6 +579,7 @@
             "mega_menu_collections_yG9Nqc": {
               "type": "_mega-menu-collections",
               "name": "Collection Menu",
+              "disabled": true,
               "settings": {
                 "collection": "cleaning-mess-control",
                 "product_list": [
@@ -788,6 +790,7 @@
             "mega_menu_collections_fD9YwD": {
               "type": "_mega-menu-collections",
               "name": "Collection Menu",
+              "disabled": true,
               "settings": {
                 "collection": "comfort-lifestyle",
                 "product_list": [
@@ -998,6 +1001,7 @@
             "mega_menu_collections_hAwX44": {
               "type": "_mega-menu-collections",
               "name": "Collection Menu",
+              "disabled": true,
               "settings": {
                 "collection": "accessories",
                 "product_list": [

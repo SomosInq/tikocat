@@ -331,10 +331,19 @@
             "padding_right": 10,
             "padding_left": 10
           }
+        },
+        "custom_liquid_BrwgkG": {
+          "type": "custom-liquid",
+          "name": "t:names.custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n/* Shopify Forms - Desktop Width Adjustment */\n\n/* Desktop */\n@media screen and (min-width: 768px) {\n  #shopify-block-AYmFnQVlIVEVaTmNpb__forms_inline_LN7wjQ {\n    width: 100% !important;\n    max-width: 100% !important;\n  }\n\n  #shopify-block-AYmFnQVlIVEVaTmNpb__forms_inline_LN7wjQ shopify-forms-embed {\n    width: 100% !important;\n    max-width: 100% !important;\n  }\n}\n\n/* Mobile - Keep Original Layout */\n@media screen and (max-width: 767px) {\n  #shopify-block-AYmFnQVlIVEVaTmNpb__forms_inline_LN7wjQ {\n    width: 100%;\n    max-width: 100%;\n  }\n}\n</style>\n\n<!-- Shopify Forms Width Variables -->\n<div style=\"display:none;\">\n  <style>\n    :host {\n      --container-max-w: 1000px;\n      --inline-container-max-width: 850px;\n      --app-embed-width: 1000px;\n      --app-embed-padding-x: 20px;\n    }\n  </style>\n</div>"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "forms_inline_LN7wjQ"
+        "forms_inline_LN7wjQ",
+        "custom_liquid_BrwgkG"
       ],
       "settings": {
         "content_direction": "column",

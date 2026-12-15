@@ -1709,7 +1709,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>Works for All Coat Types</strong></p>",
+                    "text": "<p><strong>Suitable for Dogs & Cats of All Sizes</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1739,7 +1739,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Designed to handle short, long, curly, and thick coats, making grooming easier for pets of all kinds.</p>",
+                    "text": "<p>Designed for small, medium, and large dogs, as well as cats, making nail care easier and more convenient for every pet.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",

@@ -114,13 +114,13 @@
           "widget_type": "review-widget"
         }
       },
-      "4096659318022801403": {
-        "type": "shopify://apps/moosedesk-ai-chatbot/blocks/md-help-form-widget/93b7f24a-a2e1-418d-ba5c-fd925adb43e1",
-        "disabled": false,
-        "settings": {}
-      },
       "14507061826472784608": {
         "type": "shopify://apps/moosedesk-ai-chatbot/blocks/md-help-center/93b7f24a-a2e1-418d-ba5c-fd925adb43e1",
+        "disabled": true,
+        "settings": {}
+      },
+      "4096659318022801403": {
+        "type": "shopify://apps/moosedesk-ai-chatbot/blocks/md-help-form-widget/93b7f24a-a2e1-418d-ba5c-fd925adb43e1",
         "disabled": true,
         "settings": {}
       }

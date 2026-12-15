@@ -291,7 +291,7 @@
             "text_color": "#202020",
             "button_background_color": "#10069F",
             "button_label_color": "#FFFFFF",
-            "links_color": "#1878B9",
+            "links_color": "#10069F",
             "errors_color": "#E02229",
             "text_alignment": "center",
             "form_alignment": "center",

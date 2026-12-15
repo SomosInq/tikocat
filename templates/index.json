@@ -166,6 +166,7 @@
         },
         "slide_6trdRw": {
           "type": "_slide",
+          "disabled": true,
           "settings": {
             "media_type_1": "image",
             "image_1": "shopify://shop_images/media-element_1.png",
@@ -318,6 +319,7 @@
         },
         "slide_4LqiMF": {
           "type": "_slide",
+          "disabled": true,
           "settings": {
             "media_type_1": "image",
             "image_1": "shopify://shop_images/homepage_banner_pc_2_jpg.png",

@@ -3080,7 +3080,6 @@
         "text_TVLFiA": {
           "type": "text",
           "name": "Heading-Mobile",
-          "disabled": true,
           "settings": {
             "text": "<p><strong>Rave Reviews</strong></p>",
             "line_through": false,
@@ -3163,8 +3162,8 @@
         "custom_liquid_PygbLH"
       ],
       "custom_css": [
-        "@media screen and (min-width: 750px) {.text-block--text_rUWqmn, [class*=\"text_rUWqmn\"], [data-shopify-editor-block*=\"text_rUWqmn\"] {display: none !important; }}",
-        "@media screen and (max-width: 749px) {.text-block--text_QG34cV, [class*=\"text_QG34cV\"], [data-shopify-editor-block*=\"text_QG34cV\"] {display: none !important; }}"
+        "@media(min-width:750px){[class*=\"text_Vc8PJd\"]{display:none!important}}",
+        "@media(max-width:749px){[class*=\"text_Mk9NGz\"]{display:none!important}}"
       ],
       "name": "Review Section",
       "settings": {

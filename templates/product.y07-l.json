@@ -3162,8 +3162,7 @@
         "custom_liquid_PygbLH"
       ],
       "custom_css": [
-        "@media(min-width:750px){[class*=\"text_Vc8PJd\"]{display:none!important}}",
-        "@media(max-width:749px){[class*=\"text_Mk9NGz\"]{display:none!important}}"
+        "@media(min-width:750px){.text-block--AdklxZjhmbUlhVWZkN__text_TVLFiA{display:none!important}}"
       ],
       "name": "Review Section",
       "settings": {

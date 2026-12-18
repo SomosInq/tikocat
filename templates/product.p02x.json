@@ -1990,8 +1990,8 @@
         "custom_liquid_jY78Cg"
       ],
       "custom_css": [
-        "@media (max-width: 749px) {[class*=\"text_3TUUaH\"], [class*=\"text_dfaBXp\"] {display: none !important; }}",
-        "@media (min-width: 750px) {[class*=\"text_NzkekH\"], [class*=\"text_6thYJQ\"] {display: none !important; }}"
+        "@media (max-width: 749px) {[class*=\"text_aVE7gg\"], [class*=\"text_VCA6yV\"] {display: none !important; }}",
+        "@media (min-width: 750px) {[class*=\"text_87E3Hh\"], [class*=\"text_LUgKri\"] {display: none !important; }}"
       ],
       "name": "Before & After Section",
       "settings": {
@@ -3177,8 +3177,8 @@
         "custom_liquid_MmG8hc"
       ],
       "custom_css": [
-        "@media screen and (min-width: 750px) {.text-block--text_rUWqmn, [class*=\"text_rUWqmn\"], [data-shopify-editor-block*=\"text_rUWqmn\"] {display: none !important; }}",
-        "@media screen and (max-width: 749px) {.text-block--text_QG34cV, [class*=\"text_QG34cV\"], [data-shopify-editor-block*=\"text_QG34cV\"] {display: none !important; }}"
+        "@media screen and (min-width: 750px) {.text-block--text_T9TD48, [class*=\"text_rUWqmn\"], [data-shopify-editor-block*=\"text_T9TD48\"] {display: none !important; }}",
+        "@media screen and (max-width: 749px) {.text-block--text_NBTkbj, [class*=\"text_NBTkbj\"], [data-shopify-editor-block*=\"text_NBTkbj\"] {display: none !important; }}"
       ],
       "name": "Review Section",
       "settings": {

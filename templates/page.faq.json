@@ -620,7 +620,7 @@
             "accordion_row_xWaMXC": {
               "type": "_accordion-row",
               "settings": {
-                "heading": "Are any purchases final sale?",
+                "heading": "What payment methods do you accept?",
                 "open_by_default": false,
                 "icon": "none",
                 "width": 20
@@ -629,15 +629,15 @@
                 "text_nfMNpr": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>We are unable to accept returns on certain items. These will be carefully marked before purchase.</p>",
+                    "text": "<p>We accept a variety of secure payment methods to make checkout easy and convenient:</p><ul><li><strong>Credit & Debit Cards:</strong> Visa, Mastercard, American Express (Amex), Discover, Diners Club, UnionPay, Elo, and other supported cards.</li><li><strong>Shop Pay</strong></li><li><strong>Google Pay</strong></li><li><strong>Apple Pay</strong></li></ul><p>You can select your preferred payment method at checkout. All payments are securely processed to help protect your payment information.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
-                    "max_width": "normal",
+                    "max_width": "none",
                     "alignment": "left",
-                    "type_preset": "rte",
+                    "type_preset": "custom",
                     "font": "var(--font-body--family)",
-                    "font_size": "",
+                    "font_size": "1.125rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
@@ -648,10 +648,10 @@
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-block-start": 10,
+                    "padding-block-end": 10,
+                    "padding-inline-start": 10,
+                    "padding-inline-end": 10
                   },
                   "blocks": {}
                 }
@@ -764,15 +764,15 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Shipping is calculated based on your location and the items in your order. You will always know the shipping price before you purchase.</p>",
+                    "text": "<p>We offer two shipping options:</p><ul><li><strong>Standard Shipping:</strong> $8.00 (estimated delivery in 3–5 business days).</li><li><strong>Express Shipping:</strong> $15.00 (estimated delivery in 1–2 business days).</li></ul><p>Enjoy <strong>FREE Standard Shipping on all orders of $70 or more</strong>!</p><p>Please note that delivery times refer to transit time only and do not include order processing time.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
-                    "max_width": "normal",
+                    "max_width": "none",
                     "alignment": "left",
-                    "type_preset": "rte",
+                    "type_preset": "custom",
                     "font": "var(--font-body--family)",
-                    "font_size": "",
+                    "font_size": "1.125rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
@@ -783,10 +783,10 @@
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-block-start": 10,
+                    "padding-block-end": 10,
+                    "padding-inline-start": 10,
+                    "padding-inline-end": 10
                   },
                   "blocks": {}
                 }

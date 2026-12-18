@@ -642,29 +642,6 @@
     "section_PHGL4w": {
       "type": "section",
       "blocks": {
-        "image_zAK93Y": {
-          "type": "image",
-          "name": "t:names.image",
-          "settings": {
-            "image": "shopify://shop_images/Cats.png",
-            "link": "",
-            "image_ratio": "square",
-            "width": "custom",
-            "custom_width": 37,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
         "group_3ennBA": {
           "type": "group",
           "name": "t:names.group",
@@ -804,11 +781,34 @@
             "text_NibQtV",
             "text_A8ydUi"
           ]
+        },
+        "image_zAK93Y": {
+          "type": "image",
+          "name": "t:names.image",
+          "settings": {
+            "image": "shopify://shop_images/Cats.png",
+            "link": "",
+            "image_ratio": "square",
+            "width": "custom",
+            "custom_width": 37,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "image_zAK93Y",
-        "group_3ennBA"
+        "group_3ennBA",
+        "image_zAK93Y"
       ],
       "custom_css": [
         "@media screen and (min-width: 768px) {* {display: none !important; }}"
@@ -822,7 +822,7 @@
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 60,
+        "gap": 10,
         "section_width": "page-width",
         "section_height": "small",
         "section_height_custom": 50,

@@ -586,15 +586,15 @@
                 "text_F9N9xX": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Our goal is for every customer to be totally satisfied with their purchase. If this isn't the case, let us know and we'll do our best to work with you to make it right.</p>",
+                    "text": "<p>We hope you and your pet are enjoying your Tikocat purchase. Every product comes with its own warranty coverage and terms, which may vary depending on the product. For detailed information about warranty coverage, returns, and refunds, please refer to our <a href=\"https://tikocat.com/pages/refund-policy\">Warranty & Return Policy</a>.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
-                    "max_width": "normal",
+                    "max_width": "none",
                     "alignment": "left",
-                    "type_preset": "rte",
+                    "type_preset": "custom",
                     "font": "var(--font-body--family)",
-                    "font_size": "",
+                    "font_size": "1.125rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
@@ -605,10 +605,10 @@
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-block-start": 10,
+                    "padding-block-end": 10,
+                    "padding-inline-start": 10,
+                    "padding-inline-end": 10
                   },
                   "blocks": {}
                 }
@@ -674,15 +674,15 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>We will work quickly to ship your order as soon as possible. Once your order has shipped, you will receive an email with further information. Delivery times vary depending on your location.</p>",
+                    "text": "<p>Once your order is placed, you will receive an order confirmation email with your purchase details. You can also create an account or log in before placing your order to easily access and track your order information.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
-                    "max_width": "normal",
+                    "max_width": "none",
                     "alignment": "left",
-                    "type_preset": "rte",
+                    "type_preset": "custom",
                     "font": "var(--font-body--family)",
-                    "font_size": "",
+                    "font_size": "1.125rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
@@ -693,10 +693,10 @@
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-block-start": 10,
+                    "padding-block-end": 10,
+                    "padding-inline-start": 10,
+                    "padding-inline-end": 10
                   },
                   "blocks": {}
                 }
@@ -857,7 +857,8 @@
       ],
       "custom_css": [
         "/* Question headings */summary,summary * {font-family: Arial, sans-serif !important; font-size: 20px !important;}",
-        " /* Answer text */.accordion__content,.accordion__content * {font-family: Arial, sans-serif !important; font-size: 16px !important;}"
+        " /* Answer text */.accordion__content,.accordion__content * {font-family: Arial, sans-serif !important; font-size: 16px !important;}",
+        "details[open] > summary {background-color: #dbb8ff;}"
       ],
       "name": "t:names.faq_section",
       "settings": {

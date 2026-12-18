@@ -906,6 +906,22 @@
                         "padding-inline-end": 0
                       },
                       "blocks": {
+                        "button_CcczVQ": {
+                          "type": "button",
+                          "name": "t:names.button",
+                          "settings": {
+                            "label": "About Us",
+                            "link": "shopify://pages/about-us",
+                            "open_in_new_tab": false,
+                            "style_class": "link",
+                            "padding_size": "default",
+                            "width": "fit-content",
+                            "custom_width": 100,
+                            "width_mobile": "fit-content",
+                            "custom_width_mobile": 100
+                          },
+                          "blocks": {}
+                        },
                         "button_NWV8EP": {
                           "type": "button",
                           "name": "t:names.button",
@@ -988,6 +1004,7 @@
                         }
                       },
                       "block_order": [
+                        "button_CcczVQ",
                         "button_NWV8EP",
                         "button_NwjKix",
                         "button_Cfbeq7",

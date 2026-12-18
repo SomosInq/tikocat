@@ -705,51 +705,6 @@
                 "text_iLye4C"
               ]
             },
-            "accordion_row_PGdwwV": {
-              "type": "_accordion-row",
-              "name": "t:names.accordion_row",
-              "settings": {
-                "heading": "Where are your products manufactured?",
-                "open_by_default": false,
-                "icon": "none",
-                "width": 20
-              },
-              "blocks": {
-                "text_bWim3r": {
-                  "type": "text",
-                  "name": "t:names.text",
-                  "settings": {
-                    "text": "<p>Our products are manufactured both locally and globally. We carefully select our manufacturing partners to ensure our products are high quality and a fair value.</p>",
-                    "line_through": false,
-                    "opacity": 100,
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "show_custom_color": false,
-                    "custom_color": "#000000",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_bWim3r"
-              ]
-            },
             "accordion_row_4bhfiz": {
               "type": "_accordion-row",
               "name": "t:names.accordion_row",
@@ -800,7 +755,6 @@
             "accordion_row_whap3P",
             "accordion_row_xWaMXC",
             "accordion_row_pmpT3P",
-            "accordion_row_PGdwwV",
             "accordion_row_4bhfiz"
           ]
         },

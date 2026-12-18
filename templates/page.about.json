@@ -63,7 +63,6 @@
     },
     "hero_8Pbipi": {
       "type": "hero",
-      "disabled": true,
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "video",
@@ -1768,7 +1767,6 @@
   },
   "order": [
     "main",
-    "hero_8Pbipi",
     "hero_r9hYjc",
     "hero_aiwa8B",
     "rounded_corner_WXUG3q",
@@ -1776,6 +1774,7 @@
     "section_PHGL4w",
     "section_HkGy7R",
     "section_McyKnr",
+    "hero_8Pbipi",
     "product_list_EiU96P"
   ]
 }

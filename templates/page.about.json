@@ -413,7 +413,7 @@
         "section_height_custom": 50,
         "color_scheme": "scheme-5",
         "toggle_overlay": false,
-        "overlay_color": "#00000000",
+        "overlay_color": "rgba(0,0,0,0)",
         "overlay_style": "gradient",
         "gradient_direction": "to top",
         "parallax_bg": false,
@@ -1478,8 +1478,26 @@
         "padding-block-end": 60
       }
     },
+    "video_curtain_VRTLKm": {
+      "type": "video-curtain",
+      "custom_css": [
+        ".video-curtain__aspect {aspect-ratio: auto; height: 750px;}",
+        "@media screen and (max-width: 749px) {.video-curtain__aspect {height: 200px; }}"
+      ],
+      "name": "Video Curtain",
+      "settings": {
+        "desktop_video": "shopify://files/videos/Scene-1 (2) (1).mp4",
+        "mobile_video": "shopify://files/videos/Scene-1 (2) (1).mp4",
+        "loop_video": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "background_color": "#000000",
+        "enable_animation": true
+      }
+    },
     "hero_8Pbipi": {
       "type": "hero",
+      "disabled": true,
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "video",
@@ -1774,6 +1792,7 @@
     "section_PHGL4w",
     "section_HkGy7R",
     "section_McyKnr",
+    "video_curtain_VRTLKm",
     "hero_8Pbipi",
     "product_list_EiU96P"
   ]

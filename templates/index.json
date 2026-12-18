@@ -2105,7 +2105,7 @@
     "video_curtain_rkzicW": {
       "type": "video-curtain",
       "custom_css": [
-        ".video-curtain__aspect {aspect-ratio: auto; height: 800px;}",
+        ".video-curtain__aspect {aspect-ratio: auto; height: 700px;}",
         "@media screen and (max-width: 749px) {.video-curtain__aspect {height: 200px; }}"
       ],
       "name": "Video Curtain",

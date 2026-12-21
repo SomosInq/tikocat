@@ -2270,7 +2270,7 @@
                     "accordion_row_VQFhHP": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "  Is this grooming kit suitable for both dogs and cats?",
+                        "heading": "    Is this nail grinder suitable for nervous pets?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2279,7 +2279,7 @@
                         "text_7cKn3k": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes! The clipper is designed for dogs, cats, and other furry pets of various sizes and coat types.</p>",
+                            "text": "<p>Yes! Its quiet, low-vibration motor helps make grooming less stressful for nervous dogs and cats.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2313,7 +2313,7 @@
                     "accordion_row_eXnicX": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "  Can it handle thick or long fur?",
+                        "heading": "   Can it handle thick dog nails?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2322,7 +2322,7 @@
                         "text_wDVPt3": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes, the powerful motor and sharp ceramic/stainless steel blades can trim thick, curly, and long coats. For heavily matted fur, it's recommended to gently remove tangles before grooming.</p>",
+                            "text": "<p>Absolutely! Its upgraded motor delivers 50% more power to tackle thick and tough nails.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2357,7 +2357,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "  How long does the battery last?",
+                        "heading": "  Is it safe for pets?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2367,7 +2367,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>The battery lasts up to 12 hours on a full charge, depending on usage. The built-in LED display lets you easily monitor the battery level, and convenient Type-C charging makes recharging quick and easy.</p>",
+                            "text": "<p>Yes! The 4 LED lights improve visibility, helping you monitor nail length and avoid over-grinding. Always grind gradually.</p>",
                             "line_through": true,
                             "opacity": 100,
                             "width": "100%",
@@ -2402,7 +2402,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "  Can I use the clipper while it's charging?",
+                        "heading": "   Can I use it for both dogs and cats?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2412,7 +2412,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>Depending on the model, the clipper can typically be used while plugged in, ensuring you can finish grooming even if the battery runs low.</p>",
+                            "text": "<p>Yes! With 6 speed settings and 3 grinding bits, it's suitable for different pet sizes and nail types.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",

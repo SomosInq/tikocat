@@ -2213,7 +2213,7 @@
                     "accordion_row_MEgXL3": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "  Is this grooming kit suitable for both dogs and cats?",
+                        "heading": "   Is this nail grinder suitable for nervous pets?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2222,7 +2222,7 @@
                         "text_tPiwUz": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes! The clipper is designed for dogs, cats, and other furry pets of various sizes and coat types.</p>",
+                            "text": "<p>Yes! Its ultra-quiet 20dB motor and low-vibration design help reduce grooming stress for dogs and cats.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2256,7 +2256,7 @@
                     "accordion_row_h3pBrF": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "  Can it handle thick or long fur?",
+                        "heading": "   Can it handle thick dog nails?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2265,7 +2265,7 @@
                         "text_PVEQx3": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes, the powerful motor and sharp ceramic/stainless steel blades can trim thick, curly, and long coats. For heavily matted fur, it's recommended to gently remove tangles before grooming.</p>",
+                            "text": "<p>Absolutely! With up to 2X power and speeds up to 18,000 RPM, it handles thick nails with ease.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2300,7 +2300,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "  How long does the battery last?",
+                        "heading": "   Is it suitable for both small and large pets?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2310,7 +2310,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>A full charge provides up to 4 hours of cordless use, giving you plenty of time for a complete grooming session.</p>",
+                            "text": "<p>Yes! Six speed settings and three grinding ports make it suitable for cats and dogs of different sizes.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2345,7 +2345,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "  Can I use the clipper while it's charging?",
+                        "heading": "   Can the LED lights help prevent over-grinding?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2355,7 +2355,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>Depending on the model, the clipper can typically be used while plugged in, ensuring you can finish grooming even if the battery runs low.</p>",
+                            "text": "<p>The four LED lights improve visibility from multiple angles, helping you monitor the nail while grinding. Always proceed gradually, especially with dark nails.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",

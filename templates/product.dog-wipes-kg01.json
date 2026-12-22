@@ -188,6 +188,14 @@
                 "price_tVjtKg"
               ]
             },
+            "custom_liquid_mBcJUa": {
+              "type": "custom-liquid",
+              "name": "Price Style",
+              "settings": {
+                "custom_liquid": "{% assign tk_current_variant = product.selected_or_first_available_variant %}\n\n{% capture tk_variants_json %}\n[\n  {% for variant in product.variants %}\n    {\n      \"id\": {{ variant.id | json }},\n      \"price\": {{ variant.price | json }},\n      \"available\": {{ variant.available | json }}\n    }{% unless forloop.last %},{% endunless %}\n  {% endfor %}\n]\n{% endcapture %}\n\n<div\n  id=\"tk-price-controller\"\n  data-product-id=\"{{ product.id }}\"\n  data-current-variant=\"{{ tk_current_variant.id }}\"\n  data-variants='{{ tk_variants_json | strip | escape }}'\n  data-money-format=\"{{ shop.money_format | escape }}\"\n  data-currency=\"{{ cart.currency.iso_code | default: shop.currency }}\"\n  hidden>\n</div>\n\n<style>\n  .tk-native-original-price {\n    display: inline-block;\n    margin-left: 10px;\n    font-size: .7em;\n    font-weight: 400;\n    color: #888;\n    text-decoration: line-through;\n    white-space: nowrap;\n    vertical-align: middle;\n  }\n</style>\n\n<script>\n(function () {\n  'use strict';\n\n  function initTkPriceController() {\n\n    var controller = document.getElementById('tk-price-controller');\n\n    if (!controller || controller.dataset.initialized === 'true') {\n      return;\n    }\n\n    controller.dataset.initialized = 'true';\n\n    var productId = controller.dataset.productId;\n    var moneyFormat = controller.dataset.moneyFormat;\n    var currency = controller.dataset.currency || 'USD';\n\n    var variants = [];\n\n    try {\n      variants = JSON.parse(controller.dataset.variants || '[]');\n    } catch (error) {\n      console.error('Tikocat: Unable to read variants.', error);\n      return;\n    }\n\n    if (!variants.length) return;\n\n    /* --------------------------------\n       1. Get Shopify price elements\n    -------------------------------- */\n\n    function getProductPriceBlock() {\n      return document.querySelector(\n        'product-price[data-product-id=\"' + productId + '\"]'\n      );\n    }\n\n    function getPriceElement() {\n      var block = getProductPriceBlock();\n\n      return block ? block.querySelector('.price') : null;\n    }\n\n    function getPriceContainer() {\n      var block = getProductPriceBlock();\n\n      if (!block) return null;\n\n      return block.querySelector('[ref=\"priceContainer\"]') || block;\n    }\n\n    /* --------------------------------\n       2. Format money\n    -------------------------------- */\n\n    function formatMoney(cents) {\n\n      if (\n        window.Shopify &&\n        typeof window.Shopify.formatMoney === 'function'\n      ) {\n        return window.Shopify.formatMoney(\n          cents,\n          moneyFormat\n        );\n      }\n\n      return new Intl.NumberFormat(\n        document.documentElement.lang || 'en-US',\n        {\n          style: 'currency',\n          currency: currency\n        }\n      ).format(cents / 100);\n    }\n\n    /* --------------------------------\n       3. Get current variant\n    -------------------------------- */\n\n    function getCurrentVariant() {\n\n      var forms = document.querySelectorAll(\n        'form[action*=\"/cart/add\"]'\n      );\n\n      for (var i = 0; i < forms.length; i++) {\n\n        var input = forms[i].querySelector('[name=\"id\"]');\n\n        if (!input || !input.value) continue;\n\n        var variant = variants.find(function (item) {\n          return String(item.id) === String(input.value);\n        });\n\n        if (variant) return variant;\n      }\n\n      return variants.find(function (item) {\n        return String(item.id) ===\n          String(controller.dataset.currentVariant);\n      }) || variants[0];\n    }\n\n    /* --------------------------------\n       4. Get selected bundle quantity\n    -------------------------------- */\n\n    function getSelectedQuantity() {\n\n      var picker = document.querySelector(\n        '[data-bundle-picker]'\n      );\n\n      if (!picker) return 4;\n\n      var selectedOption = picker.querySelector(\n        '[data-bundle-option].is-selected'\n      );\n\n      if (selectedOption) {\n        return Number(selectedOption.dataset.quantity) || 4;\n      }\n\n      var checkedRadio = picker.querySelector(\n        'input[type=\"radio\"]:checked'\n      );\n\n      if (checkedRadio) {\n        return Number(checkedRadio.value) || 4;\n      }\n\n      return Number(\n        picker.dataset.selectedQuantity\n      ) || 4;\n    }\n\n    /* --------------------------------\n       5. Remove original price\n    -------------------------------- */\n\n    function removeOriginalPrice() {\n\n      document.querySelectorAll(\n        '.tk-native-original-price'\n      ).forEach(function (element) {\n        element.remove();\n      });\n    }\n\n    /* --------------------------------\n       6. Update price\n    -------------------------------- */\n\n    function updatePrice() {\n\n      var priceElement = getPriceElement();\n      var priceContainer = getPriceContainer();\n\n      if (!priceElement || !priceContainer) return;\n\n      var variant = getCurrentVariant();\n\n      if (!variant) return;\n\n      var quantity = getSelectedQuantity();\n      var basePrice = Number(variant.price);\n\n      if (!Number.isFinite(basePrice) || basePrice < 0) {\n        return;\n      }\n\n      var finalPrice;\n      var originalPrice = null;\n\n      /*\n        Pricing rules:\n\n        1 Unit:\n        Pay 1x\n\n        2 Units:\n        Pay 2x\n\n        4 Units:\n        Pay 2x\n        Original price = 4x\n      */\n\n      if (quantity === 1) {\n\n        finalPrice = basePrice;\n        originalPrice = 2799;\n\n      } else if (quantity === 2) {\n\n        finalPrice = basePrice * 2;\n\n      } else if (quantity === 4) {\n\n        finalPrice = basePrice * 2;\n        originalPrice = basePrice * 4;\n\n      } else {\n\n        finalPrice = basePrice * quantity;\n\n      }\n\n      /* Remove previous original price */\n\n      removeOriginalPrice();\n\n      /* Update native Shopify price */\n\n      priceElement.textContent = formatMoney(finalPrice);\n\n      /* Show original price when applicable */\n\n      if (originalPrice !== null) {\n\n        var originalElement = document.createElement('span');\n\n        originalElement.className = 'tk-native-original-price';\n\n        originalElement.textContent = formatMoney(originalPrice);\n\n        priceContainer.appendChild(originalElement);\n      }\n    }\n\n    /* --------------------------------\n       7. Optimized update scheduler\n    -------------------------------- */\n\n    var updateFrame = null;\n    var updateTimer = null;\n\n    function schedulePriceUpdate() {\n\n      if (updateTimer) {\n        clearTimeout(updateTimer);\n      }\n\n      if (updateFrame) {\n        cancelAnimationFrame(updateFrame);\n      }\n\n      updateTimer = setTimeout(function () {\n\n        updateFrame = requestAnimationFrame(function () {\n\n          updateFrame = null;\n\n          updatePrice();\n\n        });\n\n      }, 50);\n    }\n\n    /* --------------------------------\n       8. Listen to bundle changes\n    -------------------------------- */\n\n    document.addEventListener('click', function (event) {\n\n      if (\n        event.target.closest('[data-bundle-option]') ||\n        event.target.closest('[data-bundle-picker]')\n      ) {\n        schedulePriceUpdate();\n      }\n\n    });\n\n    /* --------------------------------\n       9. Listen to variant changes\n    -------------------------------- */\n\n    document.addEventListener('change', function (event) {\n\n      if (\n        event.target.matches('[name=\"id\"]') ||\n        event.target.matches('select[name^=\"options\"]') ||\n        event.target.matches('input[name^=\"options\"]') ||\n        event.target.matches('[name^=\"bundle_quantity_\"]')\n      ) {\n        schedulePriceUpdate();\n      }\n\n    });\n\n    document.addEventListener('input', function (event) {\n\n      if (\n        event.target.matches('[name=\"id\"]') ||\n        event.target.matches('select[name^=\"options\"]') ||\n        event.target.matches('input[name^=\"options\"]')\n      ) {\n        schedulePriceUpdate();\n      }\n\n    });\n\n    /* --------------------------------\n       10. Shopify theme events\n    -------------------------------- */\n\n    [\n      'variant:change',\n      'product:variant-change',\n      'shopify:variant:change'\n    ].forEach(function (eventName) {\n\n      document.addEventListener(\n        eventName,\n        schedulePriceUpdate\n      );\n\n    });\n\n    /* --------------------------------\n       11. Initial update\n    -------------------------------- */\n\n    schedulePriceUpdate();\n\n  }\n\n  /* --------------------------------\n     Initialize\n  -------------------------------- */\n\n  if (document.readyState === 'loading') {\n\n    document.addEventListener(\n      'DOMContentLoaded',\n      initTkPriceController,\n      { once: true }\n    );\n\n  } else {\n\n    initTkPriceController();\n\n  }\n\n  document.addEventListener(\n    'shopify:section:load',\n    initTkPriceController\n  );\n\n})();\n</script>"
+              },
+              "blocks": {}
+            },
             "custom_liquid_J8zVtf": {
               "type": "custom-liquid",
               "name": "Discount",
@@ -495,6 +503,7 @@
             "custom_liquid_3Rx6eh",
             "judge_me_reviews_preview_badge_pYFcah",
             "group_icgrde",
+            "custom_liquid_mBcJUa",
             "custom_liquid_J8zVtf",
             "text_bxmqtk",
             "group_CcdHmw",
@@ -2263,7 +2272,7 @@
                     "accordion_row_VQFhHP": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "  Is this grooming kit suitable for both dogs and cats?",
+                        "heading": "   Can these gloves replace a traditional bath?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2272,7 +2281,7 @@
                         "text_7cKn3k": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes! The clipper is designed for dogs, cats, and other furry pets of various sizes and coat types.</p>",
+                            "text": "<p>They’re ideal for quick cleanups between baths, removing dirt, excess oil, and odors without water.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2306,7 +2315,7 @@
                     "accordion_row_eXnicX": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "  Can it handle thick or long fur?",
+                        "heading": "   Are they safe for puppies, kittens, and sensitive skin?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2315,7 +2324,7 @@
                         "text_wDVPt3": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes, the powerful motor and sharp ceramic/stainless steel blades can trim thick, curly, and long coats. For heavily matted fur, it's recommended to gently remove tangles before grooming.</p>",
+                            "text": "<p>Yes! The gentle, plant-based formula is suitable for pets of all ages. For sensitive skin, test a small area first.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2350,7 +2359,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "  How long does the battery last?",
+                        "heading": "   Can I use them on paws, ears, and private areas?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2360,7 +2369,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>A full charge provides up to 4 hours of cordless use, giving you plenty of time for a complete grooming session.</p>",
+                            "text": "<p>Yes! The 5-finger design makes it easy to clean paws, ear folds, around the eyes, and hindquarters. Avoid direct contact with eyes and inside ears.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2395,7 +2404,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "  Can I use the clipper while it's charging?",
+                        "heading": "   Do I need to rinse my pet after use?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -2405,7 +2414,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>Depending on the model, the clipper can typically be used while plugged in, ensuring you can finish grooming even if the battery runs low.</p>",
+                            "text": "<p>No! Simply wipe and let your pet's coat air-dry naturally. No rinsing or bathing needed.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",

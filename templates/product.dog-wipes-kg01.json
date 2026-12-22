@@ -633,7 +633,7 @@
                   "type": "image",
                   "name": "t:names.image",
                   "settings": {
-                    "image": "shopify://shop_images/homepage_banner_pc_2.jpg_1.png",
+                    "image": "shopify://shop_images/tikocat-dog-cleaning-glove-wipes-before-after.png",
                     "link": "",
                     "image_ratio": "square",
                     "width": "fill",
@@ -656,7 +656,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>CORDLESS CONVENIENCE</strong></p>",
+                    "text": "<p><strong>CLEANS & DEODORIZES</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -686,7 +686,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>Less Fuss, More Cleaning Freedom</strong></p>",
+                    "text": "<p><strong>From Dirty to Fresh in Seconds</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -715,7 +715,7 @@
                 "text_kxbrge": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Say goodbye to tangled cords and the hassle of staying close to a power outlet.</p><p>With a cordless design and up to 6 hours of battery life, enjoy greater freedom and flexibility while cleaning.</p><p>No constant recharging, no interruptions — just pick it up and get the job done.</p><p>From routine cleaning to stubborn messes, enjoy reliable power whenever you need it most!</p>",
+                    "text": "<p>Quickly remove dirt, excess oil, dander, and lingering odors with a gentle, plant-based formula. Refresh your pet’s coat in one easy wipe, leaving it clean, soft, and smelling fresh—no water, rinsing, or bath time needed. The moisture-rich wipes help lift everyday buildup while keeping fur feeling smooth and comfortable. Perfect for post-walk cleanups, between-bath refreshes, and those little everyday messes.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -796,7 +796,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>GENTLE ON THEM. EASY ON YOU.</strong></p>",
+                    "text": "<p><strong>PLANT-BASED CLEANING FORMULA</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -826,7 +826,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<p><strong>6 Sizes of Detachable Combs for a Perfect Trim</strong></p>",
+                    "text": "<p><strong>Nourish, Refresh & Restore</strong></p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -855,7 +855,7 @@
                 "text_UgB8PT": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Find the right length for every grooming style with 6 detachable comb guides.</p><p>Easily switch between sizes for a consistent, even trim while helping prevent cutting too close to your pet's skin.</p><p>Simple to attach, remove, and clean, they make grooming different coat lengths easier. More control for you, more comfort for them!</p>",
+                    "text": "<p>Infused with skin-loving ingredients like jojoba oil, coconut oil, glycerin, and oat extract, this gentle formula helps cleanse away dirt, excess oil, and lingering odors while caring for your pet’s skin. Added moisturizing ingredients help maintain hydration, leaving the coat feeling soft, smooth, and refreshed. Perfect for everyday grooming, it gives your pet a little extra care with every wipe.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -885,7 +885,7 @@
                   "type": "image",
                   "name": "t:names.image",
                   "settings": {
-                    "image": "shopify://shop_images/Rectangle_3698_1.png",
+                    "image": "shopify://shop_images/tikocat-plant-based-pet-glove-wipes-ingredients.png",
                     "link": "",
                     "image_ratio": "square",
                     "width": "fill",
@@ -915,6 +915,7 @@
             "group_eKUTb4": {
               "type": "group",
               "name": "Group 3",
+              "disabled": true,
               "settings": {
                 "content_direction": "column",
                 "vertical_on_mobile": true,
@@ -1169,7 +1170,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/homepage_banner_pc_2.jpg_1.png",
+                "image": "shopify://shop_images/tikocat-dog-cleaning-glove-wipes-before-after.png",
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
@@ -1192,7 +1193,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>CORDLESS CONVENIENCE</strong></p><p><strong>Less Fuss, More Cleaning Freedom</strong></p><p>Say goodbye to tangled cords and the hassle of staying close to a power outlet. With a cordless design and up to 6 hours of long-lasting battery life, you can enjoy greater freedom and flexibility while cleaning. No constant recharging, no interruptions—just pick it up and get the job done. From routine cleaning to tackling stubborn messes, enjoy reliable power that keeps going when you need it most!</p>",
+                "text": "<p><strong>CLEANS & DEODORIZES</strong></p><p><strong>From Dirty to Fresh in Seconds</strong></p><p>Quickly remove dirt, excess oil, dander, and lingering odors with a gentle, plant-based formula. Refresh your pet’s coat in one easy wipe, leaving it clean, soft, and smelling fresh—no water, rinsing, or bath time needed. The moisture-rich wipes help lift everyday buildup while keeping fur feeling smooth and comfortable. Perfect for post-walk cleanups, between-bath refreshes, and those little everyday messes.</p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "fit-content",
@@ -1271,7 +1272,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>GENTLE ON THEM. EASY ON YOU.</strong></p><p><strong>6 Sizes of Detachable Combs for a Perfect Trim</strong></p><p>Find the right length for every grooming style with 6 detachable comb guides. Easily switch between sizes to achieve a consistent, even trim while helping prevent cutting too close to your pet's skin. Simple to attach, remove, and clean, they make it easier to groom different coat lengths with confidence. More control for you, more comfort for them!</p>",
+                "text": "<p><strong>PLANT-BASED CLEANING FORMULA</strong></p><p><strong>Nourish, Refresh & Restore</strong></p><p>Infused with skin-loving ingredients like jojoba oil, coconut oil, glycerin, and oat extract, this gentle formula helps cleanse away dirt, excess oil, and lingering odors while caring for your pet’s skin. Added moisturizing ingredients help maintain hydration, leaving the coat feeling soft, smooth, and refreshed. Perfect for everyday grooming, it gives your pet a little extra care with every wipe.</p>",
                 "line_through": false,
                 "opacity": 100,
                 "width": "fit-content",
@@ -1301,7 +1302,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/Rectangle_3698_1.png",
+                "image": "shopify://shop_images/tikocat-plant-based-pet-glove-wipes-ingredients.png",
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
@@ -1329,6 +1330,7 @@
         "group_zVhCt7": {
           "type": "group",
           "name": "Group 3",
+          "disabled": true,
           "settings": {
             "content_direction": "row",
             "vertical_on_mobile": true,
@@ -1435,7 +1437,6 @@
         "group_aBpHUt",
         "group_zVhCt7"
       ],
-      "disabled": true,
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],

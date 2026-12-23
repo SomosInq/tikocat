@@ -3008,10 +3008,9 @@
         "text_XRrqYJ",
         "email_signup_iR9U7P"
       ],
-      "disabled": true,
       "name": "Email popup",
       "settings": {
-        "auto_open": true,
+        "auto_open": false,
         "auto_open_delay": 3,
         "reopen_after_days": 0,
         "trigger_id": "open-subscribe-popup",

@@ -3008,6 +3008,7 @@
         "text_XRrqYJ",
         "email_signup_iR9U7P"
       ],
+      "disabled": true,
       "name": "Email popup",
       "settings": {
         "auto_open": true,

@@ -579,12 +579,10 @@
             "mega_menu_collections_yG9Nqc": {
               "type": "_mega-menu-collections",
               "name": "Collection Menu",
-              "disabled": true,
               "settings": {
                 "collection": "cleaning-mess-control",
                 "product_list": [
-                  "pet-vacuum-kit",
-                  "odor-remover"
+                  "no-rinse-pet-grooming-glove-wipes"
                 ],
                 "card_image": "shopify://shop_images/nav-banner-03.webp_3.png",
                 "card_heading": "Less Fuss.  More Done.",

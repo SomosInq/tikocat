@@ -2587,29 +2587,6 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "image_XTmdqq": {
-              "type": "image",
-              "name": "Image-desktop",
-              "settings": {
-                "image": "shopify://shop_images/Dogs.png",
-                "link": "",
-                "image_ratio": "square",
-                "width": "custom",
-                "custom_width": 35,
-                "width_mobile": "custom",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 10,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 20
-              },
-              "blocks": {}
-            },
             "group_MC9dqG": {
               "type": "group",
               "name": "Accordion",
@@ -2966,7 +2943,6 @@
             }
           },
           "block_order": [
-            "image_XTmdqq",
             "group_MC9dqG"
           ]
         }

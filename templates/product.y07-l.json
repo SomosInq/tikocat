@@ -2059,401 +2059,6 @@
         "padding-block-end": 0
       }
     },
-    "section_jKgFJz": {
-      "type": "section",
-      "blocks": {
-        "group_DhD4yw": {
-          "type": "group",
-          "name": "Group-desktop",
-          "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "center",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "horizontal_alignment_mobile": "",
-            "vertical_alignment_mobile": "",
-            "gap": 30,
-            "width": "custom",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "match_image_aspect_ratio": false,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 100,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_3NaKwn": {
-              "type": "image",
-              "name": "Image-desktop",
-              "settings": {
-                "image": "shopify://shop_images/Dogs.png",
-                "link": "",
-                "image_ratio": "square",
-                "width": "custom",
-                "custom_width": 35,
-                "width_mobile": "custom",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 10,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 20
-              },
-              "blocks": {}
-            },
-            "group_Q3PFEp": {
-              "type": "group",
-              "name": "t:names.group",
-              "settings": {
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "horizontal_alignment_mobile": "",
-                "vertical_alignment_mobile": "",
-                "gap": 12,
-                "width": "custom",
-                "custom_width": 40,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "match_image_aspect_ratio": false,
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "link": "",
-                "open_in_new_tab": false,
-                "placeholder": "",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_JB3XrR": {
-                  "type": "text",
-                  "name": "t:names.heading",
-                  "settings": {
-                    "text": "<h3>Frequently Asked Questions</h3>",
-                    "line_through": false,
-                    "opacity": 100,
-                    "width": "fit-content",
-                    "max_width": "narrow",
-                    "alignment": "left",
-                    "type_preset": "custom",
-                    "font": "var(--font-heading--family)",
-                    "font_size": "2.75rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground-heading)",
-                    "show_custom_color": false,
-                    "custom_color": "#000000",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "accordion_9WLcWi": {
-                  "type": "accordion",
-                  "name": "t:names.accordion",
-                  "settings": {
-                    "icon": "caret",
-                    "dividers": true,
-                    "type_preset": "h5",
-                    "inherit_color_scheme": true,
-                    "color_scheme": "",
-                    "border": "solid",
-                    "border_width": 1,
-                    "border_opacity": 100,
-                    "border_radius": 10,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {
-                    "accordion_row_MEgXL3": {
-                      "type": "_accordion-row",
-                      "settings": {
-                        "heading": "   Is this nail grinder suitable for nervous pets?",
-                        "open_by_default": false,
-                        "icon": "none",
-                        "width": 20
-                      },
-                      "blocks": {
-                        "text_tPiwUz": {
-                          "type": "text",
-                          "settings": {
-                            "text": "<p>Yes! Its ultra-quiet 20dB motor and low-vibration design help reduce grooming stress for dogs and cats.</p>",
-                            "line_through": false,
-                            "opacity": 100,
-                            "width": "100%",
-                            "max_width": "none",
-                            "alignment": "left",
-                            "type_preset": "custom",
-                            "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
-                            "line_height": "loose",
-                            "letter_spacing": "normal",
-                            "case": "none",
-                            "wrap": "pretty",
-                            "color": "var(--color-foreground)",
-                            "show_custom_color": false,
-                            "custom_color": "#000000",
-                            "background": false,
-                            "background_color": "#00000026",
-                            "corner_radius": 0,
-                            "padding-block-start": 10,
-                            "padding-block-end": 10,
-                            "padding-inline-start": 10,
-                            "padding-inline-end": 10
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "text_tPiwUz"
-                      ]
-                    },
-                    "accordion_row_h3pBrF": {
-                      "type": "_accordion-row",
-                      "settings": {
-                        "heading": "   Can it handle thick dog nails?",
-                        "open_by_default": false,
-                        "icon": "none",
-                        "width": 20
-                      },
-                      "blocks": {
-                        "text_PVEQx3": {
-                          "type": "text",
-                          "settings": {
-                            "text": "<p>Absolutely! With up to 2X power and speeds up to 18,000 RPM, it handles thick nails with ease.</p>",
-                            "line_through": false,
-                            "opacity": 100,
-                            "width": "100%",
-                            "max_width": "none",
-                            "alignment": "left",
-                            "type_preset": "custom",
-                            "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
-                            "line_height": "loose",
-                            "letter_spacing": "normal",
-                            "case": "none",
-                            "wrap": "pretty",
-                            "color": "var(--color-foreground)",
-                            "show_custom_color": false,
-                            "custom_color": "#000000",
-                            "background": false,
-                            "background_color": "#00000026",
-                            "corner_radius": 0,
-                            "padding-block-start": 10,
-                            "padding-block-end": 10,
-                            "padding-inline-start": 10,
-                            "padding-inline-end": 10
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "text_PVEQx3"
-                      ]
-                    },
-                    "accordion_row_R6yPF3": {
-                      "type": "_accordion-row",
-                      "name": "t:names.accordion_row",
-                      "settings": {
-                        "heading": "   Is it suitable for both small and large pets?",
-                        "open_by_default": false,
-                        "icon": "none",
-                        "width": 20
-                      },
-                      "blocks": {
-                        "text_xdeanm": {
-                          "type": "text",
-                          "name": "t:names.text",
-                          "settings": {
-                            "text": "<p>Yes! Six speed settings and three grinding ports make it suitable for cats and dogs of different sizes.</p>",
-                            "line_through": false,
-                            "opacity": 100,
-                            "width": "100%",
-                            "max_width": "none",
-                            "alignment": "left",
-                            "type_preset": "custom",
-                            "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
-                            "line_height": "loose",
-                            "letter_spacing": "normal",
-                            "case": "none",
-                            "wrap": "pretty",
-                            "color": "var(--color-foreground)",
-                            "show_custom_color": false,
-                            "custom_color": "#000000",
-                            "background": false,
-                            "background_color": "#00000026",
-                            "corner_radius": 0,
-                            "padding-block-start": 10,
-                            "padding-block-end": 10,
-                            "padding-inline-start": 10,
-                            "padding-inline-end": 10
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "text_xdeanm"
-                      ]
-                    },
-                    "accordion_row_t8q9Dg": {
-                      "type": "_accordion-row",
-                      "name": "t:names.accordion_row",
-                      "settings": {
-                        "heading": "   Can the LED lights help prevent over-grinding?",
-                        "open_by_default": false,
-                        "icon": "none",
-                        "width": 20
-                      },
-                      "blocks": {
-                        "text_ecyej4": {
-                          "type": "text",
-                          "name": "t:names.text",
-                          "settings": {
-                            "text": "<p>The four LED lights improve visibility from multiple angles, helping you monitor the nail while grinding. Always proceed gradually, especially with dark nails.</p>",
-                            "line_through": false,
-                            "opacity": 100,
-                            "width": "100%",
-                            "max_width": "none",
-                            "alignment": "left",
-                            "type_preset": "custom",
-                            "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
-                            "line_height": "loose",
-                            "letter_spacing": "normal",
-                            "case": "none",
-                            "wrap": "pretty",
-                            "color": "var(--color-foreground)",
-                            "show_custom_color": false,
-                            "custom_color": "#000000",
-                            "background": false,
-                            "background_color": "#00000026",
-                            "corner_radius": 0,
-                            "padding-block-start": 10,
-                            "padding-block-end": 10,
-                            "padding-inline-start": 10,
-                            "padding-inline-end": 10
-                          },
-                          "blocks": {}
-                        }
-                      },
-                      "block_order": [
-                        "text_ecyej4"
-                      ]
-                    }
-                  },
-                  "block_order": [
-                    "accordion_row_MEgXL3",
-                    "accordion_row_h3pBrF",
-                    "accordion_row_R6yPF3",
-                    "accordion_row_t8q9Dg"
-                  ]
-                }
-              },
-              "block_order": [
-                "text_JB3XrR",
-                "accordion_9WLcWi"
-              ]
-            }
-          },
-          "block_order": [
-            "image_3NaKwn",
-            "group_Q3PFEp"
-          ]
-        }
-      },
-      "block_order": [
-        "group_DhD4yw"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "details[open] > summary {background-color: #dbb8ff;}",
-        "@media screen and (max-width: 749px) {.section-content-wrapper {display: none !important; }}"
-      ],
-      "name": "FAQ-desktop",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "scheme-2",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 60,
-        "padding-block-end": 60
-      }
-    },
     "section_NU3taC": {
       "type": "section",
       "blocks": {
@@ -2900,6 +2505,482 @@
         "@media screen and (max-width: 749px) {.section-content-wrapper {display: none !important; }}"
       ],
       "name": "FAQ-desktop",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 60,
+        "padding-block-end": 60
+      }
+    },
+    "section_P4fQzx": {
+      "type": "section",
+      "blocks": {
+        "custom_liquid_adJ9JM": {
+          "type": "custom-liquid",
+          "name": "Style",
+          "settings": {
+            "custom_liquid": "<style>\n/* 1 & 3 - Light Blue Border */\n.accordion--AbGs1YTRjeStrNVZQd__accordion_4TH3Qk,\n.accordion--AcVJwOWIwMXVwK3FEa__accordion_UAWhXq {\n  border-color: #AEE6ED !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* 2 & 4 - Light Purple Border */\n.accordion--AV0JQa3FQNVpOZ2hSU__accordion_4zKWaY,\n.accordion--AUEtFNXFyNlJERm5jT__accordion_LRhWtc {\n  border-color: #DBB8FF !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* Hide Accordion Arrow */\n.accordion summary svg,\n.accordion summary .icon-caret,\n.accordion summary .icon-plus,\n.accordion summary .icon-minus {\n  display: none !important;\n}\n</style>"
+          },
+          "blocks": {}
+        },
+        "group_d9WwnT": {
+          "type": "group",
+          "name": "Group-desktop",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "horizontal_alignment_mobile": "",
+            "vertical_alignment_mobile": "",
+            "gap": 30,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "match_image_aspect_ratio": false,
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 100,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "image_XTmdqq": {
+              "type": "image",
+              "name": "Image-desktop",
+              "settings": {
+                "image": "shopify://shop_images/Dogs.png",
+                "link": "",
+                "image_ratio": "square",
+                "width": "custom",
+                "custom_width": 35,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 10,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 20
+              },
+              "blocks": {}
+            },
+            "group_MC9dqG": {
+              "type": "group",
+              "name": "Accordion",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "horizontal_alignment_mobile": "",
+                "vertical_alignment_mobile": "",
+                "gap": 8,
+                "width": "custom",
+                "custom_width": 40,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "match_image_aspect_ratio": false,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 80
+              },
+              "blocks": {
+                "text_dMHy6Q": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<h3>Frequently Asked Questions</h3>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "narrow",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-heading--family)",
+                    "font_size": "2.75rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground-heading)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "accordion_3DzFiR": {
+                  "type": "accordion",
+                  "name": "Accordion 1",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "type_preset": "h5",
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "border": "solid",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 10,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "accordion_row_9fHJqc": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "   What Makes the TIKOCAT Nail Grinder Different?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "text_fqPxXb": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Built with your pet’s comfort front and center, the TIKOCAT Nail Grinder runs ultra-quiet at just 20 dB with low vibration to help create a calmer grooming experience for noise-sensitive pets.<br/><br/>Its 4 built-in LED lights provide 360° illumination, helping you get a better view of your pet’s nails as you trim. With 6 adjustable speed settings, you can tailor the grinding speed to suit pets of different sizes and nail thicknesses.</p>",
+                            "line_through": false,
+                            "opacity": 100,
+                            "width": "100%",
+                            "max_width": "none",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "loose",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "color": "var(--color-foreground)",
+                            "show_custom_color": false,
+                            "custom_color": "#000000",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "text_fqPxXb"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "accordion_row_9fHJqc"
+                  ]
+                },
+                "accordion_wkt7dk": {
+                  "type": "accordion",
+                  "name": "Accordion 2",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "type_preset": "h5",
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "border": "solid",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 10,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "accordion_row_aQKiNg": {
+                      "type": "_accordion-row",
+                      "settings": {
+                        "heading": "   Is the TIKOCAT Nail Grinder Suitable for Pets of All Sizes?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "text_fGmkeF": {
+                          "type": "text",
+                          "settings": {
+                            "text": "<p>Yes! The TIKOCAT Nail Grinder is designed for both cats and dogs, from small breeds to large dogs.<br/><br/>With 6 adjustable speed settings, you can choose the right grinding speed to suit your pet’s size and nail thickness, making nail care more manageable for pets with different grooming needs.</p>",
+                            "line_through": false,
+                            "opacity": 100,
+                            "width": "100%",
+                            "max_width": "none",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "loose",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "color": "var(--color-foreground)",
+                            "show_custom_color": false,
+                            "custom_color": "#000000",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "text_fGmkeF"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "accordion_row_aQKiNg"
+                  ]
+                },
+                "accordion_JwmhTA": {
+                  "type": "accordion",
+                  "name": "Accordion 3",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "type_preset": "h5",
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "border": "solid",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 10,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "accordion_row_xKTRcM": {
+                      "type": "_accordion-row",
+                      "name": "t:names.accordion_row",
+                      "settings": {
+                        "heading": "   What Should I Do If My Pet Is Still Anxious About the Nail Grinder?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "text_nVchfD": {
+                          "type": "text",
+                          "name": "t:names.text",
+                          "settings": {
+                            "text": "<p>The TIKOCAT Nail Grinder features an ultra-quiet 20 dB motor and low-vibration design to help make grooming more comfortable for noise-sensitive pets.<br/><br/>If your pet is still hesitant, introduce the grinder gradually. Let them sniff it while it's turned off, then turn it on nearby so they can get used to its gentle hum.Offer treats and praise, and start with just a few nails at a time. Be patient and let your pet adjust at their own pace!&nbsp;</p>",
+                            "line_through": false,
+                            "opacity": 100,
+                            "width": "100%",
+                            "max_width": "none",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "loose",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "color": "var(--color-foreground)",
+                            "show_custom_color": false,
+                            "custom_color": "#000000",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "text_nVchfD"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "accordion_row_xKTRcM"
+                  ]
+                },
+                "accordion_jyj67E": {
+                  "type": "accordion",
+                  "name": "Accordion 4",
+                  "settings": {
+                    "icon": "caret",
+                    "dividers": true,
+                    "type_preset": "h5",
+                    "inherit_color_scheme": true,
+                    "color_scheme": "",
+                    "border": "solid",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 10,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "accordion_row_x79aY9": {
+                      "type": "_accordion-row",
+                      "name": "t:names.accordion_row",
+                      "settings": {
+                        "heading": "   How Does the TIKOCAT Nail Grinder Prevent Nail Overtrimming?",
+                        "open_by_default": false,
+                        "icon": "none",
+                        "width": 20
+                      },
+                      "blocks": {
+                        "text_HRpGFJ": {
+                          "type": "text",
+                          "name": "t:names.text",
+                          "settings": {
+                            "text": "<p>The TIKOCAT Nail Grinder lets you trim your dog’s nails with greater control and confidence, helping reduce the risk of cutting into the quick.<br/>Unlike clippers that can remove too much nail at once, this grinder gradually files down the nail, allowing you to remove a little at a time and better control the length.<br/><br/>It’s especially helpful for dark nails, where the quick is harder to see. Its quiet, low-vibration design also helps make nail trimming a more comfortable experience for your pup.</p>",
+                            "line_through": false,
+                            "opacity": 100,
+                            "width": "100%",
+                            "max_width": "none",
+                            "alignment": "left",
+                            "type_preset": "custom",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1.125rem",
+                            "line_height": "loose",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "color": "var(--color-foreground)",
+                            "show_custom_color": false,
+                            "custom_color": "#000000",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 10,
+                            "padding-block-end": 10,
+                            "padding-inline-start": 10,
+                            "padding-inline-end": 10
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "text_HRpGFJ"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "accordion_row_x79aY9"
+                  ]
+                }
+              },
+              "block_order": [
+                "text_dMHy6Q",
+                "accordion_3DzFiR",
+                "accordion_wkt7dk",
+                "accordion_JwmhTA",
+                "accordion_jyj67E"
+              ]
+            }
+          },
+          "block_order": [
+            "image_XTmdqq",
+            "group_MC9dqG"
+          ]
+        }
+      },
+      "block_order": [
+        "custom_liquid_adJ9JM",
+        "group_d9WwnT"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background {display: none !important; }}",
+        "details[open] > summary {background-color: #dbb8ff;}",
+        "summary,button,a,label {-webkit-tap-highlight-color: transparent;}"
+      ],
+      "name": "FAQ-mobile",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -5227,8 +5308,8 @@
     "section_cz6CXK",
     "section_AEPcbr",
     "section_gH9kJQ",
-    "section_jKgFJz",
     "section_NU3taC",
+    "section_P4fQzx",
     "section_nD3rR4",
     "product_recommendations_UfDLPe",
     "blocks_EARg3K",

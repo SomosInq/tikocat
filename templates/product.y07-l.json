@@ -2461,7 +2461,7 @@
           "type": "custom-liquid",
           "name": "Style",
           "settings": {
-            "custom_liquid": "<style>\n/* 1 & 3 - Light Blue Border */\n.accordion--AbGs1YTRjeStrNVZQd__accordion_4TH3Qk,\n.accordion--AcVJwOWIwMXVwK3FEa__accordion_UAWhXq {\n  border-color: #AEE6ED !important;\n  border-width: 3px !important;\n  box-shadow: -5px 0 0 #10069F !important;\n}\n\n/* 2 & 4 - Light Purple Border */\n.accordion--AV0JQa3FQNVpOZ2hSU__accordion_4zKWaY,\n.accordion--AUEtFNXFyNlJERm5jT__accordion_LRhWtc {\n  border-color: #DBB8FF !important;\n  border-width: 3px !important;\n  box-shadow: -5px 0 0 #10069F !important;\n}\n\n/* Hide Accordion Arrow */\n.accordion summary svg,\n.accordion summary .icon-caret,\n.accordion summary .icon-plus,\n.accordion summary .icon-minus {\n  display: none !important;\n}\n</style>"
+            "custom_liquid": "<style>\n/* 1 & 3 - Light Blue Border */\n.accordion--AbGs1YTRjeStrNVZQd__accordion_4TH3Qk,\n.accordion--AcVJwOWIwMXVwK3FEa__accordion_UAWhXq {\n  border-color: #AEE6ED !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* 2 & 4 - Light Purple Border */\n.accordion--AV0JQa3FQNVpOZ2hSU__accordion_4zKWaY,\n.accordion--AUEtFNXFyNlJERm5jT__accordion_LRhWtc {\n  border-color: #DBB8FF !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* Hide Accordion Arrow */\n.accordion summary svg,\n.accordion summary .icon-caret,\n.accordion summary .icon-plus,\n.accordion summary .icon-minus {\n  display: none !important;\n}\n</style>"
           },
           "blocks": {}
         },

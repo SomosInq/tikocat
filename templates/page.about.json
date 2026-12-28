@@ -1487,6 +1487,7 @@
           "settings": {
             "source": "uploaded",
             "video": "shopify://files/videos/Scene-1 (2) (1).mp4",
+            "video_url": "",
             "video_autoplay": true,
             "video_loop": true,
             "alt": "",
@@ -1553,6 +1554,7 @@
           "settings": {
             "source": "uploaded",
             "video": "shopify://files/videos/Scene-1 (2) (1).mp4",
+            "video_url": "",
             "video_autoplay": true,
             "video_loop": true,
             "alt": "",
@@ -1604,6 +1606,17 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "custom_liquid_W67Uip": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\n/* =========================================\n   TIKOCAT COMPANY INFORMATION\n========================================= */\n\n.tk-company-info {\n  width: 100%;\n  max-width: 1200px;\n  margin: 64px auto;\n  padding: 0 40px;\n  box-sizing: border-box;\n  font-family: inherit;\n}\n\n.tk-company-info-inner {\n  width: 100%;\n  padding: 52px 48px;\n  box-sizing: border-box;\n  background: #F7F7FC;\n  border-radius: 16px;\n\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  align-items: center;\n  gap: 24px;\n}\n\n/* LEFT CONTENT */\n\n.tk-company-info .tk-company-left {\n  text-align: left;\n}\n\n.tk-company-info .tk-company-eyebrow {\n  color: #10069F;\n  font-size: 13px;\n  font-weight: 600;\n  letter-spacing: 1px;\n  line-height: 1.5;\n  margin: 0 0 12px;\n}\n\n.tk-company-info h2 {\n  color: #171717;\n  font-family: inherit;\n  font-size: 29px;\n  font-weight: 600;\n  letter-spacing: -0.4px;\n  line-height: 1.35;\n  margin: 0 0 10px;\n}\n\n.tk-company-info .tk-company-subtitle {\n  color: #666666;\n  font-size: 15px;\n  font-weight: 400;\n  line-height: 1.6;\n  margin: 0;\n}\n\n/* DIVIDER */\n\n.tk-company-info .tk-company-divider {\n  width: 40px;\n  height: 2px;\n  background: #10069F;\n  margin: 24px 0 0;\n}\n\n/* RIGHT CONTENT */\n\n.tk-company-info .tk-company-right {\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n  padding-left: 24px;\n  border-left: 1px solid #E3E3EF;\n}\n\n/* COMPANY ICON */\n\n.tk-company-info .tk-company-icon {\n  width: 44px;\n  height: 44px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  margin: 0 0 13px;\n  background: #F2F2FF;\n  border-radius: 50%;\n}\n\n.tk-company-info .tk-company-icon svg {\n  width: 21px;\n  height: 21px;\n  stroke: #10069F;\n  fill: none;\n  stroke-width: 1.6;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}\n\n/* COMPANY NAME */\n\n.tk-company-info .tk-company-name {\n  color: #222222;\n  font-size: 18px;\n  font-weight: 600;\n  letter-spacing: 0;\n  line-height: 1.5;\n  margin: 0 0 22px;\n}\n\n/* ADDRESS LABEL */\n\n.tk-company-info .tk-company-label {\n  color: #777777;\n  font-size: 14px;\n  font-weight: 500;\n  letter-spacing: 0.3px;\n  line-height: 1.5;\n  margin: 0 0 10px;\n}\n\n/* ADDRESS */\n\n.tk-company-info .tk-company-address-wrap {\n  display: flex;\n  align-items: flex-start;\n  justify-content: flex-start;\n  gap: 9px;\n}\n\n.tk-company-info .tk-company-address-icon {\n  flex-shrink: 0;\n  margin-top: 4px;\n}\n\n.tk-company-info .tk-company-address-icon svg {\n  width: 17px;\n  height: 17px;\n  stroke: #10069F;\n  fill: none;\n  stroke-width: 1.7;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}\n\n.tk-company-info .tk-company-address {\n  color: #555555;\n  font-size: 15px;\n  font-weight: 400;\n  letter-spacing: 0;\n  line-height: 1.8;\n  margin: 0;\n  text-align: left;\n}\n\n/* =========================================\n   TABLET\n========================================= */\n\n@media screen and (min-width: 769px) and (max-width: 1024px) {\n\n  .tk-company-info {\n    padding: 0 28px;\n    margin: 52px auto;\n  }\n\n  .tk-company-info-inner {\n    padding: 42px 32px;\n    gap: 20px;\n  }\n\n  .tk-company-info .tk-company-right {\n    padding-left: 20px;\n  }\n\n  .tk-company-info h2 {\n    font-size: 26px;\n  }\n\n}\n\n/* =========================================\n   MOBILE - KEEP PREVIOUS LAYOUT\n========================================= */\n\n@media screen and (max-width: 768px) {\n\n  .tk-company-info {\n    max-width: 100%;\n    padding: 0 16px;\n    margin: 34px auto;\n  }\n\n  .tk-company-info-inner {\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    gap: 22px;\n    padding: 32px 18px;\n    border-radius: 14px;\n  }\n\n  .tk-company-info .tk-company-left {\n    width: 100%;\n    text-align: center;\n  }\n\n  .tk-company-info .tk-company-eyebrow {\n    font-size: 11px;\n    margin-bottom: 9px;\n  }\n\n  .tk-company-info h2 {\n    font-size: 23px;\n    line-height: 1.35;\n    margin-bottom: 7px;\n  }\n\n  .tk-company-info .tk-company-subtitle {\n    font-size: 13px;\n    margin-bottom: 0;\n  }\n\n  .tk-company-info .tk-company-divider {\n    width: 32px;\n    margin: 20px auto 0;\n  }\n\n  .tk-company-info .tk-company-right {\n    width: 100%;\n    box-sizing: border-box;\n    align-items: center;\n    padding: 0;\n    border-left: none;\n  }\n\n  .tk-company-info .tk-company-icon {\n    width: 38px;\n    height: 38px;\n    margin-bottom: 10px;\n  }\n\n  .tk-company-info .tk-company-icon svg {\n    width: 19px;\n    height: 19px;\n  }\n\n  .tk-company-info .tk-company-name {\n    font-size: 15px;\n    margin-bottom: 20px;\n  }\n\n  .tk-company-info .tk-company-label {\n    font-size: 12px;\n    margin-bottom: 8px;\n  }\n\n  .tk-company-info .tk-company-address-wrap {\n    justify-content: center;\n    gap: 8px;\n  }\n\n  .tk-company-info .tk-company-address-icon svg {\n    width: 15px;\n    height: 15px;\n  }\n\n  .tk-company-info .tk-company-address {\n    font-size: 13px;\n    line-height: 1.8;\n  }\n\n}\n\n/* SMALL MOBILE */\n\n@media screen and (max-width: 380px) {\n\n  .tk-company-info {\n    padding: 0 12px;\n    margin: 28px auto;\n  }\n\n  .tk-company-info-inner {\n    padding: 28px 14px;\n  }\n\n  .tk-company-info h2 {\n    font-size: 21px;\n  }\n\n  .tk-company-info .tk-company-name {\n    font-size: 14px;\n  }\n\n}\n</style>\n\n<section class=\"tk-company-info\">\n\n  <div class=\"tk-company-info-inner\">\n\n    <!-- LEFT: INTRODUCTION -->\n\n    <div class=\"tk-company-left\">\n\n      <div class=\"tk-company-eyebrow\">\n        GET TO KNOW US\n      </div>\n\n      <h2>Company Information</h2>\n\n      <p class=\"tk-company-subtitle\">\n        The company behind TIKOCAT.\n      </p>\n\n      <div class=\"tk-company-divider\"></div>\n\n    </div>\n\n    <!-- RIGHT: COMPANY DETAILS -->\n\n    <div class=\"tk-company-right\">\n\n      <div class=\"tk-company-icon\">\n        <svg viewBox=\"0 0 24 24\"\n          xmlns=\"http://www.w3.org/2000/svg\"\n          aria-hidden=\"true\">\n          <path d=\"M3 21h18\"/>\n          <path d=\"M5 21V7l7-4 7 4v14\"/>\n          <path d=\"M9 21v-5h6v5\"/>\n          <path d=\"M9 9h.01\"/>\n          <path d=\"M15 9h.01\"/>\n          <path d=\"M9 12h.01\"/>\n          <path d=\"M15 12h.01\"/>\n        </svg>\n      </div>\n\n      <div class=\"tk-company-name\">\n        WILDMERE FRAME LTD\n      </div>\n\n      <div class=\"tk-company-label\">\n        Company Address\n      </div>\n\n      <div class=\"tk-company-address-wrap\">\n\n        <span class=\"tk-company-address-icon\">\n          <svg viewBox=\"0 0 24 24\"\n            xmlns=\"http://www.w3.org/2000/svg\"\n            aria-hidden=\"true\">\n            <path d=\"M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z\"/>\n            <circle cx=\"12\" cy=\"10\" r=\"2.5\"/>\n          </svg>\n        </span>\n\n        <p class=\"tk-company-address\">\n          Flat 7, 46 De Beauvoir Crescent<br>\n          London, England, N1 5RY<br>\n          United Kingdom\n        </p>\n\n      </div>\n\n    </div>\n\n  </div>\n\n</section>",
+        "color_scheme": "",
+        "section_width": "page-width",
         "padding-block-start": 0,
         "padding-block-end": 0
       }
@@ -1907,6 +1920,7 @@
     "section_McyKnr",
     "section_93d7ih",
     "section_akqzTW",
+    "custom_liquid_W67Uip",
     "hero_8Pbipi",
     "product_list_EiU96P"
   ]

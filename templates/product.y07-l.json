@@ -2630,26 +2630,26 @@
                 "padding-inline-end": 0
               },
               "blocks": {
-                "text_dMHy6Q": {
+                "text_UMmE96": {
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3>Frequently Asked Questions</h3>",
+                    "text": "<h3>Frequently asked questions</h3>",
                     "line_through": false,
                     "opacity": 100,
-                    "width": "fit-content",
-                    "max_width": "narrow",
-                    "alignment": "left",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "center",
                     "type_preset": "custom",
                     "font": "var(--font-heading--family)",
-                    "font_size": "2.75rem",
+                    "font_size": "2.375rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
-                    "color": "var(--color-foreground-heading)",
-                    "show_custom_color": false,
-                    "custom_color": "#000000",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": true,
+                    "custom_color": "#10069f",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -2934,7 +2934,7 @@
                 }
               },
               "block_order": [
-                "text_dMHy6Q",
+                "text_UMmE96",
                 "accordion_3DzFiR",
                 "accordion_wkt7dk",
                 "accordion_JwmhTA",

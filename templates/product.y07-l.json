@@ -2571,7 +2571,7 @@
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
-                "padding-inline-end": 0
+                "padding-inline-end": 80
               },
               "blocks": {
                 "text_wtULNc": {
@@ -2635,7 +2635,7 @@
                         "text_PqN6Bk": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Built with your pet’s comfort front and center, the TIKOCAT Nail Grinder runs ultra-quiet at just 20 dB with low vibration to help create a calmer grooming experience for noise-sensitive pets.<br/>Its 4 built-in LED lights provide 360° illumination, helping you get a better view of your pet’s nails as you trim. With 6 adjustable speed settings, you can tailor the grinding speed to suit pets of different sizes and nail thicknesses.</p>",
+                            "text": "<p>Built with your pet’s comfort front and center, the TIKOCAT Nail Grinder runs ultra-quiet at just 20 dB with low vibration to help create a calmer grooming experience for noise-sensitive pets.<br/><br/>Its 4 built-in LED lights provide 360° illumination, helping you get a better view of your pet’s nails as you trim. With 6 adjustable speed settings, you can tailor the grinding speed to suit pets of different sizes and nail thicknesses.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2643,7 +2643,7 @@
                             "alignment": "left",
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
+                            "font_size": "1.125rem",
                             "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
@@ -2702,7 +2702,7 @@
                         "text_QPUap6": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes! The TIKOCAT Nail Grinder is designed for both cats and dogs, from small breeds to large dogs.<br/>With 6 adjustable speed settings, you can choose the right grinding speed to suit your pet’s size and nail thickness, making nail care more manageable for pets with different grooming needs.</p>",
+                            "text": "<p>Yes! The TIKOCAT Nail Grinder is designed for both cats and dogs, from small breeds to large dogs.<br/><br/>With 6 adjustable speed settings, you can choose the right grinding speed to suit your pet’s size and nail thickness, making nail care more manageable for pets with different grooming needs.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2710,7 +2710,7 @@
                             "alignment": "left",
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
+                            "font_size": "1.125rem",
                             "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
@@ -2771,7 +2771,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>The TIKOCAT Nail Grinder features an ultra-quiet 20 dB motor and low-vibration design to help make grooming more comfortable for noise-sensitive pets.<br/>If your pet is still hesitant, introduce the grinder gradually. Let them sniff it while it's turned off, then turn it on nearby so they can get used to its gentle hum.Offer treats and praise, and start with just a few nails at a time. Be patient and let your pet adjust at their own pace!&nbsp;</p>",
+                            "text": "<p>The TIKOCAT Nail Grinder features an ultra-quiet 20 dB motor and low-vibration design to help make grooming more comfortable for noise-sensitive pets.<br/><br/>If your pet is still hesitant, introduce the grinder gradually. Let them sniff it while it's turned off, then turn it on nearby so they can get used to its gentle hum.Offer treats and praise, and start with just a few nails at a time. Be patient and let your pet adjust at their own pace!&nbsp;</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2779,7 +2779,7 @@
                             "alignment": "left",
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
+                            "font_size": "1.125rem",
                             "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",
@@ -2840,7 +2840,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>The TIKOCAT Nail Grinder lets you trim your dog’s nails with greater control and confidence, helping reduce the risk of cutting into the quick.<br/>Unlike clippers that can remove too much nail at once, this grinder gradually files down the nail, allowing you to remove a little at a time and better control the length.<br/>It’s especially helpful for dark nails, where the quick is harder to see. Its quiet, low-vibration design also helps make nail trimming a more comfortable experience for your pup.</p>",
+                            "text": "<p>The TIKOCAT Nail Grinder lets you trim your dog’s nails with greater control and confidence, helping reduce the risk of cutting into the quick.<br/>Unlike clippers that can remove too much nail at once, this grinder gradually files down the nail, allowing you to remove a little at a time and better control the length.<br/><br/>It’s especially helpful for dark nails, where the quick is harder to see. Its quiet, low-vibration design also helps make nail trimming a more comfortable experience for your pup.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -2848,7 +2848,7 @@
                             "alignment": "left",
                             "type_preset": "custom",
                             "font": "var(--font-body--family)",
-                            "font_size": "1.25rem",
+                            "font_size": "1.125rem",
                             "line_height": "loose",
                             "letter_spacing": "normal",
                             "case": "none",

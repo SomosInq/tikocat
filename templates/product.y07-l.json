@@ -4234,6 +4234,23 @@
         "padding-block-end": 0
       }
     },
+    "divider_83GQkp": {
+      "type": "divider",
+      "custom_css": [
+        ".divider__line {border: none !important;}"
+      ],
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 30,
+        "padding-block-end": 30
+      }
+    },
     "hero_gijXHG": {
       "type": "hero",
       "blocks": {
@@ -6223,6 +6240,7 @@
     "section_yfWCm8",
     "section_DFK4BM",
     "section_LFTCqy",
+    "divider_83GQkp",
     "hero_gijXHG",
     "hero_Ew7qaq",
     "section_NU3taC",

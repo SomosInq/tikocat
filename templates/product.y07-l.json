@@ -641,7 +641,7 @@
         "background_media": "image",
         "video_position": "cover",
         "background_image": "shopify://shop_images/hidden-risks-of-traditional-dog-nail-clippers-banner_ef1409ab-4f02-42f1-b270-76f475edb32f.png",
-        "background_image_position": "cover",
+        "background_image_position": "fit",
         "border": "none",
         "border_width": 1,
         "border_opacity": 100,

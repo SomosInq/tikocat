@@ -624,7 +624,7 @@
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],
-      "name": "t:names.custom_section",
+      "name": "Hero 1-mobile",
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -652,90 +652,6 @@
         "gradient_direction": "to top",
         "padding-block-start": 0,
         "padding-block-end": 0
-      }
-    },
-    "hero_m79mDK": {
-      "type": "hero",
-      "blocks": {
-        "custom_liquid_PcmiX3": {
-          "type": "custom-liquid",
-          "name": "Style",
-          "settings": {
-            "custom_liquid": "<style>\n  [class*=\"text_YYYMAb\"],\n  [class*=\"text_YYYMAb\"] * {\n    font-weight: 1000 !important;\n    -webkit-text-stroke: 1px currentColor;\n  }\n</style>"
-          },
-          "blocks": {}
-        },
-        "text_YYYMAb": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<h2><strong>The Hidden Risks of Traditional Nail Clippers</strong></h2>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "none",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-body--family)",
-            "font_size": "1.375rem",
-            "line_height": "normal",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "show_custom_color": true,
-            "custom_color": "#ffffff",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "custom_liquid_PcmiX3",
-        "text_YYYMAb"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
-      ],
-      "name": "Hero 1-mobile",
-      "settings": {
-        "media_type_1": "image",
-        "image_1": "shopify://shop_images/hidden-risks-of-traditional-dog-nail-clippers-banner_ef1409ab-4f02-42f1-b270-76f475edb32f.png",
-        "media_type_2": "image",
-        "stack_media_on_mobile": false,
-        "custom_mobile_media": true,
-        "media_type_1_mobile": "image",
-        "media_type_2_mobile": "image",
-        "link": "",
-        "open_in_new_tab": false,
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 0,
-        "section_width": "page-width",
-        "section_height": "custom",
-        "section_height_custom": 0,
-        "color_scheme": "scheme-5",
-        "toggle_overlay": true,
-        "overlay_color": "#00000026",
-        "overlay_style": "gradient",
-        "gradient_direction": "to top",
-        "parallax_bg": false,
-        "blurred_reflection": false,
-        "reflection_opacity": 75,
-        "padding-block-start": 5,
-        "padding-block-end": 5
       }
     },
     "section_GmARMX": {
@@ -2842,42 +2758,42 @@
         "padding-block-end": 5
       }
     },
-    "hero_PQcyNP": {
-      "type": "hero",
+    "section_U3zWef": {
+      "type": "section",
       "blocks": {
-        "custom_liquid_EVjqVK": {
+        "custom_liquid_YWmdfb": {
           "type": "custom-liquid",
           "name": "Style",
           "settings": {
-            "custom_liquid": "<style>\n  [class*=\"text_xX9Re6\"],\n  [class*=\"text_xX9Re6\"] * {\n    font-weight: 1000 !important;\n    -webkit-text-stroke: 1px currentColor;\n  }\n</style>"
+            "custom_liquid": "<style>\n  [class*=\"text_XRHg7t\"],\n  [class*=\"text_XRHg7t\"] * {\n    font-weight: 1000 !important;\n    -webkit-text-stroke: 1px currentColor;\n  }\n</style>"
           },
           "blocks": {}
         },
-        "text_xX9Re6": {
+        "text_XRHg7t": {
           "type": "text",
           "name": "t:names.heading",
           "settings": {
             "text": "<p><strong>GENTLE NAILCARE FORHEALTHIER PAWS</strong></p>",
             "line_through": false,
             "opacity": 100,
-            "width": "fit-content",
+            "width": "100%",
             "max_width": "none",
-            "alignment": "left",
+            "alignment": "center",
             "type_preset": "custom",
             "font": "var(--font-body--family)",
-            "font_size": "1.375rem",
+            "font_size": "1.125rem",
             "line_height": "normal",
             "letter_spacing": "loose",
             "case": "uppercase",
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#10069f",
+            "custom_color": "#10069F",
             "background": false,
-            "background_color": "#00000026",
+            "background_color": "#10069F",
             "corner_radius": 0,
             "padding-block-start": 0,
-            "padding-block-end": 0,
+            "padding-block-end": 10,
             "padding-inline-start": 0,
             "padding-inline-end": 0
           },
@@ -2885,44 +2801,40 @@
         }
       },
       "block_order": [
-        "custom_liquid_EVjqVK",
-        "text_xX9Re6"
+        "custom_liquid_YWmdfb",
+        "text_XRHg7t"
       ],
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],
       "name": "Hero 2-mobile",
       "settings": {
-        "media_type_1": "image",
-        "image_1": "shopify://shop_images/gentle-nail-care-for-healthier-paws-banner.png",
-        "media_type_2": "image",
-        "stack_media_on_mobile": false,
-        "custom_mobile_media": false,
-        "media_type_1_mobile": "image",
-        "media_type_2_mobile": "image",
-        "link": "",
-        "open_in_new_tab": false,
         "content_direction": "column",
         "vertical_on_mobile": true,
         "horizontal_alignment": "flex-start",
         "vertical_alignment": "center",
         "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
+        "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 0,
+        "gap": 12,
         "section_width": "page-width",
         "section_height": "custom",
-        "section_height_custom": 0,
-        "color_scheme": "scheme-5",
-        "toggle_overlay": true,
-        "overlay_color": "#00000026",
-        "overlay_style": "gradient",
+        "section_height_custom": 5,
+        "color_scheme": "",
+        "background_media": "image",
+        "video_position": "cover",
+        "background_image": "shopify://shop_images/gentle-nail-care-for-healthier-paws-banner_445c8abe-38e8-4de3-8544-98ee69547b17.png",
+        "background_image_position": "fit",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#D3FF33",
+        "overlay_style": "solid",
         "gradient_direction": "to top",
-        "parallax_bg": false,
-        "blurred_reflection": false,
-        "reflection_opacity": 75,
-        "padding-block-start": 5,
-        "padding-block-end": 5
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     },
     "section_FdTCBM": {
@@ -4089,7 +4001,7 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 60,
+        "padding-block-start": 20,
         "padding-block-end": 60
       }
     },
@@ -6311,12 +6223,11 @@
     "main",
     "hero_HwNwU9",
     "section_4e4jEJ",
-    "hero_m79mDK",
     "section_GmARMX",
     "section_cnCdTA",
     "section_4hLj6d",
     "hero_FPwT9z",
-    "hero_PQcyNP",
+    "section_U3zWef",
     "section_FdTCBM",
     "section_yfWCm8",
     "section_DFK4BM",

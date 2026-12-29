@@ -4476,7 +4476,7 @@
           "type": "custom-liquid",
           "name": "Style",
           "settings": {
-            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} [class*=\"text_ex3MrX\"] {\n    position: relative;\n    left: 120px;\n  }\n\n  #shopify-section-{{ section.id }} [class*=\"text_a8AHCy\"] {\n    position: relative;\n    left: 0px;\n  }\n</style>"
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} [class*=\"text_ex3MrX\"] {\n    position: relative;\n    left: 120px;\n  }\n\n  #shopify-section-{{ section.id }} [class*=\"text_a8AHCy\"] {\n    position: relative;\n    left: 3px;\n  }\n</style>"
           },
           "blocks": {}
         },

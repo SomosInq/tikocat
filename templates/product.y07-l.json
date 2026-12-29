@@ -1471,7 +1471,7 @@
             "vertical_alignment_flex_direction_column": "center",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
-            "gap": 100,
+            "gap": 80,
             "width": "fill",
             "custom_width": 100,
             "width_mobile": "fill",
@@ -2484,7 +2484,7 @@
         "overlay_style": "solid",
         "gradient_direction": "to top",
         "padding-block-start": 20,
-        "padding-block-end": 0
+        "padding-block-end": 20
       }
     },
     "section_4hLj6d": {

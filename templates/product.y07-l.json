@@ -4261,7 +4261,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p><strong>GENTLE NAILCARE FORHEALTHIER PAWS</strong></p>",
+            "text": "<p><strong>Frequently Asked Questions</strong></p>",
             "line_through": false,
             "opacity": 100,
             "width": "fit-content",
@@ -4532,6 +4532,7 @@
                 "text_wtULNc": {
                   "type": "text",
                   "name": "t:names.heading",
+                  "disabled": true,
                   "settings": {
                     "text": "<h3>Frequently Asked Questions</h3>",
                     "line_through": false,

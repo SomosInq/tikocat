@@ -2824,7 +2824,7 @@
         "background_media": "image",
         "video_position": "cover",
         "background_image": "shopify://shop_images/gentle-nail-care-for-healthier-paws-banner_445c8abe-38e8-4de3-8544-98ee69547b17.png",
-        "background_image_position": "fit",
+        "background_image_position": "cover",
         "border": "none",
         "border_width": 1,
         "border_opacity": 100,

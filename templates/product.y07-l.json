@@ -4041,7 +4041,7 @@
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 70
+            "padding-inline-end": 80
           },
           "blocks": {}
         },
@@ -4280,7 +4280,8 @@
         "text_dA3VHe"
       ],
       "custom_css": [
-        "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+        "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}",
+        ".section-content-wrapper {gap: 0px;}"
       ],
       "name": "Hero 3-desktop",
       "settings": {
@@ -4457,7 +4458,7 @@
               "type": "image",
               "name": "Image-desktop",
               "settings": {
-                "image": "shopify://shop_images/Dogs.png",
+                "image": "shopify://shop_images/tikocat-dog-nail-grinder-calm-grooming-faq.png",
                 "link": "",
                 "image_ratio": "square",
                 "width": "custom",
@@ -4869,7 +4870,7 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 60,
+        "padding-block-start": 0,
         "padding-block-end": 60
       }
     },
@@ -6195,372 +6196,6 @@
         "padding-block-end": 0
       }
     },
-    "section_piPeFF": {
-      "type": "section",
-      "blocks": {
-        "group_9tPXB9": {
-          "type": "group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-end",
-            "horizontal_alignment_mobile": "",
-            "vertical_alignment_mobile": "",
-            "gap": 6,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fill",
-            "custom_height": 100,
-            "inherit_color_scheme": false,
-            "color_scheme": "scheme-3",
-            "background_media": "image",
-            "video_position": "cover",
-            "background_image": "shopify://shop_images/Dogs_1.png",
-            "background_image_position": "cover",
-            "match_image_aspect_ratio": false,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 24,
-            "toggle_overlay": true,
-            "overlay_color": "#00000030",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "hero-apparel-1",
-            "padding-block-start": 24,
-            "padding-block-end": 24,
-            "padding-inline-start": 24,
-            "padding-inline-end": 24
-          },
-          "blocks": {
-            "text_CC6FaK": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Complete Grooming Made Easy</p>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "none",
-                "alignment": "center",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_y3jpgB": {
-              "type": "text",
-              "name": "t:names.text",
-              "settings": {
-                "text": "<ul><li><strong>Cordless freedom</strong></li><li><strong> Long battery life</strong></li><li><strong> Multiple guide combs</strong></li><li><strong> Professional results at home</strong></li></ul>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "none",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_CC6FaK",
-            "text_y3jpgB"
-          ]
-        },
-        "group_7AAL9y": {
-          "type": "group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-end",
-            "horizontal_alignment_mobile": "",
-            "vertical_alignment_mobile": "",
-            "gap": 6,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fill",
-            "custom_height": 100,
-            "inherit_color_scheme": false,
-            "color_scheme": "scheme-4",
-            "background_media": "image",
-            "video_position": "cover",
-            "background_image": "shopify://shop_images/Mission.png",
-            "background_image_position": "cover",
-            "match_image_aspect_ratio": false,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 24,
-            "toggle_overlay": true,
-            "overlay_color": "#00000030",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "hero-apparel-2",
-            "padding-block-start": 24,
-            "padding-block-end": 24,
-            "padding-inline-start": 24,
-            "padding-inline-end": 24
-          },
-          "blocks": {
-            "text_YCEfUe": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Quiet Grooming Your Pet Will Love</p>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "none",
-                "alignment": "center",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_TUmYiB": {
-              "type": "text",
-              "name": "t:names.text",
-              "settings": {
-                "text": "<ul><li>Under 50dB noise level</li><li>Low vibration design</li><li>Suitable for sensitive pets</li><li>Smooth and comfortable trimming</li></ul>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "none",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_YCEfUe",
-            "text_TUmYiB"
-          ]
-        }
-      },
-      "block_order": [
-        "group_9tPXB9",
-        "group_7AAL9y"
-      ],
-      "disabled": true,
-      "name": "t:names.split_showcase",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 23,
-        "section_width": "page-width",
-        "section_height": "medium",
-        "section_height_custom": 50,
-        "color_scheme": "scheme-1",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 60,
-        "padding-block-end": 60
-      }
-    },
-    "section_G97XWP": {
-      "type": "section",
-      "blocks": {
-        "text_ztw7MA": {
-          "type": "text",
-          "name": "t:names.text",
-          "settings": {
-            "text": "<p>BEFORE/AFTER</p>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "paragraph",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground-heading)",
-            "show_custom_color": false,
-            "custom_color": "#000000",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "text_imNAnp": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<p>All Paws Welcome at TIKOCAT</p>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground-heading)",
-            "show_custom_color": false,
-            "custom_color": "#000000",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 36,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "before_and_after_9GYcRD": {
-          "type": "before-and-after",
-          "name": "Before & After Slider",
-          "settings": {
-            "before_image": "shopify://shop_images/Picture_1.png",
-            "after_image": "shopify://shop_images/Picture.png",
-            "show_labels": true,
-            "label_before": "Before",
-            "label_after": "After",
-            "container_height": 600
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "text_ztw7MA",
-        "text_imNAnp",
-        "before_and_after_9GYcRD"
-      ],
-      "disabled": true,
-      "name": "Before and After",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 0,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "scheme-2",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 60,
-        "padding-block-end": 60
-      }
-    },
     "custom_liquid_7WBFJP": {
       "type": "custom-liquid",
       "disabled": true,
@@ -6597,8 +6232,6 @@
     "custom_liquid_EFg8Rb",
     "custom_liquid_fxqh94",
     "section_bb7nha",
-    "section_piPeFF",
-    "section_G97XWP",
     "custom_liquid_7WBFJP"
   ]
 }

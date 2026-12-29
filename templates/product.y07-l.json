@@ -1734,7 +1734,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Because nail clippers cut through the nail in a single snip, it's easy to accidentally hit the quick, especially when it's difficult to see. This sensitive tissue contains blood vessels and nerve endings, so cutting it can cause pain and bleeding, making your dog fearful of future trims.</p>",
+                    "text": "<p>Because nail clippers cut through the nail in a single snip, it's easy to accidentally hit the quick, especially when it's difficult to see.<br/>This sensitive tissue contains blood vessels and nerve endings, so cutting it can cause pain and bleeding, making your dog fearful of future trims.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1867,7 +1867,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Uneven or overgrown nails can affect how your dog's paws sit on the ground and distribute weight. This may make walking uncomfortable and put extra stress on your dog's joints over time.</p>",
+                    "text": "<p>Uneven or overgrown nails can affect how your dog's paws sit on the ground and distribute weight.<br/>This may make walking uncomfortable and put extra stress on your dog's joints over time.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",

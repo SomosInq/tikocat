@@ -4484,7 +4484,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>● 20 dB Ultra-Quiet Operation<br/>● 6 Adjustable Speed Settings<br/>● 4 LED Lights<br/>● Suitable for Cats & Dogs of All Sizes<br/>● 3 Diamond Grinding Bits<br/>● Up to 10 Hours of Runtime</p>",
+            "text": "<p>● 20 dB Ultra-Quiet<br/>● 6 Adjustable Speeds<br/>● 4 LED Lights<br/>● For Cats & Dogs of All Sizes<br/>● 3 Diamond Bits<br/>● Up to 10H Runtime</p>",
             "line_through": false,
             "opacity": 100,
             "width": "100%",

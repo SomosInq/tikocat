@@ -4229,6 +4229,194 @@
         "padding-block-end": 0
       }
     },
+    "section_z3Mzyk": {
+      "type": "section",
+      "blocks": {
+        "custom_liquid_QYbBpb": {
+          "type": "custom-liquid",
+          "name": "t:names.custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} [class*=\"text_ex3MrX\"] {\n    position: relative;\n    left: 120px;\n  }\n\n  #shopify-section-{{ section.id }} [class*=\"text_a8AHCy\"] {\n    position: relative;\n    left: 10px;\n  }\n</style>"
+          },
+          "blocks": {}
+        },
+        "text_ex3MrX": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Tikocat</h2>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_a8AHCy": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p>Other Popular Brands</p>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-subheading--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 100,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "custom_liquid_QYbBpb",
+        "text_ex3MrX",
+        "text_a8AHCy"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+      ],
+      "name": "Text-mobile",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": false,
+        "horizontal_alignment": "flex-end",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "full-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "section_rp7CeY": {
+      "type": "section",
+      "blocks": {
+        "custom_liquid_xjMNRY": {
+          "type": "custom-liquid",
+          "name": "Style",
+          "settings": {
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} .section-content-wrapper {\n    position: relative;\n  }\n\n  /* TEXT POSITION */\n  #shopify-section-{{ section.id }} [class*=\"text_cAGQwB\"] {\n    --text-x: 29%;\n    --text-y: 63%;\n\n    position: absolute !important;\n    left: var(--text-x);\n    top: var(--text-y);\n    transform: translate(-50%, -50%);\n    z-index: 2;\n    width: max-content;\n    max-width: 90%;\n    margin: 0 !important;\n    text-align: center;\n  }\n\n  /* TEXT LINE HEIGHT */\n  #shopify-section-{{ section.id }} [class*=\"text_cAGQwB\"] :is(h1, h2, h3, h4, h5, h6, p, span) {\n    line-height: 2.8 !important;\n  }\n\n  /* =================================\n     TIKOCAT VERTICAL LINE\n  ================================= */\n\n  #shopify-section-{{ section.id }} .section-content-wrapper::after {\n    content: \"\";\n    position: absolute;\n\n    /* POSITION */\n    --line-x: 55%;\n    --line-y: 62.7%;\n\n    left: var(--line-x);\n    top: var(--line-y);\n\n    /* SIZE */\n    --line-width: 45px;\n    --line-height: 270px;\n\n    width: var(--line-width);\n    height: var(--line-height);\n\n    /* COLOR */\n    background: #10069F;\n\n    /* CENTER ALIGNMENT */\n    transform: translate(-50%, -50%);\n\n    z-index: -3;\n\n    border-radius: 0px;\n  }\n\n</style>"
+          },
+          "blocks": {}
+        },
+        "text_cAGQwB": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p>● 20 dB Ultra-Quiet<br/>● 6 Adjustable Speeds<br/>● 4 LED Lights<br/>● For Cats & Dogs of All Sizes<br/>● 3 Diamond Bits<br/>● Up to 10H Runtime</p>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1rem",
+            "line_height": "loose",
+            "letter_spacing": "loose",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": true,
+            "custom_color": "#ffffff",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "custom_liquid_xjMNRY",
+        "text_cAGQwB"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+      ],
+      "name": "Custom section-mobile",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "center",
+        "vertical_alignment": "flex-end",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "flex-end",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "medium",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "image",
+        "video_position": "cover",
+        "background_image": "shopify://shop_images/tikocat-vs-other-brands-pet-nail-grinder-comparison_2.png",
+        "background_image_position": "fit",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
     "divider_83GQkp": {
       "type": "divider",
       "custom_css": [
@@ -6109,116 +6297,6 @@
         "padding-block-end": 0
       }
     },
-    "section_bb7nha": {
-      "type": "section",
-      "blocks": {
-        "text_6d46qn": {
-          "type": "text",
-          "name": "t:names.text",
-          "settings": {
-            "text": "<p>FEATURES</p>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "none",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-body--family)",
-            "font_size": "0.875rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground-heading)",
-            "show_custom_color": false,
-            "custom_color": "#000000",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "text_hAbEN6": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<p>Gentle on Them. Easy on You.</p>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground-heading)",
-            "show_custom_color": false,
-            "custom_color": "#000000",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 36,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "text_6d46qn",
-        "text_hAbEN6"
-      ],
-      "disabled": true,
-      "name": "t:names.custom_section",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 12,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "scheme-e123afab-373b-4606-b138-abe3be675594",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 40,
-        "padding-block-end": 0
-      }
-    },
-    "custom_liquid_7WBFJP": {
-      "type": "custom-liquid",
-      "disabled": true,
-      "name": "t:names.custom_liquid",
-      "settings": {
-        "custom_liquid": "<section class=\"grinder-features\">\n  <div class=\"grinder-features__grid\">\n\n    <!-- Paw Grinding -->\n    <div class=\"grinder-feature\">\n      <svg viewBox=\"0 0 100 100\" class=\"grinder-icon\">\n        <g fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linejoin=\"round\">\n          <ellipse cx=\"24\" cy=\"30\" rx=\"9\" ry=\"12\" transform=\"rotate(-25 24 30)\"/>\n          <ellipse cx=\"43\" cy=\"20\" rx=\"9\" ry=\"12\" transform=\"rotate(-10 43 20)\"/>\n          <ellipse cx=\"63\" cy=\"23\" rx=\"9\" ry=\"12\" transform=\"rotate(15 63 23)\"/>\n          <ellipse cx=\"79\" cy=\"37\" rx=\"9\" ry=\"12\" transform=\"rotate(30 79 37)\"/>\n          <path d=\"M22 59 Q20 43 35 42 Q49 35 62 44 Q79 48 77 65 Q73 84 50 85 Q26 85 22 59Z\"/>\n        </g>\n        <g fill=\"none\" stroke=\"#10069F\" stroke-width=\"3\" stroke-linecap=\"round\">\n          <path d=\"M50 45 L50 53\"/>\n          <path d=\"M43 49 L57 49\"/>\n          <path d=\"M39 58 Q50 52 61 58\"/>\n        </g>\n      </svg>\n      <span>Paw Grinding</span>\n    </div>\n\n    <!-- Safe Nail Care -->\n    <div class=\"grinder-feature\">\n      <svg viewBox=\"0 0 100 100\" class=\"grinder-icon\">\n        <g fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"2.5\">\n          <ellipse cx=\"25\" cy=\"27\" rx=\"9\" ry=\"12\"/>\n          <ellipse cx=\"44\" cy=\"18\" rx=\"9\" ry=\"12\"/>\n          <ellipse cx=\"64\" cy=\"23\" rx=\"9\" ry=\"12\"/>\n          <ellipse cx=\"79\" cy=\"39\" rx=\"9\" ry=\"12\"/>\n          <path d=\"M22 61 Q20 43 37 42 Q50 35 64 46 Q80 54 75 70 Q69 86 49 85 Q28 85 22 61Z\"/>\n        </g>\n        <path d=\"M50 48 L50 70 M39 59 L50 70 L66 51\"\n          fill=\"none\" stroke=\"#10069F\" stroke-width=\"4\"\n          stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      </svg>\n      <span>Gentle Nail Care</span>\n    </div>\n\n    <!-- Low Noise -->\n    <div class=\"grinder-feature\">\n      <svg viewBox=\"0 0 100 100\" class=\"grinder-icon\">\n        <g fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linejoin=\"round\">\n          <rect x=\"34\" y=\"34\" width=\"32\" height=\"49\" rx=\"13\"/>\n          <rect x=\"41\" y=\"18\" width=\"18\" height=\"20\" rx=\"5\"/>\n          <path d=\"M40 57 Q50 51 60 57\" fill=\"none\"/>\n        </g>\n        <g fill=\"none\" stroke=\"#10069F\" stroke-width=\"3\" stroke-linecap=\"round\">\n          <path d=\"M73 35 Q84 50 73 65\"/>\n          <path d=\"M81 27 Q97 50 81 73\"/>\n          <path d=\"M25 35 Q16 50 25 65\"/>\n        </g>\n        <path d=\"M40 45 L60 45\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n      </svg>\n      <span>Low Noise</span>\n    </div>\n\n    <!-- Easy Cleaning -->\n    <div class=\"grinder-feature\">\n      <svg viewBox=\"0 0 100 100\" class=\"grinder-icon\">\n        <g fill=\"#DBB8FF\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linejoin=\"round\">\n          <rect x=\"38\" y=\"42\" width=\"24\" height=\"43\" rx=\"9\"/>\n          <rect x=\"34\" y=\"34\" width=\"32\" height=\"12\" rx=\"4\"/>\n          <path d=\"M40 30 L60 30 L60 21 Q60 16 55 16 L45 16 Q40 16 40 21Z\"/>\n        </g>\n        <g fill=\"none\" stroke=\"#10069F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n          <path d=\"M50 9 L50 3 M35 15 L30 10 M65 15 L70 10\"/>\n          <path d=\"M72 40 L83 40 L83 30\"/>\n          <path d=\"M77 35 L83 40 L88 35\"/>\n        </g>\n      </svg>\n      <span>Easy Cleaning</span>\n    </div>\n\n  </div>\n</section>\n\n<style>\n.grinder-features {\n  width: 100%;\n  padding: 25px 20px;\n  background: #F2F2FF;\n  box-sizing: border-box;\n}\n\n.grinder-features__grid {\n  max-width: 850px;\n  margin: 0 auto;\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 20px;\n}\n\n.grinder-feature {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  gap: 12px;\n  min-width: 0;\n}\n\n.grinder-icon {\n  display: block;\n  width: 100%;\n  max-width: 115px;\n  height: 115px;\n}\n\n.grinder-feature span {\n  color: #333;\n  font-size: 14px;\n  font-weight: 600;\n  text-align: center;\n}\n\n@media screen and (max-width: 749px) {\n  .grinder-features {\n    padding: 24px 16px;\n  }\n\n  .grinder-features__grid {\n    grid-template-columns: repeat(2, 1fr);\n    gap: 28px 16px;\n  }\n\n  .grinder-icon {\n    max-width: 105px;\n    height: 105px;\n  }\n\n  .grinder-feature span {\n    font-size: 14px;\n  }\n}\n</style>",
-        "color_scheme": "",
-        "section_width": "full-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
     "custom_liquid_yA6gz3": {
       "type": "custom-liquid",
       "disabled": true,
@@ -6245,6 +6323,8 @@
     "section_yfWCm8",
     "section_DFK4BM",
     "section_LFTCqy",
+    "section_z3Mzyk",
+    "section_rp7CeY",
     "divider_83GQkp",
     "hero_gijXHG",
     "section_YPAxRm",
@@ -6255,8 +6335,6 @@
     "blocks_EARg3K",
     "custom_liquid_EFg8Rb",
     "custom_liquid_fxqh94",
-    "section_bb7nha",
-    "custom_liquid_7WBFJP",
     "custom_liquid_yA6gz3"
   ]
 }

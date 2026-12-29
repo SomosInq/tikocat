@@ -575,6 +575,85 @@
         "padding-block-end": 5
       }
     },
+    "section_4e4jEJ": {
+      "type": "section",
+      "blocks": {
+        "custom_liquid_BxqRk7": {
+          "type": "custom-liquid",
+          "name": "Style",
+          "settings": {
+            "custom_liquid": "<style>\n  [class*=\"text_Ek8gLF\"],\n  [class*=\"text_Ek8gLF\"] * {\n    font-weight: 1000 !important;\n    -webkit-text-stroke: 1px currentColor;\n  }\n</style>"
+          },
+          "blocks": {}
+        },
+        "text_Ek8gLF": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2><strong>The Hidden Risks of Traditional Nail Clippers</strong></h2>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": true,
+            "custom_color": "#ffffff",
+            "background": false,
+            "background_color": "#10069F",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "custom_liquid_BxqRk7",
+        "text_Ek8gLF"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "custom",
+        "section_height_custom": 5,
+        "color_scheme": "",
+        "background_media": "image",
+        "video_position": "cover",
+        "background_image": "shopify://shop_images/hidden-risks-of-traditional-dog-nail-clippers-banner_ef1409ab-4f02-42f1-b270-76f475edb32f.png",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#D3FF33",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
     "hero_m79mDK": {
       "type": "hero",
       "blocks": {
@@ -627,7 +706,7 @@
       "name": "Hero 1-mobile",
       "settings": {
         "media_type_1": "image",
-        "image_1": "shopify://shop_images/hidden-risks-of-traditional-dog-nail-clippers-banner.png",
+        "image_1": "shopify://shop_images/hidden-risks-of-traditional-dog-nail-clippers-banner_ef1409ab-4f02-42f1-b270-76f475edb32f.png",
         "media_type_2": "image",
         "stack_media_on_mobile": false,
         "custom_mobile_media": true,
@@ -6230,6 +6309,7 @@
   "order": [
     "main",
     "hero_HwNwU9",
+    "section_4e4jEJ",
     "hero_m79mDK",
     "section_GmARMX",
     "section_cnCdTA",

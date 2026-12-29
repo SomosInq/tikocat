@@ -610,7 +610,7 @@
             "background_color": "#10069F",
             "corner_radius": 0,
             "padding-block-start": 0,
-            "padding-block-end": 0,
+            "padding-block-end": 10,
             "padding-inline-start": 0,
             "padding-inline-end": 0
           },
@@ -700,6 +700,7 @@
         "custom_liquid_PcmiX3",
         "text_YYYMAb"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (min-width: 750px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],

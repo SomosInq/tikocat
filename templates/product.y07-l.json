@@ -522,7 +522,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#FFFFFF",
+            "custom_color": "#ffffff",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -605,7 +605,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#FFFFFF",
+            "custom_color": "#ffffff",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -2708,7 +2708,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#10069F",
+            "custom_color": "#10069f",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -2791,7 +2791,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#10069F",
+            "custom_color": "#10069f",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -4157,6 +4157,14 @@
     "section_LFTCqy": {
       "type": "section",
       "blocks": {
+        "custom_liquid_cRk6wk": {
+          "type": "custom-liquid",
+          "name": "Style",
+          "settings": {
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} .section-content-wrapper {\n    position: relative;\n  }\n\n  /* DESKTOP TEXT POSITION */\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] {\n    --text-x: 30%;\n    --text-y: 65%;\n\n    position: absolute !important;\n    left: var(--text-x);\n    top: var(--text-y);\n    transform: translate(-50%, -50%);\n    z-index: 2;\n    width: max-content;\n    max-width: 90%;\n    margin: 0 !important;\n    text-align: center;\n  }\n\n  /* DESKTOP TEXT LINE HEIGHT */\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h1,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h2,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h3,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h4,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] p,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] span {\n    line-height: 2.3 !important;\n  }\n\n</style>"
+          },
+          "blocks": {}
+        },
         "text_WqxqHU": {
           "type": "text",
           "name": "t:names.heading",
@@ -4176,22 +4184,26 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#FFFFFF",
+            "custom_color": "#ffffff",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
             "padding-block-start": 0,
-            "padding-block-end": 100,
+            "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 100
+            "padding-inline-end": 0
           },
           "blocks": {}
         }
       },
       "block_order": [
+        "custom_liquid_cRk6wk",
         "text_WqxqHU"
       ],
-      "name": "t:names.custom_section",
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
+      ],
+      "name": "Custom section-desktop",
       "settings": {
         "content_direction": "row",
         "vertical_on_mobile": true,
@@ -4251,7 +4263,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#10069F",
+            "custom_color": "#10069f",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -4334,7 +4346,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": true,
-            "custom_color": "#10069F",
+            "custom_color": "#10069f",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,

@@ -2649,6 +2649,7 @@
         "text_nzywfA",
         "group_UimLNX"
       ],
+      "disabled": true,
       "name": "t:names.video_section",
       "settings": {
         "content_direction": "row",

@@ -2570,7 +2570,7 @@
             "alignment": "left",
             "type_preset": "custom",
             "font": "var(--font-body--family)",
-            "font_size": "1.25rem",
+            "font_size": "1.375rem",
             "line_height": "normal",
             "letter_spacing": "normal",
             "case": "none",

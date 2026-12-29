@@ -2762,7 +2762,7 @@
             "alignment": "left",
             "type_preset": "custom",
             "font": "var(--font-body--family)",
-            "font_size": "1.25rem",
+            "font_size": "1.125rem",
             "line_height": "normal",
             "letter_spacing": "normal",
             "case": "none",
@@ -2911,7 +2911,7 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 60,
+        "padding-block-start": 0,
         "padding-block-end": 60
       }
     },
@@ -4476,7 +4476,7 @@
           "type": "custom-liquid",
           "name": "Style",
           "settings": {
-            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} [class*=\"text_ex3MrX\"] {\n    position: relative;\n    left: 120px;\n  }\n\n  #shopify-section-{{ section.id }} [class*=\"text_a8AHCy\"] {\n    position: relative;\n    left: 5px;\n  }\n</style>"
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} [class*=\"text_ex3MrX\"] {\n    position: relative;\n    left: 120px;\n  }\n\n  #shopify-section-{{ section.id }} [class*=\"text_a8AHCy\"] {\n    position: relative;\n    left: 0px;\n  }\n</style>"
           },
           "blocks": {}
         },

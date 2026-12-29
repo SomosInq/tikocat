@@ -4983,6 +4983,7 @@
                 "text_UMmE96": {
                   "type": "text",
                   "name": "t:names.heading",
+                  "disabled": true,
                   "settings": {
                     "text": "<h3>Frequently asked questions</h3>",
                     "line_through": false,

@@ -4529,7 +4529,7 @@
         "vertical_alignment_flex_direction_column": "flex-end",
         "gap": 12,
         "section_width": "page-width",
-        "section_height": "custom",
+        "section_height": "medium",
         "section_height_custom": 60,
         "color_scheme": "",
         "background_media": "image",

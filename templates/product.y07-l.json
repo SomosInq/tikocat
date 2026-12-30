@@ -4324,151 +4324,6 @@
         "padding-block-end": 0
       }
     },
-    "section_DFK4BM": {
-      "type": "section",
-      "blocks": {
-        "text_q6fcBJ": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<h2>Tikocat</h2>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-heading--family)",
-            "font_size": "2.5rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "show_custom_color": false,
-            "custom_color": "#000000",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 90
-          },
-          "blocks": {}
-        },
-        "text_ycFgKy": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<p>Other Popular Brands</p>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-subheading--family)",
-            "font_size": "2.5rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "show_custom_color": false,
-            "custom_color": "#000000",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "group_nWBUwH": {
-          "type": "group",
-          "name": "t:names.group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "horizontal_alignment_mobile": "",
-            "vertical_alignment_mobile": "",
-            "gap": 12,
-            "width": "custom",
-            "custom_width": 19,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "match_image_aspect_ratio": false,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "text_q6fcBJ",
-        "text_ycFgKy",
-        "group_nWBUwH"
-      ],
-      "custom_css": [
-        "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
-      ],
-      "name": "Text-desktop",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-end",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 12,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
     "section_LFTCqy": {
       "type": "section",
       "blocks": {
@@ -4479,41 +4334,10 @@
             "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} .section-content-wrapper {\n    position: relative;\n  }\n\n  /* DESKTOP TEXT POSITION */\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] {\n    --text-x: 33%;\n    --text-y: 65%;\n\n    position: absolute !important;\n    left: var(--text-x);\n    top: var(--text-y);\n    transform: translate(-50%, -50%);\n    z-index: 2;\n    width: max-content;\n    max-width: 90%;\n    margin: 0 !important;\n    text-align: center;\n  }\n\n  /* DESKTOP TEXT LINE HEIGHT */\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h1,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h2,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h3,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] h4,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] p,\n  #shopify-section-{{ section.id }} [class*=\"text_WqxqHU\"] span {\n    line-height: 2.4 !important;\n  }\n\n</style>"
           },
           "blocks": {}
-        },
-        "text_WqxqHU": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<p>● 20 dB Ultra-Quiet<br/>● 6 Adjustable Speeds<br/>● 4 LED Lights<br/>● For Cats & Dogs of All Sizes<br/>● 3 Diamond Bits<br/>● Up to 10H Runtime</p>",
-            "line_through": false,
-            "opacity": 100,
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-heading--family)",
-            "font_size": "2rem",
-            "line_height": "loose",
-            "letter_spacing": "loose",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "var(--color-foreground)",
-            "show_custom_color": true,
-            "custom_color": "#ffffff",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
         }
       },
       "block_order": [
-        "custom_liquid_cRk6wk",
-        "text_WqxqHU"
+        "custom_liquid_cRk6wk"
       ],
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
@@ -4534,7 +4358,7 @@
         "color_scheme": "",
         "background_media": "image",
         "video_position": "cover",
-        "background_image": "shopify://shop_images/tikocat-vs-other-brands-pet-nail-grinder-comparison.png",
+        "background_image": "shopify://shop_images/tikocat-vs-other-brands-pet-nail-grinder-comparison_2.jpg",
         "background_image_position": "fit",
         "border": "none",
         "border_width": 1,
@@ -6319,7 +6143,6 @@
     "section_U3zWef",
     "section_FdTCBM",
     "section_yfWCm8",
-    "section_DFK4BM",
     "section_LFTCqy",
     "section_z3Mzyk",
     "section_rp7CeY",

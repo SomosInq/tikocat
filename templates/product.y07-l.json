@@ -2972,9 +2972,18 @@
           },
           "blocks": {}
         },
+        "custom_liquid_Eg8dtP": {
+          "type": "custom-liquid",
+          "name": "Text",
+          "settings": {
+            "custom_liquid": "<p style=\"font-size: 18px; text-align: center;\">\n  Better than I expected! It’s <span style=\"color: #10069F; font-weight: 700;\">surprisingly quiet</span>, and my boy took to it right away. The <span style=\"color: #10069F; font-weight: 700;\">2X power and 6 speed settings</span> are a huge plus. Turning it up to the highest speed makes grinding his thick nails <span style=\"color: #10069F; font-weight: 700;\">so much faster and easier</span>.\n</p>\n\n<p style=\"font-size: 18px; text-align: center;\">\n  — Karen Wilson\n</p>"
+          },
+          "blocks": {}
+        },
         "text_bBViYr": {
           "type": "text",
           "name": "t:names.text",
+          "disabled": true,
           "settings": {
             "text": "<p>Better than I expected! It’s surprisingly quiet, and my boy took to it right away. The 2X power and 6 speed settings are a huge plus. Turning it up to the highest speed makes grinding his thick nails so much faster and easier.<br/><br/>—— Karen Wilson</p>",
             "line_through": false,
@@ -3104,6 +3113,7 @@
         "text_4YBwc7",
         "video_FcR6GV",
         "text_RpTiHT",
+        "custom_liquid_Eg8dtP",
         "text_bBViYr",
         "group_hpRknt"
       ],

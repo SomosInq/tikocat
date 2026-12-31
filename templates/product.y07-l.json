@@ -5822,7 +5822,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>Simple&nbsp;one-hand&nbsp;control,&nbsp;perfect&nbsp;for&nbsp;all&nbsp;owners.</p>",
+                            "text": "<p>Simple&nbsp;one−hand&nbsp;control,&nbsp;perfect&nbsp;for&nbsp;all&nbsp;owners.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",

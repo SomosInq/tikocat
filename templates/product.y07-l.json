@@ -2509,7 +2509,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": false,
-            "custom_color": "#10069F",
+            "custom_color": "#10069f",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -2539,7 +2539,7 @@
             "wrap": "pretty",
             "color": "var(--color-foreground)",
             "show_custom_color": false,
-            "custom_color": "#10069F",
+            "custom_color": "#10069f",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -3379,7 +3379,7 @@
                     "wrap": "pretty",
                     "color": "var(--color-foreground)",
                     "show_custom_color": false,
-                    "custom_color": "#FFFFFF",
+                    "custom_color": "#ffffff",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -5059,7 +5059,7 @@
           "type": "custom-liquid",
           "name": "Style",
           "settings": {
-            "custom_liquid": "<style>\n/* 1 & 3 - Light Blue Border */\n.accordion--AbGs1YTRjeStrNVZQd__accordion_4TH3Qk,\n.accordion--AcVJwOWIwMXVwK3FEa__accordion_UAWhXq {\n  border-color: #AEE6ED !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* 2 & 4 - Light Purple Border */\n.accordion--AV0JQa3FQNVpOZ2hSU__accordion_4zKWaY,\n.accordion--AUEtFNXFyNlJERm5jT__accordion_LRhWtc {\n  border-color: #DBB8FF !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* Hide Accordion Arrow */\n.accordion summary svg,\n.accordion summary .icon-caret,\n.accordion summary .icon-plus,\n.accordion summary .icon-minus {\n  display: none !important;\n}\n</style>"
+            "custom_liquid": "<style>\n/* =================================\n   1. ACCORDION BORDER COLORS\n================================= */\n\n/* 1 & 3: Light Blue */\n.accordion--AbGs1YTRjeStrNVZQd__accordion_4TH3Qk,\n.accordion--AcVJwOWIwMXVwK3FEa__accordion_UAWhXq {\n  border-color: #AEE6ED !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n/* 2 & 4: Light Purple */\n.accordion--AV0JQa3FQNVpOZ2hSU__accordion_4zKWaY,\n.accordion--AUEtFNXFyNlJERm5jT__accordion_LRhWtc {\n  border-color: #DBB8FF !important;\n  border-width: 3px !important;\n  box-shadow: -4px 0 0 #10069F !important;\n}\n\n\n/* =================================\n   2. HEADING COLORS & WORD WRAPPING\n================================= */\n\n.accordion summary {\n  color: #10069F !important;\n\n  white-space: normal !important;\n  word-break: normal !important;\n  overflow-wrap: normal !important;\n  word-wrap: normal !important;\n  hyphens: none !important;\n  -webkit-hyphens: none !important;\n}\n\n\n/* =================================\n   3. HIDE ACCORDION ARROWS\n================================= */\n\n.accordion summary svg,\n.accordion summary .icon-caret,\n.accordion summary .icon-plus,\n.accordion summary .icon-minus {\n  display: none !important;\n}\n\n\n/* =================================\n   4. KEEP ANSWERS VISIBLE\n================================= */\n\n.accordion details::details-content,\n.accordion .details-content {\n  display: block !important;\n  content-visibility: visible !important;\n  block-size: auto !important;\n  opacity: 1 !important;\n  overflow: visible !important;\n  transition: none !important;\n}\n\n\n/* =================================\n   5. LOCK FAQ OPEN\n================================= */\n\n.accordion details[open] {\n  overflow: visible !important;\n}\n</style>\n\n<script>\n(() => {\n\n  const selectors = [\n    '.accordion--AbGs1YTRjeStrNVZQd__accordion_4TH3Qk',\n    '.accordion--AcVJwOWIwMXVwK3FEa__accordion_UAWhXq',\n    '.accordion--AV0JQa3FQNVpOZ2hSU__accordion_4zKWaY',\n    '.accordion--AUEtFNXFyNlJERm5jT__accordion_LRhWtc'\n  ];\n\n  function initializeDesktopFAQ() {\n\n    const accordions = document.querySelectorAll(\n      selectors.join(',')\n    );\n\n    accordions.forEach((accordion) => {\n\n      const details = accordion.querySelector('details');\n      if (!details) return;\n\n      const summary = details.querySelector('summary');\n\n      details.open = true;\n\n      if (summary) {\n\n        summary.style.color = '#10069F';\n        summary.style.pointerEvents = 'none';\n        summary.style.cursor = 'default';\n        summary.setAttribute('tabindex', '-1');\n\n      }\n\n      if (details.dataset.desktopFaqLocked === 'true') return;\n\n      details.dataset.desktopFaqLocked = 'true';\n\n      details.addEventListener('click', (event) => {\n\n        if (summary && summary.contains(event.target)) {\n          event.preventDefault();\n          event.stopImmediatePropagation();\n        }\n\n      }, true);\n\n      details.addEventListener('toggle', () => {\n\n        if (!details.open) {\n          details.open = true;\n        }\n\n      });\n\n    });\n\n  }\n\n  initializeDesktopFAQ();\n\n  if (document.readyState === 'loading') {\n    document.addEventListener(\n      'DOMContentLoaded',\n      initializeDesktopFAQ,\n      { once: true }\n    );\n  }\n\n  document.addEventListener(\n    'shopify:section:load',\n    initializeDesktopFAQ\n  );\n\n})();\n</script>"
           },
           "blocks": {}
         },
@@ -5225,7 +5225,7 @@
                     "accordion_row_Dejxtt": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "   What Makes the TIKOCAT Nail Grinder Different?",
+                        "heading": "⭐ Why is TIKOCAT safer?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -5234,7 +5234,7 @@
                         "text_PqN6Bk": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Built with your pet’s comfort front and center, the TIKOCAT Nail Grinder runs ultra-quiet at just 20 dB with low vibration to help create a calmer grooming experience for noise-sensitive pets.<br/><br/>Its 4 built-in LED lights provide 360° illumination, helping you get a better view of your pet’s nails as you trim. With 6 adjustable speed settings, you can tailor the grinding speed to suit pets of different sizes and nail thicknesses.</p>",
+                            "text": "<p>Gentle&nbsp;grinding,&nbsp;no&nbsp;over−cutting,&nbsp;safe&nbsp;for&nbsp;all&nbsp;paws.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -5292,7 +5292,7 @@
                     "accordion_row_jfPnPT": {
                       "type": "_accordion-row",
                       "settings": {
-                        "heading": "   Is the TIKOCAT Nail Grinder Suitable for Pets of All Sizes?",
+                        "heading": "⭐ Will it scare my pet?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -5301,7 +5301,7 @@
                         "text_QPUap6": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Yes! The TIKOCAT Nail Grinder is designed for both cats and dogs, from small breeds to large dogs.<br/><br/>With 6 adjustable speed settings, you can choose the right grinding speed to suit your pet’s size and nail thickness, making nail care more manageable for pets with different grooming needs.</p>",
+                            "text": "<p>Ultra-quiet&nbsp;&&nbsp;low-vibration,&nbsp;pets&nbsp;stay&nbsp;calm.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -5360,7 +5360,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "   What Should I Do If My Pet Is Still Anxious About the Nail Grinder?",
+                        "heading": "⭐ Is it easy to use?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -5370,7 +5370,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>The TIKOCAT Nail Grinder features an ultra-quiet 20 dB motor and low-vibration design to help make grooming more comfortable for noise-sensitive pets.<br/><br/>If your pet is still hesitant, introduce the grinder gradually. Let them sniff it while it's turned off, then turn it on nearby so they can get used to its gentle hum.Offer treats and praise, and start with just a few nails at a time. Be patient and let your pet adjust at their own pace!&nbsp;</p>",
+                            "text": "<p>Simple&nbsp;one−hand&nbsp;control,&nbsp;perfect&nbsp;for&nbsp;all&nbsp;owners.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",
@@ -5429,7 +5429,7 @@
                       "type": "_accordion-row",
                       "name": "t:names.accordion_row",
                       "settings": {
-                        "heading": "   How Does the TIKOCAT Nail Grinder Prevent Nail Overtrimming?",
+                        "heading": "⭐ Can it grind thick nails?",
                         "open_by_default": false,
                         "icon": "none",
                         "width": 20
@@ -5439,7 +5439,7 @@
                           "type": "text",
                           "name": "t:names.text",
                           "settings": {
-                            "text": "<p>The TIKOCAT Nail Grinder lets you trim your dog’s nails with greater control and confidence, helping reduce the risk of cutting into the quick.<br/>Unlike clippers that can remove too much nail at once, this grinder gradually files down the nail, allowing you to remove a little at a time and better control the length.<br/><br/>It’s especially helpful for dark nails, where the quick is harder to see. Its quiet, low-vibration design also helps make nail trimming a more comfortable experience for your pup.</p>",
+                            "text": "<p>Yes−crank&nbsp;it&nbsp;up&nbsp;to&nbsp;the&nbsp;highest&nbsp;setting&nbsp;for&nbsp;18,000&nbsp;RPM&nbsp;and&nbsp;2X&nbsp;power&nbsp;to&nbsp;tackle&nbsp;thick&nbsp;nails&nbsp;faster.</p>",
                             "line_through": false,
                             "opacity": 100,
                             "width": "100%",

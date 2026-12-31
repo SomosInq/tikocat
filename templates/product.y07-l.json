@@ -4862,7 +4862,7 @@
         "background_media": "image",
         "video_position": "cover",
         "background_image": "shopify://shop_images/tikocat-vs-other-brands-dog-pet-cat-nail-grinder-comparison.png",
-        "background_image_position": "fit",
+        "background_image_position": "cover",
         "border": "none",
         "border_width": 1,
         "border_opacity": 100,

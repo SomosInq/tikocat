@@ -3947,6 +3947,14 @@
     "section_yfWCm8": {
       "type": "section",
       "blocks": {
+        "custom_liquid_9VkcLt": {
+          "type": "custom-liquid",
+          "name": "Style",
+          "settings": {
+            "custom_liquid": "{% assign tk_target_section_id = 'template--28836808851738__section_cnCdTA' %}\n\n<style>\n  /* =====================================\n     1. CURRENT CUSTOM LIQUID SECTION\n     Keep visible, prevent text overflow\n  ===================================== */\n\n  #shopify-section-{{ section.id }} {\n    min-width: 0 !important;\n    max-width: 100% !important;\n    box-sizing: border-box !important;\n  }\n\n  #shopify-section-{{ section.id }} *,\n  #shopify-section-{{ section.id }} *::before,\n  #shopify-section-{{ section.id }} *::after {\n    box-sizing: border-box !important;\n    word-break: normal !important;\n    overflow-wrap: anywhere !important;\n    white-space: normal !important;\n    hyphens: none !important;\n  }\n\n  #shopify-section-{{ section.id }} :is(\n    h1, h2, h3, h4, h5, h6,\n    p, span, a, li, label,\n    strong, b, em, i\n  ) {\n    max-width: 100% !important;\n    min-width: 0 !important;\n    height: auto !important;\n    overflow: visible !important;\n    text-overflow: clip !important;\n  }\n\n  /* =====================================\n     2. TARGET CONTENT SECTION\n  ===================================== */\n\n  #shopify-section-{{ tk_target_section_id }} {\n    min-width: 0 !important;\n    max-width: 100% !important;\n    box-sizing: border-box !important;\n  }\n\n  #shopify-section-{{ tk_target_section_id }} *,\n  #shopify-section-{{ tk_target_section_id }} *::before,\n  #shopify-section-{{ tk_target_section_id }} *::after {\n    box-sizing: border-box !important;\n    white-space: normal !important;\n    word-break: normal !important;\n    overflow-wrap: anywhere !important;\n    hyphens: none !important;\n    text-overflow: clip !important;\n  }\n\n  #shopify-section-{{ tk_target_section_id }} :is(\n    h1, h2, h3, h4, h5, h6,\n    p, span, a, li, label,\n    strong, b, em, i\n  ) {\n    max-width: 100% !important;\n    min-width: 0 !important;\n    height: auto !important;\n    max-height: none !important;\n    overflow: visible !important;\n    -webkit-line-clamp: unset !important;\n  }\n</style>\n\n<script>\n(function () {\n  const sectionSelectors = [\n    '#shopify-section-{{ section.id }}',\n    '#shopify-section-{{ tk_target_section_id }}'\n  ];\n\n  function fixSectionText() {\n    sectionSelectors.forEach(function (selector) {\n      const section = document.querySelector(selector);\n\n      if (!section) return;\n\n      const walker = document.createTreeWalker(\n        section,\n        NodeFilter.SHOW_TEXT\n      );\n\n      const nodes = [];\n\n      while (walker.nextNode()) {\n        nodes.push(walker.currentNode);\n      }\n\n      nodes.forEach(function (node) {\n        if (\n          node.nodeValue &&\n          node.nodeValue.includes('\\u00A0')\n        ) {\n          node.nodeValue = node.nodeValue.replace(/\\u00A0/g, ' ');\n        }\n      });\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', fixSectionText);\n  } else {\n    fixSectionText();\n  }\n\n  window.addEventListener('load', fixSectionText);\n})();\n</script>"
+          },
+          "blocks": {}
+        },
         "group_z7WEXw": {
           "type": "group",
           "name": "Group 1",
@@ -4522,6 +4530,7 @@
         }
       },
       "block_order": [
+        "custom_liquid_9VkcLt",
         "group_z7WEXw",
         "group_7x9DBE",
         "group_VkRfGp"

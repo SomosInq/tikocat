@@ -2681,7 +2681,7 @@
               "name": "t:names.video",
               "settings": {
                 "source": "uploaded",
-                "video": "shopify://files/videos/tikocat-6-speed-nail-grinder-creator-pick.mp4",
+                "video": "shopify://files/videos/tikocat-6-speed-dog-nail-grinder-creator-pick.mp4",
                 "video_url": "",
                 "video_autoplay": true,
                 "video_loop": true,
@@ -2940,7 +2940,7 @@
           "name": "t:names.video",
           "settings": {
             "source": "uploaded",
-            "video": "shopify://files/videos/tikocat-6-speed-nail-grinder-creator-pick.mp4",
+            "video": "shopify://files/videos/tikocat-6-speed-dog-nail-grinder-creator-pick.mp4",
             "video_url": "",
             "video_autoplay": true,
             "video_loop": true,

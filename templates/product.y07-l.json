@@ -1531,6 +1531,14 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "custom_liquid_bBdBD7": {
+              "type": "custom-liquid",
+              "name": "Style",
+              "settings": {
+                "custom_liquid": "<style>\n  /* =====================================\n     SECTION: NORMAL TEXT WRAPPING\n  ===================================== */\n\n  #shopify-section-{{ section.id }} {\n    min-width: 0 !important;\n    max-width: 100% !important;\n  }\n\n  #shopify-section-{{ section.id }} * {\n    white-space: normal !important;\n    word-break: normal !important;\n    overflow-wrap: normal !important;\n    hyphens: none !important;\n    text-overflow: clip !important;\n  }\n\n  /* All text elements */\n  #shopify-section-{{ section.id }} :is(\n    h1, h2, h3, h4, h5, h6,\n    p, span, a, li, label,\n    strong, b, em, i\n  ) {\n    max-width: 100% !important;\n    min-width: 0 !important;\n    overflow-wrap: normal !important;\n    word-break: normal !important;\n    white-space: normal !important;\n    hyphens: none !important;\n  }\n\n  /* Remove text truncation */\n  #shopify-section-{{ section.id }} :is(\n    h1, h2, h3, h4, h5, h6, p\n  ) {\n    height: auto !important;\n    max-height: none !important;\n    -webkit-line-clamp: unset !important;\n  }\n</style>\n\n<script>\n(function () {\n  function fixSectionText() {\n    const section = document.querySelector(\n      '#shopify-section-{{ section.id }}'\n    );\n\n    if (!section) return;\n\n    const walker = document.createTreeWalker(\n      section,\n      NodeFilter.SHOW_TEXT\n    );\n\n    const nodes = [];\n\n    while (walker.nextNode()) {\n      nodes.push(walker.currentNode);\n    }\n\n    nodes.forEach(function (node) {\n      if (node.nodeValue.includes('\\u00A0')) {\n        node.nodeValue = node.nodeValue.replace(/\\u00A0/g, ' ');\n      }\n    });\n  }\n\n  fixSectionText();\n\n  document.addEventListener('DOMContentLoaded', fixSectionText);\n\n  window.addEventListener('load', fixSectionText);\n})();\n</script>"
+              },
+              "blocks": {}
+            },
             "group_jtUiyD": {
               "type": "group",
               "name": "Group 1",
@@ -1962,6 +1970,7 @@
             }
           },
           "block_order": [
+            "custom_liquid_bBdBD7",
             "group_jtUiyD",
             "group_VfJKmd",
             "group_XneEw3"
@@ -2543,7 +2552,7 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 20,
+        "padding-block-start": 0,
         "padding-block-end": 20
       }
     },

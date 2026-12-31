@@ -4698,6 +4698,7 @@
         "text_ex3MrX": {
           "type": "text",
           "name": "t:names.heading",
+          "disabled": true,
           "settings": {
             "text": "<h2>TIKOCAT<br/>P07</h2>",
             "line_through": false,
@@ -4728,6 +4729,7 @@
         "text_a8AHCy": {
           "type": "text",
           "name": "t:names.heading",
+          "disabled": true,
           "settings": {
             "text": "<p>Other Popular&nbsp;<br/>Brands</p>",
             "line_through": false,
@@ -4807,6 +4809,7 @@
         "text_cAGQwB": {
           "type": "text",
           "name": "t:names.heading",
+          "disabled": true,
           "settings": {
             "text": "<p>● Whisper-quiet 20 dB & low vibration<br/>● 18,000 RPM, 2X POWER for thick nails<br/>● 4 bright LEDs, prevent over-cutting<br/>● 6 speeds, from kittens to large dogs<br/>● 3 diamond bits: 2 coarse, 1 fine<br/>● Dust-Collecting Guard Cap</p>",
             "line_through": false,
@@ -4858,7 +4861,7 @@
         "color_scheme": "",
         "background_media": "image",
         "video_position": "cover",
-        "background_image": "shopify://shop_images/tikocat-vs-other-brands-pet-nail-grinder-comparison_2.png",
+        "background_image": "shopify://shop_images/tikocat-vs-other-brands-dog-pet-nail-grinder-comparison.png",
         "background_image_position": "fit",
         "border": "none",
         "border_width": 1,

@@ -4042,7 +4042,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>Whisper-Quiet&nbsp;Design&nbsp;for&nbsp;Stress-Free&nbsp;Grooming</strong></h3>",
+                    "text": "<h3><strong>Whisper−Quiet&nbsp;Design&nbsp;for&nbsp;Stress-Free&nbsp;Grooming</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",

@@ -5706,7 +5706,7 @@
                             "background_color": "#00000026",
                             "corner_radius": 0,
                             "padding-block-start": 10,
-                            "padding-block-end": 0,
+                            "padding-block-end": 10,
                             "padding-inline-start": 40,
                             "padding-inline-end": 10
                           },

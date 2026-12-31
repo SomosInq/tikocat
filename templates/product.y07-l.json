@@ -738,7 +738,7 @@
                 "open_in_new_tab": false,
                 "placeholder": "",
                 "padding-block-start": 0,
-                "padding-block-end": 45,
+                "padding-block-end": 30,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -747,7 +747,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>Nail Splitting and Damage</strong></h3>",
+                    "text": "<h3><strong>Risk of Nail Splitting and Damage</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -800,7 +800,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Traditional nail clippers can cause nails to crack or split if used at the wrong angle or with too much pressure.<br/><br/>Damaged nails can be painful, and the open split can trap dirt and bacteria, increasing the risk of infection.</p>",
+                    "text": "<p>Using clippers takes precision and stability. Yet even with the utmost care, nail splitting remains a constant risk. Split nails are agonizing and open the nail bed to bacteria and debris, putting your dog at serious risk of painful infection.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -870,8 +870,8 @@
                 "link": "",
                 "open_in_new_tab": false,
                 "placeholder": "",
-                "padding-block-start": 20,
-                "padding-block-end": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 75,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -880,7 +880,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>Cutting the Quick</strong></h3>",
+                    "text": "<h3><strong>Danger&nbsp;of&nbsp;Over-Trimming&nbsp;with&nbsp;Nail&nbsp;Clippers</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -933,7 +933,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Nail clippers cut through the nail in a single snip, making it easy to accidentally hit the quick, especially when it's difficult to see.<br/><br/>This sensitive tissue contains blood vessels and nerve endings, so cutting it can cause pain and bleeding, making your dog fearful of future trims.</p>",
+                    "text": "<p>Clippers frequently cause over-trimming, driving straight into the sensitive quick. One wrong squeeze can trigger excruciating pain, bleeding, and swelling—and turn every nail trim into a traumatic struggle.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1004,7 +1004,7 @@
                 "open_in_new_tab": false,
                 "placeholder": "",
                 "padding-block-start": 0,
-                "padding-block-end": 40,
+                "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 10
               },
@@ -1013,7 +1013,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>Altered Walking Stride</strong></h3>",
+                    "text": "<h3><strong>Impact&nbsp;on&nbsp;Walking&nbsp;Stride</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1066,7 +1066,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Uneven or overgrown nails can affect how your dog's paws sit on the ground and distribute weight.<br/><br/>This may make walking uncomfortable and put extra stress on your dog's joints over time.</p>",
+                    "text": "<p>Over-trimming, splitting, or damaged nails can permanently disrupt your dog’s gait and put crushing stress on the joints. Left unchecked, this ongoing pain can lead to costly emergency vet bills and rob your dog of the active, comfortable life it deserves.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1548,7 +1548,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3>Nail Splitting and Damage</h3>",
+                    "text": "<h3>Risk&nbsp;of&nbsp;Nail&nbsp;Splitting&nbsp;and&nbsp;Damage</h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1601,7 +1601,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Traditional nail clippers can cause nails to crack or split if used at the wrong angle or with too much pressure. Damaged nails can be painful, and the open split can trap dirt and bacteria, increasing the risk of infection.</p>",
+                    "text": "<p>Using clippers takes precision and stability. Yet even with the utmost care, nail splitting remains a constant risk. Split nails are agonizing and open the nail bed to bacteria and debris, putting your dog at serious risk of painful infection.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1681,7 +1681,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3>Cutting the Quick</h3>",
+                    "text": "<h3>Danger&nbsp;of&nbsp;Over-Trimming&nbsp;with&nbsp;Nail&nbsp;Clippers</h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1734,7 +1734,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Nail clippers cut through the nail in a single snip, it's easy to accidentally hit the quick, especially when it's difficult to see.<br/>This sensitive tissue contains blood vessels and nerve endings, so cutting it can cause pain and bleeding, making your dog fearful of future trims.</p>",
+                    "text": "<p>Clippers frequently cause over-trimming, driving straight into the sensitive quick. One wrong squeeze can trigger excruciating pain, bleeding, and swelling—and turn every nail trim into a traumatic struggle.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1814,7 +1814,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3>Altered Walking Stride</h3>",
+                    "text": "<h3>Impact&nbsp;on&nbsp;Walking&nbsp;Stride</h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -1867,7 +1867,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>Uneven or overgrown nails can affect how your dog's paws sit on the ground and distribute weight.<br/>This may make walking uncomfortable and put extra stress on your dog's joints over time.</p>",
+                    "text": "<p>Over-trimming, splitting, or damaged nails can permanently disrupt your dog’s gait and put crushing stress on the joints. Left unchecked, this ongoing pain can lead to costly emergency vet bills and rob your dog of the active, comfortable life it deserves.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -2490,11 +2490,71 @@
     "section_4hLj6d": {
       "type": "section",
       "blocks": {
+        "text_mLMTth": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Stress-Free Nail Trimming for Healthy, Happy Pets!</h2>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "2.5rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#10069F",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_3fgpVQ": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Meet the Tikocat P07, your 6-speed nail grinder for more control at home—no groomers, vet visits, or sedation required.</p>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1.25rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#10069F",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
         "group_rjrEGV": {
           "type": "group",
-          "name": "t:names.group",
+          "name": "Content",
           "settings": {
-            "content_direction": "column",
+            "content_direction": "row",
             "vertical_on_mobile": true,
             "horizontal_alignment": "flex-start",
             "vertical_alignment": "center",
@@ -2503,8 +2563,8 @@
             "vertical_alignment_flex_direction_column": "center",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
-            "gap": 12,
-            "width": "custom",
+            "gap": 50,
+            "width": "fill",
             "custom_width": 15,
             "width_mobile": "fill",
             "custom_width_mobile": 100,
@@ -2527,262 +2587,185 @@
             "link": "",
             "open_in_new_tab": false,
             "placeholder": "",
-            "padding-block-start": 0,
+            "padding-block-start": 10,
             "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "video_xhNeww": {
-          "type": "video",
-          "name": "t:names.video",
-          "settings": {
-            "source": "uploaded",
-            "video": "shopify://files/videos/tikocat-6-speed-nail-grinder-creator-pick.mp4",
-            "video_url": "",
-            "video_autoplay": true,
-            "video_loop": true,
-            "alt": "",
-            "custom_width": 25,
-            "custom_width_mobile": 70,
-            "aspect_ratio": "16/9",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "group_HxKrm4": {
-          "type": "group",
-          "name": "t:names.group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "horizontal_alignment_mobile": "",
-            "vertical_alignment_mobile": "",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "match_image_aspect_ratio": false,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
+            "padding-inline-start": 100,
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_9nmGbV": {
-              "type": "text",
-              "name": "t:names.heading",
+            "spacer_ppNLRG": {
+              "type": "spacer",
+              "name": "t:names.spacer",
               "settings": {
-                "text": "<h2>Great for Thick Nails!</h2>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "custom",
-                "font": "var(--font-heading--family)",
-                "font_size": "2.25rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
+                "size": "percent",
+                "percent_size": 10,
+                "pixel_size": 120,
+                "custom_mobile_size": false,
+                "size_mobile": "percent",
+                "percent_size_mobile": 100,
+                "pixel_size_mobile": 120
+              },
+              "blocks": {}
+            },
+            "video_ECMfJL": {
+              "type": "video",
+              "name": "t:names.video",
+              "settings": {
+                "source": "uploaded",
+                "video": "shopify://files/videos/tikocat-6-speed-nail-grinder-creator-pick.mp4",
+                "video_url": "",
+                "video_autoplay": true,
+                "video_loop": true,
+                "alt": "",
+                "custom_width": 28,
+                "custom_width_mobile": 70,
+                "aspect_ratio": "16/9",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 0,
+                "padding-inline-start": 32,
                 "padding-inline-end": 0
               },
               "blocks": {}
             },
-            "text_hjR9Ag": {
-              "type": "text",
-              "name": "t:names.text",
+            "group_q6FFHX": {
+              "type": "group",
+              "name": "t:names.group",
               "settings": {
-                "text": "<p>Better than expected! It's surprisingly quiet, and my boy does great with it! The 2X power and 6 speed settings are a big plus. Cranking it up to the highest setting makes grinding his thick nails so much quicker and easier.<br/><br/>—— by Karen Wilson</p>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "custom",
-                "font": "var(--font-body--family)",
-                "font_size": "1.375rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_9nmGbV",
-            "text_hjR9Ag"
-          ]
-        },
-        "group_UimLNX": {
-          "type": "group",
-          "name": "t:names.caption",
-          "disabled": true,
-          "settings": {
-            "content_direction": "row",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "space-between",
-            "vertical_alignment": "flex-end",
-            "align_baseline": true,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "center",
-            "horizontal_alignment_mobile": "",
-            "vertical_alignment_mobile": "",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "match_image_aspect_ratio": false,
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_NzYnyJ": {
-              "type": "text",
-              "name": "t:names.text",
-              "settings": {
-                "text": "<p>Take a look behind the scenes of our latest product launch.</p>",
-                "line_through": false,
-                "opacity": 100,
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "show_custom_color": false,
-                "custom_color": "#000000",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "button_737WQ9": {
-              "type": "button",
-              "name": "t:names.button",
-              "settings": {
-                "label": "Discover the collection",
-                "link": "shopify://collections/all",
-                "open_in_new_tab": false,
-                "style_class": "link",
-                "padding_size": "default",
-                "width": "fit-content",
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "horizontal_alignment_mobile": "",
+                "vertical_alignment_mobile": "",
+                "gap": 12,
+                "width": "fill",
                 "custom_width": 100,
-                "width_mobile": "fit-content",
-                "custom_width_mobile": 100
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "match_image_aspect_ratio": false,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
               },
-              "blocks": {}
+              "blocks": {
+                "text_zpCdmg": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<h2>Great for Thick Nails!</h2>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-heading--family)",
+                    "font_size": "2.25rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_UQXaPr": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Better than I expected! It’s surprisingly quiet, and my boy took to it right away. The 2X power and 6 speed settings are a huge plus. Turning it up to the highest speed makes grinding his thick nails so much faster and easier.</p><p><br/>—— Karen Wilson</p>",
+                    "line_through": false,
+                    "opacity": 100,
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1.375rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "show_custom_color": false,
+                    "custom_color": "#000000",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_zpCdmg",
+                "text_UQXaPr"
+              ]
             }
           },
           "block_order": [
-            "text_NzYnyJ",
-            "button_737WQ9"
+            "spacer_ppNLRG",
+            "video_ECMfJL",
+            "group_q6FFHX"
           ]
         }
       },
       "block_order": [
-        "group_rjrEGV",
-        "video_xhNeww",
-        "group_HxKrm4",
-        "group_UimLNX"
+        "text_mLMTth",
+        "text_3fgpVQ",
+        "group_rjrEGV"
       ],
       "custom_css": [
         "@media screen and (max-width: 749px) {.section, .section-background, .section-content-wrapper {display: none !important; }}"
       ],
       "name": "Video-desktop",
       "settings": {
-        "content_direction": "row",
+        "content_direction": "column",
         "vertical_on_mobile": true,
         "horizontal_alignment": "flex-start",
         "vertical_alignment": "center",
         "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment_flex_direction_column": "center",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 50,
+        "gap": 15,
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
@@ -2798,13 +2781,73 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 60,
+        "padding-block-start": 20,
         "padding-block-end": 100
       }
     },
     "section_NETdtr": {
       "type": "section",
       "blocks": {
+        "text_HJeQdr": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Stress−Free&nbsp;Nail&nbsp;Trimming&nbsp;for&nbsp;Healthy,&nbsp;Happy&nbsp;Pets!</h2>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.75rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_4YBwc7": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Meet the Tikocat P07, your 6-speed nail grinder for more control at home—no groomers, vet visits, or sedation required.</p>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
         "video_FcR6GV": {
           "type": "video",
           "name": "t:names.video",
@@ -2822,6 +2865,36 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 10,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_RpTiHT": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Great&nbsp;for&nbsp;Thick&nbsp;Nails!</h2>",
+            "line_through": false,
+            "opacity": 100,
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.625rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "show_custom_color": false,
+            "custom_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -2833,7 +2906,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>Better than expected! It's surprisingly quiet, and my boy does great with it! The 2X power and 6 speed settings are a big plus. Cranking it up to the highest setting makes grinding his thick nails so much quicker and easier.<br/><br/>—— by Karen Wilson</p>",
+            "text": "<p>Better than I expected! It’s surprisingly quiet, and my boy took to it right away. The 2X power and 6 speed settings are a huge plus. Turning it up to the highest speed makes grinding his thick nails so much faster and easier.<br/><br/>—— Karen Wilson</p>",
             "line_through": false,
             "opacity": 100,
             "width": "100%",
@@ -2957,7 +3030,10 @@
         }
       },
       "block_order": [
+        "text_HJeQdr",
+        "text_4YBwc7",
         "video_FcR6GV",
+        "text_RpTiHT",
         "text_bBViYr",
         "group_hpRknt"
       ],
@@ -2974,7 +3050,7 @@
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 50,
+        "gap": 15,
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
@@ -3275,11 +3351,20 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_H9ykJp": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 22px;\">\n  The Tikocat P07 runs at as low as\n  <span style=\"color: #10069F; font-weight: 700;\">20 dB</span>—your pet barely notices it.\n  Ultra-quiet and low-vibration, it takes the fear out of nail day for\n  <span style=\"color: #10069F; font-weight: 700;\">noise-sensitive pets. No trembling, no hiding, no pulling away—just stress-free trims and no struggles.</span>\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_hN8Jz3": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
-                    "text": "<p>Say goodbye to nail-trim anxiety! TIKOCAT's ultra-quiet nail grinder operates at just 20 dB — as soft as a whisper.&nbsp;<br/><br/>Designed to minimize noise and vibration, it helps noise-sensitive pets stay calm and feel more comfortable during every nail trim.</p>",
+                    "text": "<p>The Tikocat P07 runs at as low as 20 dB—your pet barely notices it.<br/>Ultra-quiet and low-vibration, it takes the fear out of nail day for noise-sensitive pets. No trembling, no hiding, no pulling away—just stress-free trims and no struggles.</p>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -3294,7 +3379,7 @@
                     "wrap": "pretty",
                     "color": "var(--color-foreground)",
                     "show_custom_color": false,
-                    "custom_color": "#000000",
+                    "custom_color": "#FFFFFF",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -3308,6 +3393,7 @@
               },
               "block_order": [
                 "text_pLAdyQ",
+                "custom_liquid_H9ykJp",
                 "text_hN8Jz3"
               ]
             },
@@ -3453,7 +3539,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>6 Adjustable Speeds for Every Breed & Size</strong></h3>",
+                    "text": "<h3><strong>6 Adjustable Speeds for All Breeds & Sizes</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -3479,9 +3565,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_NfD8AC": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<div style=\"padding-left: 115px; padding-right: 115px;\">\n\n  <p style=\"font-size: 22px;\">\n    Six settings from\n    <span style=\"color: #10069F; font-weight: 700;\">6,000 to 18,000 RPM</span>\n    let you start low and work your way up.\n  </p>\n\n  <p style=\"font-size: 22px;\">\n    Use the low settings for kittens, tiny dogs, and sensitive nails.\n    Turn it up to the highest setting for\n    <span style=\"color: #10069F; font-weight: 700;\">2X power to</span>\n    tackle\n    <span style=\"color: #10069F; font-weight: 700;\">thick nails faster</span>\n    with less repeated grinding.\n  </p>\n\n</div>"
+                  },
+                  "blocks": {}
+                },
                 "text_RqJzYG": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>The TIKOCAT nail grinder features 6 adjustable speeds ranging from 6,000 to 18,000 RPM, making it easy to find the right setting for pets of different sizes and nail thicknesses.&nbsp;<br/><br/>Use settings 1–3 for cats and small dogs, and settings 4–6 for larger breeds and thicker nails. From tiny kittens to large dogs, every pet gets a more tailored and comfortable grooming experience.</p>",
                     "line_through": false,
@@ -3512,6 +3607,7 @@
               },
               "block_order": [
                 "text_UqXPQ6",
+                "custom_liquid_NfD8AC",
                 "text_RqJzYG"
               ]
             }
@@ -3611,7 +3707,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>4 LED Lights for Better Visibility & Safer Nail Care</strong></h3>",
+                    "text": "<h3><strong>4 LED Lights for Clearer Visibility & Safer Nail Care</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "fit-content",
@@ -3637,9 +3733,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_3JFJYz": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 22px;\">\n  <span style=\"color: #10069F; font-weight: 700;\">4 high-intensity LEDs light up the nail so you can see the quick and avoid overcutting.</span>\n  <br><br>\n  No guessing, no sudden pain, no bleeding. Grind with precision and stay in control—even on dark nails.\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_wtiGdy": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>The TIKOCAT nail grinder features 4 adjustable LED lights that deliver 360° illumination, so you can clearly see your pet’s nails and spot the quick.&nbsp;<br/><br/>Better visibility helps you grind with precision, avoid over-trimming, and trim with confidence every time.</p>",
                     "line_through": false,
@@ -3670,6 +3775,7 @@
               },
               "block_order": [
                 "text_Qp3CBF",
+                "custom_liquid_3JFJYz",
                 "text_wtiGdy"
               ]
             },
@@ -3856,7 +3962,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>Whisper-Quiet Design for Stress-Free Grooming</strong></h3>",
+                    "text": "<h3><strong>Whisper-Quiet&nbsp;Design&nbsp;for&nbsp;Stress-Free&nbsp;Grooming</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -6294,17 +6400,14 @@
         "padding-block-end": 0
       }
     },
-    "slideshow_dkPRBe": {
-      "type": "slideshow",
-      "name": "t:names.slideshow",
+    "custom_liquid_AnMTX6": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:names.custom_liquid",
       "settings": {
-        "icons_style": "arrows_large",
-        "slideshow_controls_style": "dots",
+        "custom_liquid": "{% assign tk_slides = \"1,2,3\" | split: \",\" %}\n\n{% assign tk_video_1 = \"VIDEO_URL_1\" %}\n{% assign tk_video_2 = \"VIDEO_URL_2\" %}\n{% assign tk_video_3 = \"VIDEO_URL_3\" %}\n\n{% assign tk_title_1 = \"Grooming Made Easy\" %}\n{% assign tk_title_2 = \"Comfort for Every Pet\" %}\n{% assign tk_title_3 = \"A Better Grooming Experience\" %}\n\n{% assign tk_desc_1 = \"Make grooming easier and more comfortable for your furry friend.\" %}\n{% assign tk_desc_2 = \"Designed to make everyday pet care simple, gentle and stress-free.\" %}\n{% assign tk_desc_3 = \"Professional grooming performance, right at home.\" %}\n\n{% assign tk_label_1 = \"TIKOCAT EXPERIENCE\" %}\n{% assign tk_label_2 = \"MADE FOR PETS\" %}\n{% assign tk_label_3 = \"CARE MADE SIMPLE\" %}\n\n{% assign tk_button_1 = \"SHOP NOW\" %}\n{% assign tk_button_2 = \"DISCOVER MORE\" %}\n{% assign tk_button_3 = \"SHOP NOW\" %}\n\n{% assign tk_link_1 = \"/collections/all\" %}\n{% assign tk_link_2 = \"/collections/all\" %}\n{% assign tk_link_3 = \"/collections/all\" %}\n\n{% assign tk_total = tk_slides.size %}\n\n<div id=\"tk-video-carousel-{{ section.id }}\" class=\"tkvc-section\">\n\n  <div class=\"tkvc-container\">\n\n    <div class=\"tkvc-slides\">\n\n      {% for slide in tk_slides %}\n        {% assign i = forloop.index %}\n\n        <div class=\"tkvc-slide {% if forloop.first %}active{% endif %}\"\n             data-index=\"{{ forloop.index0 }}\"\n             {% unless forloop.first %}hidden{% endunless %}>\n\n          <div class=\"tkvc-media\">\n\n            {% case i %}\n              {% when 1 %}\n                {% assign tk_video = tk_video_1 %}\n              {% when 2 %}\n                {% assign tk_video = tk_video_2 %}\n              {% when 3 %}\n                {% assign tk_video = tk_video_3 %}\n            {% endcase %}\n\n            <video\n              class=\"tkvc-video\"\n              autoplay\n              muted\n              loop\n              playsinline\n              preload=\"metadata\"\n            >\n              <source src=\"{{ tk_video }}\" type=\"video/mp4\">\n            </video>\n\n          </div>\n\n          <div class=\"tkvc-content\">\n            <div class=\"tkvc-text\">\n\n              {% case i %}\n                {% when 1 %}\n                  <span class=\"tkvc-eyebrow\">{{ tk_label_1 }}</span>\n                  <h2>{{ tk_title_1 }}</h2>\n                  <p>{{ tk_desc_1 }}</p>\n                  <a href=\"{{ tk_link_1 }}\" class=\"tkvc-button\">{{ tk_button_1 }} <span>→</span></a>\n\n                {% when 2 %}\n                  <span class=\"tkvc-eyebrow\">{{ tk_label_2 }}</span>\n                  <h2>{{ tk_title_2 }}</h2>\n                  <p>{{ tk_desc_2 }}</p>\n                  <a href=\"{{ tk_link_2 }}\" class=\"tkvc-button\">{{ tk_button_2 }} <span>→</span></a>\n\n                {% when 3 %}\n                  <span class=\"tkvc-eyebrow\">{{ tk_label_3 }}</span>\n                  <h2>{{ tk_title_3 }}</h2>\n                  <p>{{ tk_desc_3 }}</p>\n                  <a href=\"{{ tk_link_3 }}\" class=\"tkvc-button\">{{ tk_button_3 }} <span>→</span></a>\n              {% endcase %}\n\n            </div>\n          </div>\n\n        </div>\n      {% endfor %}\n\n    </div>\n\n    <div class=\"tkvc-controls\">\n\n      <div class=\"tkvc-counter\">\n        <span class=\"tkvc-current\">01</span>\n        <span class=\"tkvc-separator\">/</span>\n        <span>03</span>\n      </div>\n\n      <div class=\"tkvc-dots\">\n        {% for slide in tk_slides %}\n          <button\n            type=\"button\"\n            class=\"tkvc-dot {% if forloop.first %}active{% endif %}\"\n            data-slide=\"{{ forloop.index0 }}\"\n            aria-label=\"Go to slide {{ forloop.index }}\">\n          </button>\n        {% endfor %}\n      </div>\n\n      <div class=\"tkvc-arrows\">\n        <button type=\"button\" class=\"tkvc-prev\" aria-label=\"Previous\">←</button>\n        <button type=\"button\" class=\"tkvc-next\" aria-label=\"Next\">→</button>\n      </div>\n\n    </div>\n\n  </div>\n</div>\n\n<style>\n#tk-video-carousel-{{ section.id }} {\n  background: #FFFFFF;\n  padding: 60px 20px;\n  color: #10069F;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-container {\n  max-width: 1200px;\n  margin: 0 auto;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-slide {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  min-height: 480px;\n  background: #F2F2FF;\n  border-radius: 18px;\n  overflow: hidden;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-slide[hidden] {\n  display: none !important;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-media {\n  position: relative;\n  min-width: 0;\n  min-height: 480px;\n  background: #eee;\n  overflow: hidden;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-video {\n  position: absolute;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-content {\n  display: flex;\n  align-items: center;\n  padding: 60px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-text {\n  max-width: 440px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-eyebrow {\n  display: block;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 2px;\n  margin-bottom: 20px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-text h2 {\n  font-size: clamp(30px, 3.5vw, 46px);\n  line-height: 1.12;\n  margin: 0 0 20px;\n  color: #10069F;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-text p {\n  font-size: 15px;\n  line-height: 1.8;\n  margin: 0;\n  color: #555;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-button {\n  display: inline-flex;\n  align-items: center;\n  gap: 18px;\n  margin-top: 28px;\n  padding: 15px 28px;\n  background: #10069F;\n  color: #fff;\n  text-decoration: none;\n  font-size: 13px;\n  font-weight: 700;\n  border-radius: 4px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-controls {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  margin-top: 24px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-counter {\n  font-size: 13px;\n  font-weight: 700;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-separator {\n  margin: 0 7px;\n  opacity: .4;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-dots {\n  display: flex;\n  align-items: center;\n  gap: 9px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-dot {\n  width: 8px;\n  height: 8px;\n  padding: 0;\n  border: 0;\n  border-radius: 20px;\n  background: #10069F;\n  opacity: .25;\n  cursor: pointer;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-dot.active {\n  width: 26px;\n  opacity: 1;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-arrows {\n  display: flex;\n  gap: 10px;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-arrows button {\n  width: 42px;\n  height: 42px;\n  border: 1px solid #10069F;\n  border-radius: 50%;\n  background: transparent;\n  color: #10069F;\n  font-size: 18px;\n  cursor: pointer;\n}\n\n#tk-video-carousel-{{ section.id }} .tkvc-arrows button:hover {\n  background: #10069F;\n  color: #fff;\n}\n\n@media(max-width: 749px) {\n  #tk-video-carousel-{{ section.id }} {\n    padding: 35px 16px;\n  }\n\n  #tk-video-carousel-{{ section.id }} .tkvc-slide {\n    grid-template-columns: 1fr;\n    min-height: auto;\n  }\n\n  #tk-video-carousel-{{ section.id }} .tkvc-media {\n    aspect-ratio: 4 / 5;\n    min-height: 0;\n  }\n\n  #tk-video-carousel-{{ section.id }} .tkvc-content {\n    padding: 32px 24px 38px;\n  }\n\n  #tk-video-carousel-{{ section.id }} .tkvc-text h2 {\n    font-size: 30px;\n  }\n}\n</style>\n\n<script>\n(() => {\n  const root = document.getElementById('tk-video-carousel-{{ section.id }}');\n  if (!root || root.dataset.initialized === 'true') return;\n  root.dataset.initialized = 'true';\n\n  const slides = [...root.querySelectorAll('.tkvc-slide')];\n  const dots = [...root.querySelectorAll('.tkvc-dot')];\n  const current = root.querySelector('.tkvc-current');\n  const prev = root.querySelector('.tkvc-prev');\n  const next = root.querySelector('.tkvc-next');\n\n  let index = 0;\n\n  function showSlide(n) {\n    index = (n + slides.length) % slides.length;\n\n    slides.forEach((slide, i) => {\n      const active = i === index;\n      slide.hidden = !active;\n      slide.classList.toggle('active', active);\n\n      const video = slide.querySelector('video');\n      if (video) {\n        if (active) {\n          video.currentTime = 0;\n          video.play().catch(() => {});\n        } else {\n          video.pause();\n          video.currentTime = 0;\n        }\n      }\n    });\n\n    dots.forEach((dot, i) => {\n      dot.classList.toggle('active', i === index);\n    });\n\n    if (current) current.textContent = String(index + 1).padStart(2, '0');\n  }\n\n  dots.forEach((dot, i) => {\n    dot.addEventListener('click', () => showSlide(i));\n  });\n\n  prev.addEventListener('click', () => showSlide(index - 1));\n  next.addEventListener('click', () => showSlide(index + 1));\n\n  showSlide(0);\n})();\n</script>",
         "color_scheme": "",
-        "autoplay": false,
-        "autoplay_speed": 4,
         "section_width": "page-width",
-        "slide_height": "auto",
         "padding-block-start": 0,
         "padding-block-end": 0
       }
@@ -6335,6 +6438,6 @@
     "blocks_EARg3K",
     "custom_liquid_EFg8Rb",
     "custom_liquid_fxqh94",
-    "slideshow_dkPRBe"
+    "custom_liquid_AnMTX6"
   ]
 }

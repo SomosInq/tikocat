@@ -3988,9 +3988,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_bMYUw3": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 18px;\">\n  The Tikocat P07 runs at as low as\n  <span style=\"color: #10069F; font-weight: 700;\">20 dB</span>—your pet barely notices it.\n  Ultra-quiet and low-vibration, it takes the fear out of nail day for\n  <span style=\"color: #10069F; font-weight: 700;\">noise-sensitive pets. No trembling, no hiding, no pulling away—just stress-free trims and no struggles.</span>\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_YXmXLX": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Say goodbye to nail-trim anxiety! TIKOCAT's ultra-quiet nail grinder operates at just 20 dB — as soft as a whisper.&nbsp;<br/><br/>Designed to minimize noise and vibration, it helps noise-sensitive pets stay calm and feel more comfortable during every nail trim.</p>",
                     "line_through": false,
@@ -4021,6 +4030,7 @@
               },
               "block_order": [
                 "text_EAFVQQ",
+                "custom_liquid_bMYUw3",
                 "text_YXmXLX"
               ]
             }
@@ -4143,7 +4153,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>6 Adjustable Speeds for Every Breed & Size</strong></h3>",
+                    "text": "<h3><strong>6&nbsp;Adjustable&nbsp;Speeds&nbsp;for&nbsp;All&nbsp;Breeds&nbsp;&&nbsp;Sizes</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -4169,9 +4179,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_zmrHJr": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<div style=\"padding-left: 0px; padding-right: 0px;\">\n\n  <p style=\"font-size: 18px;\">\n    Six settings from\n    <span style=\"color: #10069F; font-weight: 700;\">6,000 to 18,000 RPM</span>\n    let you start low and work your way up.\n  </p>\n\n  <p style=\"font-size: 18px;\">\n    Use the low settings for kittens, tiny dogs, and sensitive nails.\n    Turn it up to the highest setting for\n    <span style=\"color: #10069F; font-weight: 700;\">2X power to</span>\n    tackle\n    <span style=\"color: #10069F; font-weight: 700;\">thick nails faster</span>\n    with less repeated grinding.\n  </p>\n\n</div>"
+                  },
+                  "blocks": {}
+                },
                 "text_wFLRzP": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>The TIKOCAT nail grinder features 6 adjustable speeds ranging from 6,000 to 18,000 RPM, making it easy to find the right setting for pets of different sizes and nail thicknesses.&nbsp;<br/><br/>Use settings 1–3 for cats and small dogs, and settings 4–6 for larger breeds and thicker nails. From tiny kittens to large dogs, every pet gets a more tailored and comfortable grooming experience.</p>",
                     "line_through": false,
@@ -4202,6 +4221,7 @@
               },
               "block_order": [
                 "text_TxkN49",
+                "custom_liquid_zmrHJr",
                 "text_wFLRzP"
               ]
             }

@@ -738,7 +738,7 @@
                 "open_in_new_tab": false,
                 "placeholder": "",
                 "padding-block-start": 0,
-                "padding-block-end": 30,
+                "padding-block-end": 20,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -796,9 +796,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_A9JhTf": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 22px; text-align: center;\">\n  Using clippers takes precision and stability. Yet even with the utmost care,\n  <span style=\"color: #10069F; font-weight: 700;\">nail splitting remains a constant risk</span>.\n  Split nails are agonizing and open the nail bed to bacteria and debris, putting your dog at\n  <span style=\"color: #10069F; font-weight: 700;\">serious risk of painful infection.</span>\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_eXeCwb": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Using clippers takes precision and stability. Yet even with the utmost care, nail splitting remains a constant risk. Split nails are agonizing and open the nail bed to bacteria and debris, putting your dog at serious risk of painful infection.</p>",
                     "line_through": false,
@@ -830,6 +839,7 @@
               "block_order": [
                 "text_McbNwg",
                 "image_NV3Q9V",
+                "custom_liquid_A9JhTf",
                 "text_eXeCwb"
               ]
             },
@@ -871,7 +881,7 @@
                 "open_in_new_tab": false,
                 "placeholder": "",
                 "padding-block-start": 0,
-                "padding-block-end": 75,
+                "padding-block-end": 100,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -929,9 +939,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_pWWqkr": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 22px; text-align: center;\">\n  Clippers frequently cause over-trimming, driving straight into the sensitive quick. One wrong squeeze can trigger\n  <span style=\"color: #10069F; font-weight: 700;\">excruciating pain, bleeding, and swelling</span>—and turn every nail trim into a traumatic struggle.\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_ebRMQh": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Clippers frequently cause over-trimming, driving straight into the sensitive quick. One wrong squeeze can trigger excruciating pain, bleeding, and swelling—and turn every nail trim into a traumatic struggle.</p>",
                     "line_through": false,
@@ -963,6 +982,7 @@
               "block_order": [
                 "text_Ry8Xey",
                 "image_UTF8dC",
+                "custom_liquid_pWWqkr",
                 "text_ebRMQh"
               ]
             },
@@ -1003,7 +1023,7 @@
                 "link": "",
                 "open_in_new_tab": false,
                 "placeholder": "",
-                "padding-block-start": 0,
+                "padding-block-start": 20,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 10
@@ -1062,9 +1082,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_pEMy3F": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 22px; text-align: center;\">\n  Over-trimming, splitting, or damaged nails can\n  <span style=\"color: #10069F; font-weight: 700;\">permanently disrupt your dog’s gait</span>\n  and put crushing stress on the joints. Left unchecked, this ongoing pain can lead to\n  <span style=\"color: #10069F; font-weight: 700;\">costly emergency vet bills</span>\n  and rob your dog of the active, comfortable life it deserves.\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_JQapQ7": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Over-trimming, splitting, or damaged nails can permanently disrupt your dog’s gait and put crushing stress on the joints. Left unchecked, this ongoing pain can lead to costly emergency vet bills and rob your dog of the active, comfortable life it deserves.</p>",
                     "line_through": false,
@@ -1096,6 +1125,7 @@
               "block_order": [
                 "text_tx4nMg",
                 "image_fgTR9F",
+                "custom_liquid_pEMy3F",
                 "text_JQapQ7"
               ]
             }
@@ -1452,7 +1482,7 @@
         "overlay_style": "solid",
         "gradient_direction": "to top",
         "padding-block-start": 40,
-        "padding-block-end": 60
+        "padding-block-end": 40
       }
     },
     "section_cnCdTA": {
@@ -2704,9 +2734,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_N6zEge": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 22px; text-align: left; padding-right: 300px;\">\n  Better than I expected! It’s <span style=\"color: #10069F; font-weight: 700;\">surprisingly quiet</span>, and my boy took to it right away. The <span style=\"color: #10069F; font-weight: 700;\">2X power and 6 speed settings</span> are a huge plus. Turning it up to the highest speed makes grinding his thick nails <span style=\"color: #10069F; font-weight: 700;\">so much faster and easier</span>.\n</p>\n\n<p style=\"font-size: 22px; text-align: left;\">\n  — Karen Wilson\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_UQXaPr": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Better than I expected! It’s surprisingly quiet, and my boy took to it right away. The 2X power and 6 speed settings are a huge plus. Turning it up to the highest speed makes grinding his thick nails so much faster and easier.</p><p><br/>—— Karen Wilson</p>",
                     "line_through": false,
@@ -2737,6 +2776,7 @@
               },
               "block_order": [
                 "text_zpCdmg",
+                "custom_liquid_N6zEge",
                 "text_UQXaPr"
               ]
             }

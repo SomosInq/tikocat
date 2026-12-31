@@ -1627,9 +1627,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_D6haYh": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 18px; text-align: center;\">\n  Using clippers takes precision and stability. Yet even with the utmost care,\n  <span style=\"color: #10069F; font-weight: 700;\">nail splitting remains a constant risk</span>.\n  Split nails are agonizing and open the nail bed to bacteria and debris, putting your dog at\n  <span style=\"color: #10069F; font-weight: 700;\">serious risk of painful infection.</span>\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_y73m4V": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Using clippers takes precision and stability. Yet even with the utmost care, nail splitting remains a constant risk. Split nails are agonizing and open the nail bed to bacteria and debris, putting your dog at serious risk of painful infection.</p>",
                     "line_through": false,
@@ -1661,6 +1670,7 @@
               "block_order": [
                 "text_KBQHYf",
                 "image_VBtRwz",
+                "custom_liquid_D6haYh",
                 "text_y73m4V"
               ]
             },
@@ -1760,9 +1770,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_cnKXFY": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 18px; text-align: center;\">\n  Clippers frequently cause over-trimming, driving straight into the sensitive quick. One wrong squeeze can trigger\n  <span style=\"color: #10069F; font-weight: 700;\">excruciating pain, bleeding, and swelling</span>—and turn every nail trim into a traumatic struggle.\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_8tJedr": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Clippers frequently cause over-trimming, driving straight into the sensitive quick. One wrong squeeze can trigger excruciating pain, bleeding, and swelling—and turn every nail trim into a traumatic struggle.</p>",
                     "line_through": false,
@@ -1794,6 +1813,7 @@
               "block_order": [
                 "text_gRWnRJ",
                 "image_MdVayq",
+                "custom_liquid_cnKXFY",
                 "text_8tJedr"
               ]
             },
@@ -1893,9 +1913,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_NGb4aq": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 18px; text-align: center;\">\n  Over-trimming, splitting, or damaged nails can\n  <span style=\"color: #10069F; font-weight: 700;\">permanently disrupt your dog’s gait</span>\n  and put crushing stress on the joints. Left unchecked, this ongoing pain can lead to\n  <span style=\"color: #10069F; font-weight: 700;\">costly emergency vet bills</span>\n  and rob your dog of the active, comfortable life it deserves.\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_3Qibkw": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>Over-trimming, splitting, or damaged nails can permanently disrupt your dog’s gait and put crushing stress on the joints. Left unchecked, this ongoing pain can lead to costly emergency vet bills and rob your dog of the active, comfortable life it deserves.</p>",
                     "line_through": false,
@@ -1927,6 +1956,7 @@
               "block_order": [
                 "text_iiRBiW",
                 "image_Yt3VFh",
+                "custom_liquid_NGb4aq",
                 "text_3Qibkw"
               ]
             }

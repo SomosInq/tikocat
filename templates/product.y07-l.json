@@ -4800,7 +4800,7 @@
           "type": "custom-liquid",
           "name": "Style",
           "settings": {
-            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} .section-content-wrapper {\n    position: relative;\n  }\n\n  /* TEXT POSITION */\n  #shopify-section-{{ section.id }} [class*=\"text_cAGQwB\"] {\n    --text-x: 25%;\n    --text-y: 62%;\n\n    position: absolute !important;\n    left: var(--text-x);\n    top: var(--text-y);\n    transform: translate(-50%, -50%);\n    z-index: 2;\n    width: max-content;\n    max-width: 90%;\n    margin: 0 !important;\n    text-align: center;\n  }\n\n  /* TEXT LINE HEIGHT */\n  #shopify-section-{{ section.id }} [class*=\"text_cAGQwB\"] :is(h1, h2, h3, h4, h5, h6, p, span) {\n    line-height: 3.2 !important;\n  }\n\n</style>"
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} .section-content-wrapper {\n    position: relative;\n  }\n\n  /* TEXT POSITION AND SIZE */\n  #shopify-section-{{ section.id }} [class*=\"text_cAGQwB\"] {\n    --text-x: 25.5%;\n    --text-y: 62%;\n    --text-size: 11px;\n\n    position: absolute !important;\n    left: var(--text-x);\n    top: var(--text-y);\n    transform: translate(-50%, -50%);\n    z-index: 2;\n    width: max-content;\n    max-width: 90%;\n    margin: 0 !important;\n    text-align: center;\n    font-size: var(--text-size) !important;\n  }\n\n  /* TEXT SIZE AND LINE HEIGHT */\n  #shopify-section-{{ section.id }} [class*=\"text_cAGQwB\"] :is(h1, h2, h3, h4, h5, h6, p, span) {\n    font-size: var(--text-size) !important;\n    line-height: 4 !important;\n  }\n</style>"
           },
           "blocks": {}
         },

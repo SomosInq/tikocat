@@ -2563,7 +2563,7 @@
             "vertical_alignment_flex_direction_column": "center",
             "horizontal_alignment_mobile": "",
             "vertical_alignment_mobile": "",
-            "gap": 50,
+            "gap": 100,
             "width": "fill",
             "custom_width": 15,
             "width_mobile": "fill",
@@ -2626,7 +2626,7 @@
                 "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
-                "padding-inline-start": 32,
+                "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
               "blocks": {}

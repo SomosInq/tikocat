@@ -4153,7 +4153,7 @@
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>6&nbsp;Adjustable&nbsp;Speeds&nbsp;for&nbsp;All&nbsp;Breeds&nbsp;&&nbsp;Sizes</strong></h3>",
+                    "text": "<h3><strong>6&nbsp;Adjustable&nbsp;Speeds&nbsp;for All&nbsp;Breeds&nbsp;&&nbsp;Sizes</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
                     "width": "100%",
@@ -4340,14 +4340,14 @@
                   },
                   "blocks": {}
                 },
-                "text_AKUWcr": {
+                "text_waVTtp": {
                   "type": "text",
                   "name": "t:names.heading",
                   "settings": {
-                    "text": "<h3><strong>4 LED Lights for Better Visibility & Safer Grooming</strong></h3>",
+                    "text": "<h3><strong>4&nbsp;LED&nbsp;Lights&nbsp;for&nbsp;Clearer&nbsp;<br/>Visibility&nbsp;&&nbsp;Safer&nbsp;Nail&nbsp;Care</strong></h3>",
                     "line_through": false,
                     "opacity": 100,
-                    "width": "fit-content",
+                    "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "custom",
@@ -4370,9 +4370,18 @@
                   },
                   "blocks": {}
                 },
+                "custom_liquid_nAQaht": {
+                  "type": "custom-liquid",
+                  "name": "Text",
+                  "settings": {
+                    "custom_liquid": "<p style=\"font-size: 18px;\">\n  <span style=\"color: #10069F; font-weight: 700;\">4 high-intensity LEDs light up the nail so you can see the quick and avoid overcutting.</span>\n  <br><br>\n  No guessing, no sudden pain, no bleeding. Grind with precision and stay in control—even on dark nails.\n</p>"
+                  },
+                  "blocks": {}
+                },
                 "text_TqHMHB": {
                   "type": "text",
                   "name": "t:names.text",
+                  "disabled": true,
                   "settings": {
                     "text": "<p>The TIKOCAT nail grinder features 4 adjustable LED lights that deliver 360° illumination, so you can clearly see your pet’s nails and spot the quick.&nbsp;<br/><br/>Better visibility helps you grind with precision, avoid over-trimming, and trim with confidence every time.</p>",
                     "line_through": false,
@@ -4403,7 +4412,8 @@
               },
               "block_order": [
                 "image_BYGRCa",
-                "text_AKUWcr",
+                "text_waVTtp",
+                "custom_liquid_nAQaht",
                 "text_TqHMHB"
               ]
             }

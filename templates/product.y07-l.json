@@ -2858,6 +2858,14 @@
     "section_NETdtr": {
       "type": "section",
       "blocks": {
+        "custom_liquid_dbMtRP": {
+          "type": "custom-liquid",
+          "name": "Style",
+          "settings": {
+            "custom_liquid": "<style>\n  #shopify-section-{{ section.id }} .text-block:has(> h2),\n  #shopify-section-{{ section.id }} .text-block:has(> h1),\n  #shopify-section-{{ section.id }} .text-block:has(> h3) {\n    width: 100% !important;\n    max-width: 100% !important;\n    min-width: 0 !important;\n  }\n\n  #shopify-section-{{ section.id }} .text-block :is(h1, h2, h3, h4, h5, h6) {\n    display: block !important;\n    width: 100% !important;\n    max-width: 100% !important;\n\n    white-space: normal !important;\n    word-break: normal !important;\n    overflow-wrap: normal !important;\n    hyphens: none !important;\n\n    text-wrap: wrap !important;\n    line-height: inherit !important;\n  }\n</style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function () {\n    const section = document.querySelector(\n      '#shopify-section-{{ section.id }}'\n    );\n\n    if (!section) return;\n\n    section.querySelectorAll('.text-block h1, .text-block h2, .text-block h3, .text-block h4, .text-block h5, .text-block h6').forEach(function (heading) {\n      heading.innerHTML = heading.innerHTML.replace(/&nbsp;| /g, ' ');\n    });\n  });\n</script>"
+          },
+          "blocks": {}
+        },
         "text_HJeQdr": {
           "type": "text",
           "name": "t:names.heading",
@@ -3109,6 +3117,7 @@
         }
       },
       "block_order": [
+        "custom_liquid_dbMtRP",
         "text_HJeQdr",
         "text_4YBwc7",
         "video_FcR6GV",
